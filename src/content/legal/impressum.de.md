@@ -3,7 +3,7 @@ title: Impressum
 description: Impressum und Kontaktdaten von HAWEN Engineering.
 ---
 
-Angaben gemäß § 5 TMG:  
+Angaben gemäß § 5 DDG:  
 HAWEN Engineering  
 Inh. Hariet Wennmacher  
 Kreuzkellerweg 36  

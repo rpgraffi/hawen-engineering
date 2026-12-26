@@ -31,82 +31,15 @@ You can contact a supervisory authority at any time with a complaint, e.g. the c
 
 A list of supervisory authorities (for the non-public sector) with addresses can be found at: [https://www.bfdi.bund.de/DE/Infothek/Anschriften\_Links/anschriften\_links-node.html](https://www.bfdi.bund.de/DE/Infothek/Anschriften_Links/anschriften_links-node.html).
 
-### Collection of general information when you visit our website
+### Hosting
 
-#### Type and purpose of processing:
+This website is hosted by Vercel Inc., 440 N Barranca Ave #4133, Covina, CA 91723, USA. When you open it, Vercel processes technical data: IP address, date and time, page requested, browser and operating system. This is necessary to deliver the website and protect it from attacks. We keep no visitor logs of our own and do not evaluate the data.
 
-When you access our website, i.e. if you do not register or otherwise submit information, information of a general nature is automatically collected. This information (server log files) includes, for example, the type of web browser, the operating system used, the domain name of your Internet service provider, your IP address and the like.
-
-In particular, they are processed for the following purposes:
-
-- ensuring a problem-free connection to the website,
-- ensuring a smooth use of our website,
-- evaluation of system security and stability, and
-- to optimize our website.
-
-We do not use your data to draw conclusions about you. Information of this kind may be statistically evaluated anonymously by us in order to optimize our website and the technology behind it.
-
-#### Legal basis and legitimate interest:
-
-Processing is carried out in accordance with Art. 6 para. 1 lit. f DSGVO on the basis of our legitimate interest in improving the stability and functionality of our website.
-
-#### Recipient:
-
-Recipients of the data may include technical service providers who act as contract processors for the operation and maintenance of our website.
-
-#### Storage period:
-
-The data will be deleted as soon as it is no longer required for the purpose of collection. For the data used to provide the website, this is generally the case when the respective session has ended.
-
-#### Provision prescribed or required:
-
-The provision of the aforementioned personal data is neither required by law nor by contract. However, without the IP address, the service and functionality of our website is not guaranteed. In addition, individual services and services may not be available or limited. For this reason, an objection is excluded.
+The legal basis is our legitimate interest in a secure and reliable website (Art. 6 para. 1 lit. f GDPR). Data may be transferred to the USA. Vercel is certified under the EU-U.S. Data Privacy Framework (Art. 45 GDPR). You can find more, including on storage periods, in [Vercel's privacy notice](https://vercel.com/legal/privacy-notice).
 
 ### Cookies
 
-Like many other websites, we also use so-called “cookies.” Cookies are small text files that are stored on your device (laptop, tablet, smartphone, etc.) when you visit our website.
-
-You can delete individual cookies or the entire cookie inventory. You will also receive information and instructions on how to delete these cookies or block their storage in advance. Depending on the provider of your browser, you can find the necessary information under the following links:
-
-- Mozilla Firefox: [https://support.mozilla.org/de/kb/cookies-loeschen-daten-von-websites-entfernen](https://support.mozilla.org/de/kb/cookies-loeschen-daten-von-websites-entfernen)
-- Internet Explorer: [https://support.microsoft.com/de-de/help/17442/windows-internet-explorer-delete-manage-cookies](https://support.microsoft.com/de-de/help/17442/windows-internet-explorer-delete-manage-cookies)
-- Google Chrome: [https://support.google.com/accounts/answer/61416?hl=de](https://support.google.com/accounts/answer/61416?hl=de)
-- Opera: [http://www.opera.com/de/help](http://www.opera.com/de/help)
-- Safari: [https://support.apple.com/kb/PH17191?locale=de\_DE&viewlocale=de\_DE](https://support.apple.com/kb/PH17191?locale=de_DE&viewlocale=de_DE)
-
-#### Storage period and cookies used:
-
-If you allow us to use cookies through your browser settings or consent, the following cookies may be used on our websites:
-
-Transfer of language settings, storage period: 24h.  
-
-### Technically necessary cookies
-
-#### Type and purpose of processing:
-
-We use cookies to make our website more user-friendly. Some elements of our website require that the calling browser can be identified even after a page change.
-
-The purpose of using technically necessary cookies is to simplify the use of websites for users. Some functions of our website cannot be offered without the use of cookies. For these, it is necessary that the browser is recognized even after a page change.
-
-We need cookies for the following applications:
-
-Transfer of language settings
-
-#### Legal basis and legitimate interest:
-
-Processing is carried out in accordance with Art. 6 para. 1 lit. f DSGVO on the basis of our legitimate interest in a user-friendly design of our website.
-
-#### Recipient:
-
-Recipients of the data may include technical service providers who act as contract processors for the operation and maintenance of our website.
-
-#### Provision prescribed or required:
-
-The provision of the aforementioned personal data is neither required by law nor by contract. Without this data, however, the service and functionality of our website cannot be guaranteed. In addition, individual services and services may not be available or limited.
-
-#### Objection
-
-Please read the information about your right of objection under Article 21 GDPR below.
+This website does not set any cookies and does not use any analytics or advertising services. Fonts, images and scripts are loaded from our own website.
 
 ### Contact form
 
@@ -124,7 +57,9 @@ If you contact us to request an offer, the data entered in the contact form will
 
 #### Recipient:
 
-Recipients of the data may be contract processors.
+The form is processed via Vercel and sent to us as an email using the service Resend. Resend is provided by Plus Five Five, Inc., 2261 Market Street #5039, San Francisco, CA 94114, USA. Data is transferred to the USA in the process. Resend states that it participates in the EU-U.S. Data Privacy Framework. You can find more in [Resend's privacy policy](https://resend.com/legal/privacy-policy). Our mailbox is hosted by Microsoft (Microsoft 365).
+
+To protect against automated messages, the form uses ALTCHA. Your browser solves a small calculation. ALTCHA runs on our own website, sets no cookies and sends no data to its manufacturer.
 
 #### Storage period:
 
@@ -167,4 +102,4 @@ We reserve the right to amend this privacy policy so that it always meets curren
 
 If you have any questions about data protection, please send us an email.
 
-_The privacy policy was created with the help of activeMind AG, the experts for_ [_external data protection officer_](https://www.activemind.de/datenschutz/datenschutzbeauftragter/) _(Version #2020 -09-30)._
+_This privacy policy is based on a template by activeMind AG, the experts for_ [_external data protection officer_](https://www.activemind.de/datenschutz/datenschutzbeauftragter/) _(Version #2020 -09-30)._

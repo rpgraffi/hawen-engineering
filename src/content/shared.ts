@@ -28,7 +28,7 @@ export default {
       chinese: '中文 (Coming Soon)',
     },
     notFound: { title: 'Seite nicht gefunden', text: 'Diese Seite gibt es leider nicht (mehr).', back: 'Zur Startseite' },
-    updated: 'Stand: 11.09.2022',
+    updated: 'Stand: 26.12.2026',
   },
   en: {
     nav: { services: 'Our services', about: 'About Us', contact: 'Contact' },
@@ -59,6 +59,6 @@ export default {
       chinese: '中文 (Coming Soon)',
     },
     notFound: { title: 'Page not found', text: 'Sorry, this page does not exist (anymore).', back: 'Go to the home page' },
-    updated: 'Updated: 11.09.2022',
+    updated: 'Updated: 26.12.2026',
   },
 };

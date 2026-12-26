@@ -3,7 +3,7 @@ title: Imprint
 description: Imprint and contact details of HAWEN Engineering.
 ---
 
-Information in accordance with § 5 TMG:  
+Information in accordance with § 5 DDG:  
 HAWEN Engineering  
 Owner Hariet Wennmacher  
 Kreuzkellerweg 36  
