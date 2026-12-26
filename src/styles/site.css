@@ -133,11 +133,11 @@ h3 { font-size: 22px; line-height: 1.25; letter-spacing: -0.015em; }
 .offer { position: relative; display: grid; grid-template-rows: auto auto 1fr auto; grid-row: span 4; grid-template-rows: subgrid; row-gap: 0; padding: 28px 26px 26px; border-radius: var(--radius); corner-shape: squircle; background: var(--tint); --art-bg: var(--tint); color: var(--text); isolation: isolate; overflow: hidden; transition: translate 0.6s var(--snap); }
 .offer::before { content: ''; position: absolute; inset: 0; z-index: -1; background: var(--ink); transform: translateY(101%); transition: transform 0.55s var(--soft); }
 .offer :is(.art, .go) { color: var(--text); }
-.offer :is(h3, p, span, .art, .art *) { transition: color 0.12s var(--wait, 0.2s), border-color 0.12s var(--wait, 0.2s), fill 0.12s var(--wait, 0.2s); }
-.offer .go { --wait: 0.03s; }
-.offer .art { --wait: 0.06s; }
-.offer h3 { --wait: 0.13s; }
-.offer .gain { --wait: 0.27s; }
+.offer :is(h3, p, span, .art, .art *) { transition: color 0.12s var(--wait, 0.08s), border-color 0.12s var(--wait, 0.08s), fill 0.12s var(--wait, 0.08s); }
+.offer .go { --wait: 0s; }
+.offer .art { --wait: 0.01s; }
+.offer h3 { --wait: 0.04s; }
+.offer .gain { --wait: 0.15s; }
 .offer .art { width: 92px; margin-bottom: 40px; }
 .offer h3 { color: var(--text); margin-bottom: 12px; padding-right: 8px; }
 .offer p { color: var(--muted); font-size: 16px; line-height: 1.5; }
@@ -154,7 +154,7 @@ h3 { font-size: 22px; line-height: 1.25; letter-spacing: -0.015em; }
   .offer:hover { --text: #f3f7fb; --muted: #a5b2c0; --line: #263241; --accent-text: #74b4ee; --art-bg: var(--ink); translate: 0 -8px; }
   .offer:hover::before { transform: none; }
   .offer:hover .go { --wait: 0.31s; }
-  .offer:hover .art { --wait: 0.24s; }
+  .offer:hover .art { --wait: 0.19s; }
   .offer:hover h3 { --wait: 0.16s; }
   .offer:hover p { --wait: 0.11s; }
   .offer:hover .gain { --wait: 0.03s; }
