@@ -11,8 +11,8 @@ export const testimonials = [
 
 export default {
   de: {
-    title: 'HAWEN-Engineering - Ihre Expertin in technische Risikoanalysen...',
-    description: 'Technische Risikoanalysen, FMEA, FMEDA, FTA, DRBFM, Functional Safety Engineering, Requirements Engineering',
+    title: 'FMEA Moderation & Funktionale Sicherheit | HAWEN Engineering',
+    description: 'Hariet Wennmacher moderiert FMEAs und unterstützt Sie bei FMEDA, FTA, DRBFM, Funktionaler Sicherheit und Requirements Engineering. Online oder vor Ort.',
     hero: 'Ihre Expertin für technische Risikoanalysen',
     heroText: 'FMEA, FMEDA, FTA, DRBFM, Functional Safety Engineering und Requirements Engineering.',
     toContact: 'Zum Kontakt',
@@ -52,8 +52,8 @@ export default {
     },
   },
   en: {
-    title: 'HAWEN-Engineering - Your expert in technical risk analyses...',
-    description: 'Technical risk analyses, FMEA, FMEDA, FTA, DRBFM, Functional Safety Engineering, Requirements Engineering',
+    title: 'FMEA Moderation & Functional Safety | HAWEN Engineering',
+    description: 'Hariet Wennmacher moderates FMEAs and supports you with FMEDA, FTA, DRBFM, functional safety and requirements engineering. Online or on site.',
     hero: 'Your expert in technical risk analysis',
     heroText: 'FMEA, FMEDA, FTA, DRBFM, functional safety engineering and requirements engineering.',
     toContact: 'Contact us',

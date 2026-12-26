@@ -11,6 +11,7 @@ import Socials from '../../components/Socials.astro';
 import car from '../../assets/photos/car.jpg';
 import conference from '../../assets/photos/conference.jpg';
 import map from '../../assets/photos/map.jpg';
+import shared from '../../content/shared';
 import about, { partners } from '../../content/about';
 import { contact, langPaths } from '../../i18n';
 
@@ -19,7 +20,7 @@ const { lang } = Astro.props;
 const t = about[lang];
 const faces = import.meta.glob<{ default: ImageMetadata }>('../../assets/partners/*.jpg', { eager: true });
 ---
-<Base lang={lang} path="/about" title={t.title} description={t.description}>
+<Base lang={lang} path="/about" name={shared[lang].nav.about} title={t.title} description={t.description}>
   <section class="page-hero about-hero ink">
     <Field />
     <div class="wrap about-grid">

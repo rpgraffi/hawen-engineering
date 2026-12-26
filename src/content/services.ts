@@ -5,8 +5,8 @@ export const tools = ['APIS IQ RM PRO 6.0–7.0', 'Codebeamer', 'PLATO: SCIO / 1
 
 export default {
   de: {
-    title: 'Unsere Leistungen | HAWEN Engineering',
-    description: 'Technische Risikoanalyse, FMEA, FMEDA, FTA, DRBFM, Produktionsplanung, Funktionale Sicherheit und Requirements Engineering.',
+    title: 'FMEA, Sicherheitskonzepte, Training | HAWEN Engineering',
+    description: 'Design- und Prozess-FMEA, FMEDA, FTA, DRBFM, Sicherheitskonzepte, Produktionsplanung nach IATF 16949 und Requirements Engineering. Mit Training und Coaching.',
     heading: 'Unsere Leistungen',
     intro: 'Profitieren Sie von unserer langjährigen Erfahrung als Moderator, Trainer und Coach.',
     toolsTitle: 'Unsere Tools',
@@ -34,8 +34,8 @@ export default {
     ] as Service[],
   },
   en: {
-    title: 'Our services | HAWEN Engineering',
-    description: 'We provide technical risk analyses, FMEA, FMEDA, FTA, DRBFM, Functional Safety Engineering, Requirements Engineering and much more.',
+    title: 'FMEA, Safety Concepts, Training | HAWEN Engineering',
+    description: 'Design and process FMEA, FMEDA, FTA, DRBFM, safety concepts, production planning for IATF 16949 and requirements engineering. With training and coaching.',
     heading: 'Our services',
     intro: 'Take advantage of our many years of experience as a presenter, trainer and coach.',
     toolsTitle: 'Our tools',

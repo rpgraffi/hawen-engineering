@@ -24,3 +24,9 @@ Vercel builds every push to `main`. Cloudflare Pages works too (`functions/`, `w
 ## Domain
 
 DNS is at Strato. Change only the `A` record of the bare domain and the `CNAME` of `www` to the values Vercel shows. Never touch the `MX` records, they carry the email.
+
+## Search and AI helpers
+
+- `agents.js` runs after each build. It writes a Markdown copy of every page (`/page.md`) and `/llms.txt`. The intro text of `llms.txt` is in `astro.config.mjs`.
+- `vercel.json` sends the Markdown copy to clients that ask for `text/markdown`. New pages must be added to that list.
+- Titles, descriptions and company facts (JSON-LD) are set in `src/layouts/Base.astro` and `src/schema.ts`.

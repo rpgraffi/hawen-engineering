@@ -9,7 +9,7 @@ const files = import.meta.glob<{ frontmatter: { title: string; description: stri
 const { frontmatter, Content } = files[`../content/legal/${page}.${lang}.md`];
 const pages = [['impressum', shared[lang].footer.imprint], ['datenschutz', shared[lang].footer.privacy]];
 ---
-<Base lang={lang} path={`/${page}`} title={`${frontmatter.title} | HAWEN Engineering`} description={frontmatter.description}>
+<Base lang={lang} path={`/${page}`} name={frontmatter.title} title={`${frontmatter.title} | HAWEN Engineering`} description={frontmatter.description}>
   <PageHero title={frontmatter.title} text={shared[lang].updated} />
   <section class="section">
     <div class="wrap legal">

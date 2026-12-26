@@ -11,12 +11,38 @@
         { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" },
         { "key": "Permissions-Policy", "value": "camera=(), microphone=(), geolocation=()" }
       ]
+    },
+    {
+      "source": "/:page*.md",
+      "headers": [
+        { "key": "Content-Type", "value": "text/markdown; charset=utf-8" },
+        { "key": "Link", "value": "<https://www.hawen-engineering.com/:page*>; rel=\"canonical\"" }
+      ]
+    },
+    {
+      "source": "/index.md",
+      "headers": [
+        { "key": "Link", "value": "<https://www.hawen-engineering.com/>; rel=\"canonical\"" }
+      ]
+    },
+    {
+      "source": "/llms.txt",
+      "headers": [
+        { "key": "Content-Type", "value": "text/plain; charset=utf-8" }
+      ]
     }
   ],
   "redirects": [
     { "source": "/datenschutzerklaerung", "destination": "/datenschutz", "permanent": true },
     { "source": "/:dir(template|utility-pages)/:path*", "destination": "/", "permanent": true },
     { "source": "/en/:dir(template|utility-pages)/:path*", "destination": "/en", "permanent": true },
-    { "source": "/:page(checkout|paypal-checkout|order-confirmation)", "destination": "/", "permanent": true }
+    { "source": "/:page(checkout|paypal-checkout|order-confirmation)", "destination": "/", "permanent": true },
+    { "source": "/", "has": [{ "type": "header", "key": "accept", "value": ".*text/markdown.*" }], "destination": "/index.md", "permanent": false },
+    {
+      "source": "/:page(services|about|impressum|datenschutz|en|en/services|en/about|en/impressum|en/datenschutz)",
+      "has": [{ "type": "header", "key": "accept", "value": ".*text/markdown.*" }],
+      "destination": "/:page.md",
+      "permanent": false
+    }
   ]
 }

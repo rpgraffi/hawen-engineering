@@ -5,12 +5,15 @@ import portrait from '../assets/photos/portrait.jpg';
 import font from '../assets/fonts/dm-sans.woff2?url';
 import { href, type Lang } from '../i18n';
 import shared from '../content/shared';
+import { schema } from '../schema';
+import { markdownPath } from '../../agents';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
-interface Props { lang: Lang; path: string; title: string; description?: string; noindex?: boolean }
-const { lang, path, title, description, noindex } = Astro.props;
+interface Props { lang: Lang; path: string; name?: string; title: string; description?: string; noindex?: boolean }
+const { lang, path, name, title, description, noindex } = Astro.props;
 const url = (l: Lang) => new URL(href(l, path), Astro.site).href.replace(/\/$/, path === '/' && l === 'de' ? '/' : '');
 const og = new URL((await getImage({ src: portrait, width: 1200, height: 630, fit: 'cover', format: 'jpg' })).src, Astro.site).href;
+const graph = schema({ lang, path, name, title, description, url: url(lang), home: new URL(href(lang), Astro.site).href, image: og });
 ---
 <!doctype html>
 <html lang={lang}>
@@ -25,17 +28,25 @@ const og = new URL((await getImage({ src: portrait, width: 1200, height: 630, fi
         <link rel="alternate" hreflang="x-default" href={url('de')} />
         <link rel="alternate" hreflang="de" href={url('de')} />
         <link rel="alternate" hreflang="en" href={url('en')} />
+        <link rel="alternate" type="text/markdown" href={markdownPath(href(lang, path))} />
+        <meta name="robots" content="max-image-preview:large" />
         <meta property="og:url" content={url(lang)} />
+        <script is:inline type="application/ld+json" set:html={JSON.stringify(graph).replace(/</g, '\\u003c')} />
       </>
     )}
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="HAWEN Engineering" />
+    <meta property="og:locale" content={lang === 'de' ? 'de_DE' : 'en_US'} />
+    <meta property="og:locale:alternate" content={lang === 'de' ? 'en_US' : 'de_DE'} />
     <meta property="og:title" content={title} />
     {description && <meta property="og:description" content={description} />}
     <meta property="og:image" content={og} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="theme-color" content="#05070a" />
-    <link rel="icon" href="/favicon.png" type="image/png" />
+    <link rel="icon" href="/favicon.png" type="image/png" sizes="32x32" />
+    <link rel="icon" href="/apple-touch-icon.png" type="image/png" sizes="256x256" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <link rel="preload" href={font} as="font" type="font/woff2" crossorigin />
     <script is:inline>document.documentElement.classList.add('js')</script>

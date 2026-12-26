@@ -8,8 +8,8 @@ export const partners = [
 
 export default {
   de: {
-    title: 'Über uns | HAWEN Engineering',
-    description: 'Erfahren Sie mehr über Hariet Wennmacher, HAWEN Engineering und unsere Partner.',
+    title: 'Hariet Wennmacher, FMEA Expertin | HAWEN Engineering',
+    description: 'Hariet Wennmacher leitet HAWEN Engineering in Wangen im Allgäu seit 2010. Erfahren Sie mehr über Werdegang, Partner und Standort.',
     role: 'Geschäftsleitung',
     storyTitle: 'Mein Weg',
     story: [
@@ -25,8 +25,8 @@ export default {
     maps: 'Zu Google Maps',
   },
   en: {
-    title: 'About us | HAWEN Engineering',
-    description: 'Find out about how HAWENEngineering developed.',
+    title: 'Hariet Wennmacher, FMEA Expert | HAWEN Engineering',
+    description: 'Hariet Wennmacher has run HAWEN Engineering in Wangen im Allgäu, Germany, since 2010. Read about the career, the partners and the location.',
     role: 'Management',
     storyTitle: 'My path',
     story: [

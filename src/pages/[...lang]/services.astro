@@ -12,7 +12,7 @@ export const getStaticPaths = langPaths;
 const { lang } = Astro.props;
 const t = services[lang];
 ---
-<Base lang={lang} path="/services" title={t.title} description={t.description}>
+<Base lang={lang} path="/services" name={t.heading} title={t.title} description={t.description}>
   <PageHero title={t.heading} text={t.intro}>
     <nav class="jump late" aria-label={t.heading}>
       {t.items.map((item) => <a href={`#${item.id}`}>{item.title}<Icon name="down" size={18} /></a>)}
