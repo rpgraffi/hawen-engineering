@@ -5,8 +5,8 @@ import { contact, href, type Lang } from '../i18n';
 import shared from '../content/shared';
 import Icon from './Icon.astro';
 import LangSwitch from './LangSwitch.astro';
-interface Props { lang: Lang; path: string }
-const { lang, path } = Astro.props;
+interface Props { lang: Lang; path: string; lost?: boolean }
+const { lang, path, lost } = Astro.props;
 const t = shared[lang];
 const links = [['/', 'Home'], ['/services', t.nav.services], ['/about', t.nav.about]];
 ---
@@ -14,7 +14,7 @@ const links = [['/', 'Home'], ['/services', t.nav.services], ['/about', t.nav.ab
   <div class="wrap bar">
     <a class="logo" href={href(lang)}><Image src={logo} alt="HAWEN Engineering" width={176} densities={[1, 2]} loading="eager" /></a>
     <nav class="menu" id="menu" popover>
-      {links.map(([to, label], i) => <a class="nav" style={`--i:${i}`} href={href(lang, to)} aria-current={to === path ? 'page' : undefined}>{label}</a>)}
+      {links.map(([to, label], i) => <a class="nav" style={`--i:${i}`} href={href(lang, to)} aria-current={to === path && !lost ? 'page' : undefined}>{label}</a>)}
       <a class="nav" style="--i:3" href="#contact">{t.nav.contact}</a>
     </nav>
     <LangSwitch lang={lang} path={path} />

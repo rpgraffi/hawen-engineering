@@ -8,6 +8,12 @@ const { name, class: cls = '' } = Astro.props;
     <path class="base" d="M8 86h80" />
     <g class="ball-x"><g class="ball-y"><circle class="accent" cx="17" cy="19" r="6" /></g></g>
   </>}
+  {name === 'lost' && <>
+    <path class="draw" pathLength="1" d="M8 26h18a2 2 0 0 1 2 2v12a2 2 0 0 0 2 2h17" />
+    <path class="draw" pathLength="1" d="M71 74h19" />
+    <path class="base" d="M8 86h80" />
+    <g class="ball-x"><g class="ball-y"><circle class="accent" cx="17" cy="19" r="6" /></g></g>
+  </>}
   {name === 'production' && <>
     <g transform="translate(33 35) rotate(42)">
       <g class="turn"><path class="accent" d="M-5.8-10H5.8L11.5 0 5.8 10H-5.8L-11.5 0Z" /><circle class="accent" r="3.5" /></g>
