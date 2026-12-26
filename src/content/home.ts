@@ -29,7 +29,7 @@ export default {
     facts: 'Fakten, die für sich sprechen',
     results: [['15', 'Jahre Erfahrung'], ['200', 'Projekte'], ['80', 'zufriedene Kunden']],
     team: {
-      text: 'Dank unserer langjährigen Zusammenarbeit mit OEMs und Zulieferern sowie einem ständigen Austausch innerhalb unseres breiten Netzwerks erhöhen wir kontinuierlich unseren Erfahrungsschatz und garantieren dadurch höchste Qualität.',
+      text: 'Dank unserer langjährigen Zusammenarbeit mit OEMs und Zulieferern sowie einem ständigen Austausch innerhalb unseres breiten Netzwerks erhöhen wir kontinuierlich unseren Erfahrungsschatz.',
       more: 'Mehr erfahren',
     },
     voices: { title: 'Projekte auf der ganzen Welt', sub: 'Stimmen unserer Kunden', prev: 'Vorherige Stimme', next: 'Nächste Stimme', countries: { China: 'China', France: 'Frankreich', Germany: 'Deutschland', Sweden: 'Schweden', Liechtenstein: 'Liechtenstein', Poland: 'Polen' } },
@@ -43,7 +43,7 @@ export default {
         ['safety', 'Funktionale Sicherheit', 'Analysen und Konzepte für sicherheitsrelevante Systeme', 'Nachvollziehbare Nachweise für Ihre Sicherheitsnormen'],
         ['requirements', 'Requirements Engineering', 'Klare Anforderungen vom Kunden bis zum Lieferanten', 'Weniger Rückfragen und teure Missverständnisse'],
       ],
-      gears: ['Verzahnung aller Kompetenzbereiche', 'Maximale Effizienz durch interdisziplinäre Nutzung der Arbeitsprodukte'],
+      gears: ['Verzahnung aller Kompetenzbereiche', 'Ergebnisse einer Analyse direkt in der nächsten nutzen'],
     },
     why: {
       title: 'Warum HAWEN Engineering?',
@@ -79,7 +79,7 @@ export default {
     facts: 'Facts that speak for themselves',
     results: [['15', 'years of experience'], ['200', 'projects'], ['80', 'satisfied customers']],
     team: {
-      text: 'Thanks to our long-standing cooperation with OEMs and suppliers as well as continuous exchange within our broad network, we are continuously increasing our wealth of experience and thus guarantee the highest quality.',
+      text: 'Thanks to our long-standing cooperation with OEMs and suppliers as well as continuous exchange within our broad network, we are continuously increasing our wealth of experience.',
       more: 'More about us',
     },
     voices: { title: 'Projects all over the world', sub: 'Feedback from our customers', prev: 'Previous quote', next: 'Next quote', countries: { China: 'China', France: 'France', Germany: 'Germany', Sweden: 'Sweden', Liechtenstein: 'Liechtenstein', Poland: 'Poland' } },
@@ -93,7 +93,7 @@ export default {
         ['safety', 'Functional safety', 'Analyses and concepts for safety-related systems', 'Traceable evidence for your safety standards'],
         ['requirements', 'Requirements Engineering', 'Clear requirements from customer to supplier', 'Fewer questions and costly misunderstandings'],
       ],
-      gears: ['Integration of all areas of expertise', 'Maximum efficiency through interdisciplinary use of work products'],
+      gears: ['Integration of all areas of expertise', 'Use the results of one analysis directly in the next'],
     },
     why: {
       title: 'Why HAWEN Engineering?',

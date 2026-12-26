@@ -9,7 +9,7 @@ export default {
     heading: 'FMEA moderation for development and production',
     lead: 'Your team knows the product. Hariet Wennmacher brings method, structure and a neutral view. Many opinions become one FMEA you can work with.',
     sections: [
-      { title: 'Who moderates', person: true, text: 'Hariet Wennmacher is an engineer and has run HAWEN Engineering since 2010. From 1996 to 1999 she worked in flight control testing at Liebherr Aerospace. She moderates in person, from preparation to the finished document.', link: ['More about Hariet Wennmacher', '/about'] },
+      { title: 'Who moderates', person: true, text: 'Hariet Wennmacher is an engineer and has run HAWEN Engineering since 2010. From 1996 to 1999 she worked in flight control testing at Liebherr Aerospace. She moderates every project herself, from preparation to the finished document.', link: ['More about Hariet Wennmacher', '/about'] },
       { title: 'When an external moderator pays off', cards: [
         ['Neutral between departments', 'Development, production and quality see risks differently. A moderator from outside takes no side.'],
         ['Your team thinks instead of taking notes', 'The experts talk about engineering. Structure, software and documentation are handled by the moderator.'],
