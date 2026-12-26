@@ -1,0 +1,21 @@
+{
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        { "key": "X-Content-Type-Options", "value": "nosniff" },
+        { "key": "X-Frame-Options", "value": "DENY" },
+        { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" },
+        { "key": "Permissions-Policy", "value": "camera=(), microphone=(), geolocation=()" }
+      ]
+    }
+  ],
+  "redirects": [
+    { "source": "/datenschutzerklaerung", "destination": "/datenschutz", "permanent": true },
+    { "source": "/:dir(template|utility-pages)/:path*", "destination": "/", "permanent": true },
+    { "source": "/en/:dir(template|utility-pages)/:path*", "destination": "/en", "permanent": true },
+    { "source": "/:page(checkout|paypal-checkout|order-confirmation)", "destination": "/", "permanent": true }
+  ]
+}

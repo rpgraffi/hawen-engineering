@@ -1,0 +1,20 @@
+---
+import Base from './Base.astro';
+import shared from '../content/shared';
+import type { Lang } from '../i18n';
+interface Props { lang: Lang; page: 'datenschutz' | 'impressum' }
+const { lang, page } = Astro.props;
+const files = import.meta.glob<{ frontmatter: { title: string; description: string }; Content: any }>('../content/legal/*.md', { eager: true });
+const { frontmatter, Content } = files[`../content/legal/${page}.${lang}.md`];
+---
+<Base lang={lang} path={`/${page}`} title={`${frontmatter.title} | HAWEN Engineering`} description={frontmatter.description}>
+  <div class="licenses-hero">
+    <div class="container-medium text-center">
+      <h1 class="color-white legal-title">{frontmatter.title}</h1>
+      <div class="color-white">{shared[lang].updated}</div>
+    </div>
+  </div>
+  <section class="section short">
+    <div class="container-medium-760px"><div class="rich-text w-richtext"><Content /></div></div>
+  </section>
+</Base>

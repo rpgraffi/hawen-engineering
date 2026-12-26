@@ -1,0 +1,17 @@
+{
+  "name": "hawen-engineering",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "altcha": "^3.9.2",
+    "altcha-lib": "^2.10.0",
+    "astro": "^7.4.1",
+    "three": "^0.188.0"
+  }
+}

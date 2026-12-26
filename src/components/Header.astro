@@ -1,0 +1,40 @@
+---
+import { Image } from 'astro:assets';
+import logo from '../assets/logo.png';
+import { contact, href, type Lang } from '../i18n';
+import shared from '../content/shared';
+import Button from './Button.astro';
+import LangSwitch from './LangSwitch.astro';
+interface Props { lang: Lang; path: string }
+const { lang, path } = Astro.props;
+const t = shared[lang];
+const links = [['/', 'Home'], ['/services', t.nav.services], ['/about', t.nav.about]];
+---
+<header class="header">
+  <div class="header-content">
+    <div class="split-content header-left">
+      <a class="brand" href={href(lang)}><Image class="logo" src={logo} alt="HAWEN Engineering" width={197} densities={[1, 2]} loading="eager" /></a>
+      <nav class="nav-menu" id="menu" popover>
+        <button class="menu-button" type="button" popovertarget="menu" popovertargetaction="hide" aria-label={t.close}>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12" /></svg>
+        </button>
+        {links.map(([to, label]) => <a class="nav-link" href={href(lang, to)} aria-current={to === path ? 'page' : undefined}>{label}</a>)}
+        <a class="nav-link" href="#contact">{t.nav.contact}</a>
+        <LangSwitch lang={lang} path={path} class="in-menu" />
+      </nav>
+    </div>
+    <div class="split-content header-right">
+      <LangSwitch lang={lang} path={path} class="in-header" />
+      <Button href={contact.phoneHref} class="main-header">{contact.phone}</Button>
+      <button class="menu-button" type="button" popovertarget="menu" aria-label={t.menu}>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16" /></svg>
+      </button>
+    </div>
+  </div>
+</header>
+<script>
+  const menu = document.getElementById('menu')!;
+  menu.addEventListener('click', (e) => {
+    if ((e.target as Element).closest('a') && menu.matches(':popover-open')) menu.hidePopover();
+  });
+</script>

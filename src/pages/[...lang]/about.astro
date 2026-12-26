@@ -1,0 +1,99 @@
+---
+import { Image } from 'astro:assets';
+import Base from '../../layouts/Base.astro';
+import Button from '../../components/Button.astro';
+import Contact from '../../components/Contact.astro';
+import Photo from '../../components/Photo.astro';
+import Socials from '../../components/Socials.astro';
+import car from '../../assets/photos/car.jpg';
+import conference from '../../assets/photos/conference.jpg';
+import map from '../../assets/photos/map.jpg';
+import dots from '../../assets/dots.svg';
+import about, { partners } from '../../content/about';
+import { contact, langPaths } from '../../i18n';
+
+export const getStaticPaths = langPaths;
+const { lang } = Astro.props;
+const t = about[lang];
+const faces = import.meta.glob<{ default: ImageMetadata }>('../../assets/partners/*.jpg', { eager: true });
+---
+<Base lang={lang} path="/about" title={t.title} description={t.description}>
+  <section class="section about-me-hero">
+    <div class="container-default w-container">
+      <div class="about-me-page-wrapper">
+        <div class="split-content about-me-page-left">
+          <div class="subtitle-wrapper hero"><div class="line-accent hero"></div><div class="subtitle hero">{t.role}</div></div>
+          <h1 class="title about-me-page">Hariet Wennmacher</h1>
+          <div class="about-me-social-media-wrapper">
+            <div class="about-me-social-media-text">{t.more}</div>
+            <div class="footer-social-media-grid"><Socials /></div>
+          </div>
+          <a class="scroll-down-link w-inline-block" href="#story" aria-label={t.down}>
+            <span class="scroll-down-icon-wrapper"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M19 12l-7 7-7-7" /></svg></span>
+          </a>
+        </div>
+        <div class="split-content about-me-page-right">
+          <div class="about-me-image-wrapper">
+            <Photo class="image about-me-page" src={car} alt={t.photos[0]} width={450} eager />
+            <div class="bg about-me-page-1"></div>
+            <img class="bg about-me-page-2" src={dots.src} alt="" width="326" height="354" />
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="bg about-me-page"></div>
+  </section>
+
+  <section class="section story" id="story">
+    <div class="container-default w-container">
+      <div class="top-content story">
+        <div class="split-content story-left" data-reveal>
+          <div class="subtitle-wrapper"><div class="line-accent"></div><div class="subtitle">{t.storyLabel}</div></div>
+          <h2 class="title story">{t.storyTitle}</h2>
+        </div>
+        <div class="split-content story-right" data-reveal>
+          {t.story.map(([title, text]) => <p class="paragraph story"><strong>{title}</strong><br />{text}</p>)}
+        </div>
+      </div>
+      <Photo src={conference} alt={t.photos[1]} width={1209} />
+    </div>
+    <div class="bg story"></div>
+  </section>
+
+  <section class="section my-clients">
+    <div class="container-small-600px text-center w-container">
+      <div data-reveal>
+        <div class="subtitle accent">{t.partnersLabel}</div>
+        <h2 class="title my-clients">{t.partnersTitle}</h2>
+        <p class="paragraph my-clients">{t.partnersText}</p>
+      </div>
+      <div class="services-grid partners" data-reveal>
+        {partners.map(([file, name, company]) => (
+          <div class="service-wrapper centered">
+            <div class="service-icon-wrapper"><Image class="profile-pic" src={faces[`../../assets/partners/${file}.jpg`].default} alt={name} width={100} height={100} densities={[1, 2]} fit="cover" /></div>
+            <h3 class="heading-size-h4 color-white">{name}</h3>
+            <p class="paragraph service">{company === 'FMEA Plus Akademie' && lang === 'en' ? 'FMEA Plus Academy' : company}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+    <div class="flex-vc"><Button href="#contact">{t.contact}</Button></div>
+  </section>
+
+  <section class="section">
+    <div class="container-default w-container">
+      <div class="mission-wrapper">
+        <div class="split-content mission-left" data-reveal>
+          <div class="subtitle-wrapper"><div class="line-accent"></div><div class="subtitle" role="heading" aria-level="2">{t.location}</div></div>
+          <p>HAWEN Engineering<br />Ing. Hariet Wennmacher<br />Kreuzkellerweg 36<br />D-88239 Wangen im Allgäu</p>
+          <Button href={contact.maps} external>{t.maps}</Button>
+        </div>
+        <div class="mission-images-wrapper">
+          <Photo class="image mission" wrapper="mission-1" src={map} alt={t.photos[2]} width={586} />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <Contact lang={lang} />
+</Base>

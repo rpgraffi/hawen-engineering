@@ -1,0 +1,63 @@
+---
+import '../styles/original.css';
+import '../styles/site.css';
+import { getImage } from 'astro:assets';
+import portrait from '../assets/photos/portrait.jpg';
+import medium from '../assets/fonts/dm-sans-medium.woff2?url';
+import bold from '../assets/fonts/dm-sans-bold.woff2?url';
+import regular from '../assets/fonts/dm-sans-regular.woff2?url';
+import { href, type Lang } from '../i18n';
+import shared from '../content/shared';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+interface Props { lang: Lang; path: string; title: string; description?: string; noindex?: boolean }
+const { lang, path, title, description, noindex } = Astro.props;
+const url = (l: Lang) => new URL(href(l, path), Astro.site).href.replace(/\/$/, path === '/' && l === 'de' ? '/' : '');
+const og = new URL((await getImage({ src: portrait, width: 1200, height: 630, fit: 'cover', format: 'jpg' })).src, Astro.site).href;
+---
+<!doctype html>
+<html lang={lang}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    {description && <meta name="description" content={description} />}
+    {noindex ? <meta name="robots" content="noindex" /> : (
+      <>
+        <link rel="canonical" href={url(lang)} />
+        <link rel="alternate" hreflang="x-default" href={url('de')} />
+        <link rel="alternate" hreflang="de" href={url('de')} />
+        <link rel="alternate" hreflang="en" href={url('en')} />
+        <meta property="og:url" content={url(lang)} />
+      </>
+    )}
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="HAWEN Engineering" />
+    <meta property="og:title" content={title} />
+    {description && <meta property="og:description" content={description} />}
+    <meta property="og:image" content={og} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#ffffff" />
+    <link rel="icon" href="/favicon.png" type="image/png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    {[regular, medium, bold].map((font) => <link rel="preload" href={font} as="font" type="font/woff2" crossorigin />)}
+    <script is:inline>document.documentElement.classList.add('js')</script>
+  </head>
+  <body>
+    <a class="skip" href="#main">{shared[lang].skip}</a>
+    <div class="page-wrapper">
+      <Header lang={lang} path={path} />
+      <main id="main"><slot /></main>
+      <Footer lang={lang} path={path} />
+    </div>
+    <script>
+      const seen = new IntersectionObserver((entries) => {
+        for (const entry of entries) if (entry.isIntersecting) {
+          entry.target.classList.add('in');
+          seen.unobserve(entry.target);
+        }
+      }, { rootMargin: '0px 0px -60px' });
+      document.querySelectorAll('[data-reveal], .image-wrapper').forEach((el) => seen.observe(el));
+    </script>
+  </body>
+</html>

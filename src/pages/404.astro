@@ -1,0 +1,18 @@
+---
+import Base from '../layouts/Base.astro';
+import Button from '../components/Button.astro';
+import shared from '../content/shared';
+import { href, type Lang } from '../i18n';
+const langs: Lang[] = ['de', 'en'];
+---
+<Base lang="de" path="/" title="404 | HAWEN Engineering" noindex>
+  <section class="section services-hero not-found">
+    {langs.map((lang) => (
+      <div class="container-small-600px text-center" lang={lang}>
+        <h1 class="title services">{shared[lang].notFound.title}</h1>
+        <p class="paragraph hero">{shared[lang].notFound.text}</p>
+        <Button href={href(lang)}>{shared[lang].notFound.back}</Button>
+      </div>
+    ))}
+  </section>
+</Base>

@@ -1,0 +1,10 @@
+---
+import { Image } from 'astro:assets';
+import type { ImageMetadata } from 'astro';
+interface Props { src: ImageMetadata; alt: string; width: number; class?: string; wrapper?: string; eager?: boolean }
+const { src, alt, width, class: cls, wrapper = '', eager } = Astro.props;
+---
+<div class={`image-wrapper ${wrapper}`}>
+  <div class="image-curtain"></div>
+  <Image src={src} alt={alt} class={cls} widths={[400, 800, 1200, width * 2]} width={width} sizes={`(max-width: ${width}px) 100vw, ${width}px`} loading={eager ? 'eager' : 'lazy'} />
+</div>

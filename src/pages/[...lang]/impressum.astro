@@ -1,0 +1,6 @@
+---
+import Legal from '../../layouts/Legal.astro';
+import { langPaths } from '../../i18n';
+export const getStaticPaths = langPaths;
+---
+<Legal lang={Astro.props.lang} page="impressum" />

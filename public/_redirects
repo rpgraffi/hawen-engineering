@@ -1,0 +1,9 @@
+/datenschutzerklaerung /datenschutz 301
+/datenschutzerklaerung/ /datenschutz 301
+/template/* / 301
+/utility-pages/* / 301
+/en/template/* /en 301
+/en/utility-pages/* /en 301
+/checkout / 301
+/paypal-checkout / 301
+/order-confirmation / 301

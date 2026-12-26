@@ -1,0 +1,84 @@
+---
+import dots from '../assets/dots.svg';
+import { contact, type Lang } from '../i18n';
+import shared from '../content/shared';
+import Socials from './Socials.astro';
+interface Props { lang: Lang }
+const { form: t, card } = shared[Astro.props.lang];
+---
+<section class="section contact" id="contact">
+  <div class="container-default w-container">
+    <div class="contact-wrapper">
+      <div class="contact-form w-form" data-reveal>
+        <h2 class="title contact">{t.title}</h2>
+        <form id="contact-form" action="/api/contact" method="post">
+          <div class="w-layout-grid contact-grid">
+            <input class="input w-input" type="text" name="name" placeholder={t.name} aria-label={t.name} autocomplete="name" maxlength="256" required />
+            <input class="input w-input" type="email" name="email" placeholder={t.email} aria-label={t.email} autocomplete="email" maxlength="256" required />
+            <input class="input w-input" type="text" name="company" placeholder={t.company} aria-label={t.company} autocomplete="organization" maxlength="256" required />
+            <textarea class="text-area w-input" name="message" placeholder={t.message} aria-label={t.message} maxlength="5000" required></textarea>
+            <input class="trap" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" />
+          </div>
+          <altcha-widget challenge="/api/contact" language={Astro.props.lang}></altcha-widget>
+          <div class="button-primary button-wrapper _2">
+            <button class="button-inside" type="submit" data-wait={t.sending}>{t.send}</button>
+            <span class="hover-button-primary"></span>
+          </div>
+        </form>
+        <div class="success-message w-form-done" role="status" tabindex="-1">{t.done}</div>
+        <div class="error-message w-form-fail" role="alert">{t.fail} <a href={`mailto:${contact.email}`}>{contact.email}</a></div>
+      </div>
+      <div class="split-content contact-right" data-reveal>
+        <div class="card contact">
+          <div class="subtitle-wrapper contact"><div class="line-accent"></div><div class="subtitle white">{card.email}</div></div>
+          <a class="contact-link" href={`mailto:${contact.email}`}>{contact.email}</a>
+          <div class="divider contact"></div>
+          <div class="subtitle-wrapper contact"><div class="line-accent"></div><div class="subtitle white">{card.phone}</div></div>
+          <a class="contact-link" href={contact.phoneHref}>{contact.phone}</a>
+          <div class="divider contact"></div>
+          <div class="subtitle-wrapper contact"><div class="line-accent"></div><div class="subtitle white">{card.social}</div></div>
+          <div class="social-media-grid"><Socials /></div>
+        </div>
+        <img class="bg contact" src={dots.src} alt="" width="326" height="354" loading="lazy" />
+      </div>
+    </div>
+  </div>
+</section>
+<script>
+  const form = document.getElementById('contact-form') as HTMLFormElement;
+  const box = form.parentElement!;
+  const done = box.querySelector<HTMLElement>('.w-form-done')!;
+  const fail = box.querySelector<HTMLElement>('.w-form-fail')!;
+  const button = form.querySelector('button')!;
+  const label = button.textContent;
+
+  const widget = form.querySelector('altcha-widget') as HTMLElement & { reset?: () => void };
+
+  new IntersectionObserver((entries, observer) => {
+    if (!entries.some((entry) => entry.isIntersecting)) return;
+    observer.disconnect();
+    import('altcha/i18n/de').then(() => import('altcha'));
+  }, { rootMargin: '600px' }).observe(form);
+
+  widget.addEventListener('statechange', (e) => {
+    if ((e as CustomEvent).detail.state === 'error') fail.style.display = 'block';
+  });
+
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    button.disabled = true;
+    button.textContent = button.dataset.wait!;
+    fail.style.display = 'none';
+    const ok = await fetch(form.action, { method: 'POST', body: new FormData(form) }).then((r) => r.ok, () => false);
+    button.disabled = false;
+    button.textContent = label;
+    if (ok) {
+      form.style.display = 'none';
+      done.style.display = 'block';
+      done.focus();
+    } else {
+      fail.style.display = 'block';
+      widget.reset?.();
+    }
+  });
+</script>

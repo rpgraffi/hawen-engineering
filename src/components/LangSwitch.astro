@@ -1,0 +1,10 @@
+---
+import { href, type Lang } from '../i18n';
+import shared from '../content/shared';
+interface Props { lang: Lang; path: string; class?: string }
+const { lang, path, class: cls = '' } = Astro.props;
+---
+<nav class={`lang-switch ${cls}`} aria-label={shared[lang].language}>
+  <a href={href('de', path)} hreflang="de" lang="de" aria-label="Deutsch" aria-current={lang === 'de' ? 'true' : undefined}>DE</a>
+  <a href={href('en', path)} hreflang="en" lang="en" aria-label="English" aria-current={lang === 'en' ? 'true' : undefined}>EN</a>
+</nav>
