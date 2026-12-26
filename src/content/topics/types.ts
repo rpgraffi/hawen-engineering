@@ -11,6 +11,7 @@ export interface Section {
 }
 export interface Topic {
   nav: string;
+  short: string;
   title: string;
   description: string;
   heading: string;

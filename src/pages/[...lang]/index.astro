@@ -25,7 +25,7 @@ export const getStaticPaths = langPaths;
 const { lang } = Astro.props;
 const t = home[lang];
 const services = href(lang, '/services');
-const pages: Record<string, string> = { risk: '/fmea-moderation', production: '/prozess-fmea', safety: '/funktionale-sicherheit', requirements: '/requirements-engineering' };
+const pages: Record<string, string> = { production: '/prozess-fmea', safety: '/funktionale-sicherheit', requirements: '/requirements-engineering' };
 const p = publications[lang];
 ---
 <Base lang={lang} path="/" title={t.title} description={t.description}>

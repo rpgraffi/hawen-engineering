@@ -47,6 +47,7 @@ h3 { font-size: 22px; line-height: 1.25; letter-spacing: -0.015em; }
 
 .wrap { width: min(100% - 48px, 1240px); margin-inline: auto; position: relative; }
 .section { padding-block: var(--space); }
+.section:not(.tint, .ink) + .section:not(.tint, .ink) { padding-top: 0; }
 .tint { --bg: var(--tint); background: var(--bg); }
 .ink { --bg: var(--ink); --text: #f3f7fb; --muted: #9aa8b7; --line: #1f2935; --accent-text: #74b4ee; background: var(--ink); color: var(--text); color-scheme: dark; }
 .head { display: grid; gap: 20px; max-width: 780px; margin-bottom: clamp(44px, 5vw, 72px); }
@@ -130,7 +131,7 @@ h3 { font-size: 22px; line-height: 1.25; letter-spacing: -0.015em; }
 .plus { color: var(--accent); }
 
 .tint .offer { background: #fff; --art-bg: #fff; }
-.offers { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+.offers { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
 .offer { position: relative; display: grid; grid-template-rows: auto auto 1fr auto; grid-row: span 4; grid-template-rows: subgrid; row-gap: 0; padding: 28px 26px 26px; border-radius: var(--radius); corner-shape: squircle; background: var(--tint); --art-bg: var(--tint); color: var(--text); isolation: isolate; overflow: hidden; transition: translate 0.6s var(--snap); }
 .offer::before { content: ''; position: absolute; inset: 0; z-index: -1; background: var(--ink); transform: translateY(101%); transition: transform 0.55s var(--soft); }
 .offer :is(.art, .go) { color: var(--text); }
@@ -489,19 +490,13 @@ details[open]::details-content { height: auto; opacity: 1; }
 .book h3 { font-size: clamp(24px, 2.4vw, 32px); }
 .book > p:not(.meta) { color: var(--muted); }
 
-.videos { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--gap); }
-.videos a { display: grid; gap: 12px; }
-.play-mark { position: relative; display: grid; place-items: center; aspect-ratio: 16 / 9; margin-bottom: 8px; border-radius: var(--radius); corner-shape: squircle; transition: transform 0.5s var(--snap); }
-.play-mark .icon { color: var(--accent); transition: transform 0.5s var(--bounce); }
-.play-mark i { position: absolute; right: 18px; bottom: 14px; font-style: normal; font-size: 15px; color: var(--muted); font-variant-numeric: tabular-nums; }
-.videos p { color: var(--muted); font-size: 16px; }
-.videos .out { display: flex; align-items: center; gap: 8px; color: var(--accent-text); font-weight: 500; }
 
 .article aside { position: sticky; top: 116px; display: grid; gap: 8px; justify-items: start; color: var(--muted); font-size: 16px; }
 .article aside a { margin-top: 12px; padding-block: 5px; color: var(--accent-text); }
 
 .check-toggle { position: fixed; left: 16px; bottom: 16px; z-index: 9; padding: 10px 16px; border: 0; border-radius: 14px; background: #ffd25e; color: #1d1500; font-size: 15px; font-weight: 500; box-shadow: 0 8px 28px -8px rgb(5 8 13 / 0.45); transition: transform 0.42s var(--snap); }
 .check-toggle:active { transform: scale(0.95); }
+.js:not(.show-checks) .check-only { display: none; }
 .show-checks span[data-check] { background: #ffd25e; color: #1d1500; border-radius: 4px; box-shadow: 0 0 0 3px #ffd25e; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
 .show-checks .case[data-check] { box-shadow: -20px 0 0 -14px #ffd25e; }
 
@@ -519,12 +514,10 @@ details[open]::details-content { height: auto; opacity: 1; }
 
 @media (hover: hover) {
   .rows a:hover { transform: translateX(10px); }
-  :is(.rows, .videos) a:hover .fly { transform: translateX(28px); }
-  :is(.rows, .videos) a:hover .fly.next { transform: none; transition-delay: 0.05s; }
-  .videos a:hover .fly.up { transform: translate(28px, -28px); }
-  .videos a:hover .fly.up.next { transform: none; }
-  .videos a:hover .play-mark { transform: translateY(-4px); }
-  .videos a:hover .play-mark .icon { transform: scale(1.18); }
+  .rows a:hover .fly { transform: translateX(28px); }
+  .rows a:hover .fly.next { transform: none; transition-delay: 0.05s; }
+  .rows a:hover .fly.up { transform: translate(28px, -28px); }
+  .rows a:hover .fly.up.next { transform: none; }
 }
 
 .js [data-reveal], .js [data-stagger] > * { opacity: 0; transform: translateY(26px); }
@@ -540,7 +533,6 @@ details[open]::details-content { height: auto; opacity: 1; }
   .bar { gap: 16px; }
 }
 @media (max-width: 1080px) {
-  .offers { grid-template-columns: 1fr 1fr; }
   .mesh { grid-template-columns: 92px 1fr; }
   .mesh > :is(p, .button) { grid-column: 2; }
   .mesh .art { grid-row: 1 / 4; align-self: start; }
@@ -589,7 +581,7 @@ details[open]::details-content { height: auto; opacity: 1; }
   .case-top { gap: 20px; }
   .case-top .art { width: 88px; }
   .case details { margin-left: 0; }
-  .cards, .videos { grid-template-columns: 1fr 1fr; }
+  .cards { grid-template-columns: 1fr 1fr; }
   .contact-side { gap: 40px; }
   .legal nav { position: static; display: flex; gap: 20px; }
   .footer li a { padding-block: 11px; }
@@ -599,6 +591,7 @@ details[open]::details-content { height: auto; opacity: 1; }
   .service, .lost .wrap { grid-template-columns: minmax(0, 1fr); }
   .stage { position: relative; top: 0; aspect-ratio: 16 / 9; }
   .stage .art { width: 32%; }
+  .offers { grid-template-columns: 1fr; }
   .field { height: 320px; -webkit-mask: radial-gradient(circle at 100% 0, #000 12%, transparent 62%); mask: radial-gradient(circle at 100% 0, #000 12%, transparent 62%); }
   .hero .field { top: auto; bottom: 90px; height: 560px; -webkit-mask: linear-gradient(to top right, transparent 32%, #000 70%, transparent 96%); mask: linear-gradient(to top right, transparent 32%, #000 70%, transparent 96%); }
   .stage .field { height: 100%; }
@@ -636,7 +629,7 @@ details[open]::details-content { height: auto; opacity: 1; }
   .logos { grid-template-columns: repeat(3, 1fr); }
   .logos li { height: 92px; padding: 0 12px; }
   .people { grid-template-columns: 1fr 1fr; }
-  .points.two, .cards, .cards.of-4, .videos { grid-template-columns: 1fr; }
+  .points.two, .cards, .cards.of-4 { grid-template-columns: 1fr; }
   .wall { columns: 1; }
   .cards li { padding: 24px 22px 28px; }
   :is(.case, .book) dl > div, .profile > div { grid-template-columns: 1fr; }

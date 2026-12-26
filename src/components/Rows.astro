@@ -1,15 +1,15 @@
 ---
 import Icon from './Icon.astro';
-interface Props { items: { href: string; title: string; text: string; meta?: string }[]; level?: 'h2' | 'h3' }
-const { items, level: Heading = 'h3' } = Astro.props;
+interface Props { items: { href: string; title: string; text: string; meta?: string }[]; external?: boolean; level?: 'h2' | 'h3' }
+const { items, external, level: Heading = 'h3' } = Astro.props;
 ---
 <ul class="rows" data-stagger>
   {items.map((item) => (
-    <li><a href={item.href}>
+    <li><a href={item.href} {...(external && { target: '_blank', rel: 'noopener' })}>
       {item.meta && <p class="meta">{item.meta}</p>}
       <Heading>{item.title}</Heading>
       <p>{item.text}</p>
-      <Icon name="arrow" size={22} />
+      <Icon name={external ? 'out' : 'arrow'} size={22} />
     </a></li>
   ))}
 </ul>

@@ -20,7 +20,7 @@ const { title, description, Content } = list[at];
 <Base lang={lang} path={`/wissen/${slug}`} name={title} trail={[[nav.knowledge, '/wissen']]} title={`${title} | HAWEN`} description={description} article>
   <PageHero title={title} text={description}><Crumbs slot="top" lang={lang} trail={[[nav.knowledge, '/wissen']]} name={title} /></PageHero>
   <section class="section"><div class="wrap split article">
-    <aside><p>{t.author}</p><p><Marked text={t.review} /></p><a class="line" href={href(lang, '/wissen')}>{t.all}</a></aside>
+    <aside><p>{t.author}</p><p class="check-only"><Marked text={t.review} /></p><a class="line" href={href(lang, '/wissen')}>{t.all}</a></aside>
     <article class="prose"><Content /></article>
   </div></section>
   <section class="section tint"><div class="wrap split">

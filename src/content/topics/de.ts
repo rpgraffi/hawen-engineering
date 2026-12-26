@@ -3,12 +3,13 @@ import type { Topic } from './types';
 export default {
   'fmea-moderation': {
     nav: 'FMEA-Moderation',
+    short: 'Neutral moderiert, sauber dokumentiert.',
     title: 'FMEA-Moderation, extern und erfahren | HAWEN Engineering',
     description: 'Externe FMEA-Moderatorin für Design-, Prozess- und Reverse FMEA. Hariet Wennmacher moderiert seit 2010, online und vor Ort, in Deutschland und international.',
     heading: 'FMEA-Moderation für Entwicklung und Produktion',
     lead: 'Ihr Team kennt das Produkt. Hariet Wennmacher bringt Methode, Struktur und den neutralen Blick mit. So wird aus vielen Meinungen eine FMEA, mit der Sie arbeiten können.',
     sections: [
-      { title: 'Wer moderiert', person: true, text: 'Hariet Wennmacher ist Ingenieurin und leitet HAWEN Engineering seit 2010. Vorher arbeitete sie bei Liebherr Aerospace im Test der Flugsteuerung. Sie moderiert selbst, von der Vorbereitung bis zum fertigen Dokument.', link: ['Mehr über Hariet Wennmacher', '/about'] },
+      { title: 'Wer moderiert', person: true, text: 'Hariet Wennmacher ist Ingenieurin und leitet HAWEN Engineering seit 2010. Von 1996 bis 1999 arbeitete sie bei Liebherr Aerospace im Test der Flugsteuerung. Sie moderiert selbst, von der Vorbereitung bis zum fertigen Dokument.', link: ['Mehr über Hariet Wennmacher', '/about'] },
       { title: 'Wann sich eine externe Moderation lohnt', cards: [
         ['Neutral zwischen den Abteilungen', 'Entwicklung, Fertigung und Qualität sehen Risiken verschieden. Eine Moderatorin von außen vertritt keine Seite.'],
         ['Ihr Team denkt mit statt mitzuschreiben', 'Die Fachleute reden über Technik. Struktur, Software und Dokumentation liegen bei der Moderation.'],
@@ -40,12 +41,8 @@ export default {
     quote: 5,
     faq: [
       ['Was macht ein FMEA-Moderator?', 'Der Moderator oder die Moderatorin führt das Team durch die Methode, stellt die richtigen Fragen und dokumentiert die Ergebnisse. Das Fachwissen und die Entscheidung über Risiken bleiben beim Team.'],
-      ['Wann brauche ich einen externen FMEA-Moderator?', 'Wenn intern Zeit oder Methodenerfahrung fehlt, wenn Abteilungen verschiedene Interessen haben oder wenn ein Kunde eine belastbare FMEA fordert.'],
       ['Was kostet eine FMEA-Moderation?', 'Das hängt vom Umfang ab: Größe des Systems oder Prozesses, Zahl der Workshops, vorhandene Unterlagen, Software und Reiseaufwand. Nach dem Erstgespräch erhalten Sie ein Angebot mit klar beschriebenem Umfang.'],
       ['Wie lange dauert eine FMEA?', 'Ein kleiner, klar abgegrenzter Umfang braucht wenige Termine. Ein komplettes System begleitet die Entwicklung über Monate. Entscheidend sind Abgrenzung, Vorbereitung und die Verfügbarkeit des Teams.'],
-      ['Welche Unterlagen werden benötigt?', 'Hilfreich sind Zeichnungen oder Prozessablauf, Anforderungen und Erfahrungen aus früheren Projekten. Fehlende Unterlagen sind kein Hindernis für das Erstgespräch.'],
-      ['Welche Software wird eingesetzt?', 'Wir arbeiten vor allem mit APIS IQ, außerdem mit PLATO SCIO, IQS und medini analyze. Wenn Sie ein eigenes System haben, klären wir vorab, wie wir darin arbeiten.'],
-      ['Kann eine FMEA online moderiert werden?', 'Ja. Kurze Termine, ein kleines Kernteam und eine gut vorbereitete Struktur sind online besonders wichtig.'],
       ['Was zeichnet einen guten FMEA-Moderator aus?', 'Methodensicherheit, technisches Verständnis, gutes Zuhören und der Mut nachzufragen. Außerdem ein Gefühl dafür, wann ein Thema ausreichend tief besprochen ist.'],
       ['Wie unterscheiden sich Design- und Prozess-FMEA?', 'Die Design-FMEA fragt, ob das Produkt richtig ausgelegt ist. Die Prozess-FMEA fragt, ob es sicher richtig hergestellt wird.'],
       ['Wie bekomme ich ein Angebot?', 'Schreiben Sie kurz, worum es geht, wann Sie starten möchten und ob es Vorgaben Ihres Kunden gibt. [[Sie erhalten innerhalb von zwei Arbeitstagen eine Antwort.]]'],
@@ -54,6 +51,7 @@ export default {
   },
   'design-fmea': {
     nav: 'Design-FMEA',
+    short: 'Risiken finden, solange Änderungen noch leicht sind.',
     title: 'Design-FMEA moderieren lassen | HAWEN Engineering',
     description: 'Moderation von Design-FMEAs für System, Baugruppe, Elektronik und Software. Risiken früh in der Entwicklung finden, nach AIAG und VDA.',
     heading: 'Design-FMEA, solange Änderungen noch leicht sind',
@@ -86,6 +84,7 @@ export default {
   },
   'prozess-fmea': {
     nav: 'Prozess-FMEA',
+    short: 'Fehler in Fertigung und Montage vermeiden.',
     title: 'Prozess-FMEA für Fertigung und Montage | HAWEN Engineering',
     description: 'Moderation von Prozess-FMEAs für Fertigung und Montage. Verbunden mit Prozessablauf, Besonderen Merkmalen und Produktionslenkungsplan nach IATF 16949.',
     heading: 'Prozess-FMEA, die in der Fertigung ankommt',
@@ -115,6 +114,7 @@ export default {
   },
   'reverse-fmea': {
     nav: 'Reverse FMEA',
+    short: 'An der Linie prüfen, ob die FMEA stimmt.',
     title: 'Reverse FMEA an der Linie | HAWEN Engineering',
     description: 'Reverse FMEA mit externer Moderation: Prüfen Sie direkt an der Linie, ob Ihre Prozess-FMEA stimmt und die Maßnahmen gegen Fehler wirklich greifen.',
     heading: 'Reverse FMEA: Stimmt das Papier mit der Praxis?',
@@ -143,6 +143,7 @@ export default {
   },
   'fmea-training': {
     nav: 'FMEA-Training',
+    short: 'Teams und Moderatoren sicher in der Methode machen.',
     title: 'FMEA-Training und Moderatorenschulung | HAWEN Engineering',
     description: 'FMEA-Schulung für Teams, Ausbildung und Coaching für FMEA-Moderatoren und Training für APIS IQ. Angepasst an Ihre Projekte, online oder vor Ort.',
     heading: 'FMEA-Training an Ihren eigenen Projekten',
@@ -171,6 +172,7 @@ export default {
   },
   'funktionale-sicherheit': {
     nav: 'Funktionale Sicherheit',
+    short: 'FMEDA, Fehlerbaum und Sicherheitskonzepte.',
     title: 'Funktionale Sicherheit, FMEDA und FTA | HAWEN Engineering',
     description: 'Unterstützung bei funktionaler Sicherheit nach ISO 26262 und IEC 61508: FMEDA, FTA, DRBFM sowie funktionale und technische Sicherheitskonzepte.',
     heading: 'Funktionale Sicherheit auf solider Risikoanalyse',
@@ -182,7 +184,7 @@ export default {
         ['FTA', 'Welche Kombination von Fehlern führt zum gefährlichen Ereignis?', 'Fehlerbaum mit kritischen Pfaden'],
         ['DRBFM', 'Was bewirkt eine Änderung an einem bewährten Design?', 'Bewertete Änderungen und Tests'],
       ] } },
-      { title: 'Unsere Unterstützung', tint: true, list: ['Funktionale Sicherheitskonzepte', 'Technische Sicherheitskonzepte', 'FMEDA Erstellung', 'FTA Erstellung', 'DRBFM Erstellung', 'Abgleich von FMEA und Sicherheitsanforderungen'] },
+      { title: 'Unsere Unterstützung', tint: true, list: ['Funktionale Sicherheitskonzepte', 'Technische Sicherheitskonzepte', 'FMEDA, FTA und DRBFM', 'Abgleich von FMEA und Sicherheitsanforderungen'] },
       { title: 'Warum FMEA und Sicherheit zusammengehören', text: 'Oft entstehen beide Analysen in getrennten Teams, mit verschiedenen Begriffen und doppelter Arbeit. Hariet Wennmacher kennt beide Seiten und baut Strukturen, die sich in beiden Analysen nutzen lassen.', link: ['Veröffentlichung zum Thema', '/publikationen'] },
       { title: 'Normen, mit denen wir arbeiten', cards: [
         ['ISO 26262', 'Funktionale Sicherheit für Straßenfahrzeuge, von der Konzeptphase bis zur Produktion.'],
@@ -200,6 +202,7 @@ export default {
   },
   'requirements-engineering': {
     nav: 'Requirements Engineering',
+    short: 'Anforderungen klar und prüfbar beschreiben.',
     title: 'Requirements Engineering für Technikteams | HAWEN Engineering',
     description: 'Anforderungen ermitteln, klar formulieren, prüfen und verwalten, vom Kunden bis zum Lieferanten. Verbunden mit FMEA und funktionaler Sicherheit.',
     heading: 'Anforderungen, die alle gleich verstehen',

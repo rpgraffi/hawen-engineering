@@ -3,9 +3,9 @@ import Base from '../../layouts/Base.astro';
 import Button from '../../components/Button.astro';
 import Contact from '../../components/Contact.astro';
 import Crumbs from '../../components/Crumbs.astro';
-import Icon from '../../components/Icon.astro';
 import Marked from '../../components/Marked.astro';
 import PageHero from '../../components/PageHero.astro';
+import Rows from '../../components/Rows.astro';
 import publications, { book, videos, watch } from '../../content/publications';
 import shared from '../../content/shared';
 import { langPaths } from '../../i18n';
@@ -32,18 +32,9 @@ const name = shared[lang].nav.publications;
       <div class="actions"><Button href={book.doi} icon="out" external>{t.toBook}</Button><Button href={book.source} icon="out" kind="ghost" external>{t.toSource}</Button></div>
     </div>
   </div></section>
-  <section class="section tint"><div class="wrap">
-    <div class="head"><h2 data-reveal>{t.videoTitle}</h2><p class="lead" data-reveal>{t.videoText}</p></div>
-    <ul class="videos" data-stagger>
-      {videos.map((video, i) => (
-        <li><a href={watch(video.id)} target="_blank" rel="noopener">
-          <span class="play-mark ink"><Icon name="play" size={34} /><i>{video.length}</i></span>
-          <h3>{t.videos[i]}</h3>
-          <p lang="de">{video.name}, {t.channel}</p>
-          <p class="out">{t.watch}<Icon name="out" size={18} /></p>
-        </a></li>
-      ))}
-    </ul>
+  <section class="section tint"><div class="wrap split">
+    <div class="split-side"><h2 data-reveal>{t.videoTitle}</h2><p class="lead" data-reveal>{t.videoText}</p></div>
+    <Rows external items={videos.map((video, i) => ({ href: watch(video.id), title: t.videos[i], text: `${video.name}, ${t.channel}`, meta: `YouTube, ${video.length}` }))} />
   </div></section>
   <Contact lang={lang} />
 </Base>

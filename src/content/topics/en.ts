@@ -3,12 +3,13 @@ import type { Topic } from './types';
 export default {
   'fmea-moderation': {
     nav: 'FMEA moderation',
+    short: 'Neutral facilitation, clean documentation.',
     title: 'External FMEA Moderator in Germany | HAWEN Engineering',
     description: 'Hire an external FMEA facilitator for DFMEA, PFMEA and reverse FMEA. Hariet Wennmacher has moderated since 2010, online and on site, in Germany and abroad.',
     heading: 'FMEA moderation for development and production',
     lead: 'Your team knows the product. Hariet Wennmacher brings method, structure and a neutral view. Many opinions become one FMEA you can work with.',
     sections: [
-      { title: 'Who moderates', person: true, text: 'Hariet Wennmacher is an engineer and has run HAWEN Engineering since 2010. Before that she worked in flight control testing at Liebherr Aerospace. She moderates in person, from preparation to the finished document.', link: ['More about Hariet Wennmacher', '/about'] },
+      { title: 'Who moderates', person: true, text: 'Hariet Wennmacher is an engineer and has run HAWEN Engineering since 2010. From 1996 to 1999 she worked in flight control testing at Liebherr Aerospace. She moderates in person, from preparation to the finished document.', link: ['More about Hariet Wennmacher', '/about'] },
       { title: 'When an external moderator pays off', cards: [
         ['Neutral between departments', 'Development, production and quality see risks differently. A moderator from outside takes no side.'],
         ['Your team thinks instead of taking notes', 'The experts talk about engineering. Structure, software and documentation are handled by the moderator.'],
@@ -40,12 +41,8 @@ export default {
     quote: 5,
     faq: [
       ['What does an FMEA moderator do?', 'The moderator, also called a facilitator, leads the team through the method, asks the right questions and documents the results. Technical knowledge and decisions about risk stay with the team.'],
-      ['When do I need an external FMEA moderator?', 'When time or experience is short, when departments have different interests, or when a customer asks for a robust FMEA.'],
       ['What does FMEA moderation cost?', 'It depends on the scope: size of the system or process, number of workshops, existing documents, software and travel. After the first call you receive a quote with a clearly described scope.'],
       ['How long does an FMEA take?', 'A small, well-defined scope needs a few sessions. A complete system accompanies development for months. Scope, preparation and the availability of the team make the difference.'],
-      ['Which documents are needed?', 'Drawings or a process flow, requirements and experience from earlier projects are helpful. Missing documents are no obstacle to a first call.'],
-      ['Which software do you use?', 'We mainly work with APIS IQ, and also with PLATO SCIO, IQS and medini analyze. If you use your own system, we agree in advance how to work in it.'],
-      ['Can an FMEA be moderated online?', 'Yes. Short sessions, a small core team and a well-prepared structure matter even more online.'],
       ['What makes a good FMEA moderator?', 'A sure grasp of the method, technical understanding, good listening and the courage to ask again. Also a feeling for when a topic has been discussed deeply enough.'],
       ['How do design and process FMEA differ?', 'The design FMEA asks whether the product is designed correctly. The process FMEA asks whether it is reliably made correctly.'],
       ['How do I get a quote?', 'Tell us briefly what it is about, when you want to start and whether your customer has specific requirements. [[You will receive an answer within two working days.]]'],
@@ -54,6 +51,7 @@ export default {
   },
   'design-fmea': {
     nav: 'Design FMEA',
+    short: 'Find risks while changes are still easy.',
     title: 'Design FMEA (DFMEA) Facilitator | HAWEN Engineering',
     description: 'DFMEA facilitation for systems, assemblies, electronics and software. Find risks early in development, in line with the AIAG and VDA handbook.',
     heading: 'Design FMEA while changes are still easy',
@@ -86,6 +84,7 @@ export default {
   },
   'prozess-fmea': {
     nav: 'Process FMEA',
+    short: 'Prevent failures in manufacturing and assembly.',
     title: 'Process FMEA (PFMEA) Consultant | HAWEN Engineering',
     description: 'PFMEA facilitation for manufacturing and assembly. Linked to process flow, special characteristics and control plan in line with IATF 16949.',
     heading: 'Process FMEA that reaches the shop floor',
@@ -115,6 +114,7 @@ export default {
   },
   'reverse-fmea': {
     nav: 'Reverse FMEA',
+    short: 'Check at the line whether the FMEA is right.',
     title: 'Reverse FMEA at the Line | HAWEN Engineering',
     description: 'Reverse FMEA with external facilitation: check right at the line whether your process FMEA is correct and your actions against failures really work.',
     heading: 'Reverse FMEA: does the paper match reality?',
@@ -143,6 +143,7 @@ export default {
   },
   'fmea-training': {
     nav: 'FMEA training',
+    short: 'Make teams and moderators confident in the method.',
     title: 'FMEA Training and Moderator Coaching | HAWEN Engineering',
     description: 'FMEA training for teams, training and coaching for FMEA moderators, and APIS IQ training. Tailored to your projects, online or on site.',
     heading: 'FMEA training on your own projects',
@@ -171,6 +172,7 @@ export default {
   },
   'funktionale-sicherheit': {
     nav: 'Functional safety',
+    short: 'FMEDA, fault tree and safety concepts.',
     title: 'Functional Safety, FMEDA and FTA | HAWEN Engineering',
     description: 'Support with functional safety in line with ISO 26262 and IEC 61508: FMEDA, FTA, DRBFM, functional and technical safety concepts.',
     heading: 'Functional safety built on solid risk analysis',
@@ -182,7 +184,7 @@ export default {
         ['FTA', 'Which combination of faults leads to the dangerous event?', 'Fault tree with critical paths'],
         ['DRBFM', 'What does a change to a proven design cause?', 'Assessed changes and tests'],
       ] } },
-      { title: 'How we support you', tint: true, list: ['Functional safety concepts', 'Technical safety concepts', 'FMEDA creation', 'FTA creation', 'DRBFM creation', 'Alignment of FMEA and safety requirements'] },
+      { title: 'How we support you', tint: true, list: ['Functional safety concepts', 'Technical safety concepts', 'FMEDA, FTA and DRBFM', 'Alignment of FMEA and safety requirements'] },
       { title: 'Why FMEA and safety belong together', text: 'Both analyses are often made in separate teams, with different terms and double work. Hariet Wennmacher knows both sides and builds structures that serve both analyses.', link: ['Publication on this topic', '/publikationen'] },
       { title: 'Standards we work with', cards: [
         ['ISO 26262', 'Functional safety for road vehicles, from the concept phase to production.'],
@@ -200,6 +202,7 @@ export default {
   },
   'requirements-engineering': {
     nav: 'Requirements engineering',
+    short: 'Describe requirements clearly and testably.',
     title: 'Requirements Engineering for Teams | HAWEN Engineering',
     description: 'Gather, write, check and manage requirements, from customer to supplier. Connected with FMEA and functional safety for engineering teams.',
     heading: 'Requirements everyone understands the same way',

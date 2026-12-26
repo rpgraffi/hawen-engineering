@@ -6,7 +6,6 @@ const { name, size = 20 } = Astro.props;
   {name === 'arrow' && <><g class="fly"><path d="M4 12h16M13 5l7 7-7 7" /></g><g class="fly next"><path d="M4 12h16M13 5l7 7-7 7" /></g></>}
   {name === 'out' && <><g class="fly up"><path d="M6 18 18 6M8 6h10v10" /></g><g class="fly up next"><path d="M6 18 18 6M8 6h10v10" /></g></>}
   {name === 'down' && <g class="drop"><path d="M12 4v16M19 13l-7 7-7-7" /></g>}
-  {name === 'play' && <path class="go-play" d="M7 4.500 19 12 7 19.500Z" />}
   {name === 'plus' && <g class="cross"><path d="M5 12h14" /><path class="upright" d="M12 5v14" /></g>}
   {name === 'prev' && <path d="M20 12H4M11 5l-7 7 7 7" />}
   {name === 'next' && <path d="M4 12h16M13 5l7 7-7 7" />}

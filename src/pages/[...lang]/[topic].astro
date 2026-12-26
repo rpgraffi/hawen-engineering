@@ -41,7 +41,7 @@ const half = Math.ceil(t.sections.length / 2);
   <Faq title={s.faq} items={t.faq} />
   <section class="section"><div class="wrap split">
     <h2 data-reveal>{s.related}</h2>
-    <Rows items={t.related.map((slug) => ({ href: href(lang, `/${slug}`), title: topics[lang][slug].nav, text: topics[lang][slug].heading }))} />
+    <Rows items={t.related.map((slug) => ({ href: href(lang, `/${slug}`), title: topics[lang][slug].nav, text: topics[lang][slug].short }))} />
   </div></section>
   <Contact lang={lang} />
 </Base>

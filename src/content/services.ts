@@ -13,7 +13,7 @@ export default {
     toolsTitle: 'Unsere Tools',
     items: [
       { id: 'risk', title: 'Technische Risikoanalyse', blocks: [
-        ['Maximal effiziente Moderation von Design und Prozess FMEAs', 'Empathisches Coaching von FMEA Moderatoren', 'Auf Ihre Projekte angepasstes FMEA Methodentraining', 'Individuelles FMEA Moderatorentraining', 'Auf Ihre Wünsche angepasstes Tooltraining für APIS IQ RM 6.0 – 7.0', 'Reverse FMEA', 'FMEDA Erstellung', 'FTA Erstellung', 'DRBFM Erstellung'],
+        ['Maximal effiziente Moderation von Design- und Prozess-FMEAs', 'Empathisches Coaching von FMEA-Moderatoren', 'Auf Ihre Projekte angepasstes FMEA-Methodentraining', 'Individuelles FMEA-Moderatorentraining', 'Auf Ihre Wünsche angepasstes Tooltraining für APIS IQ RM 6.0 – 7.0', 'Reverse FMEA', 'Erstellung von FMEDA, FTA und DRBFM'],
         'Wir bleiben für Sie kontinuierlich am Ball und unterstützen Sie mit neuesten Methodenkenntnissen nach AIAG und VDA Handbuch 2019, IATF 16949, ISO 21448 (SOTIF), IEC 61508 und ISO 26262:2018',
       ] },
       { id: 'production', title: 'Produktionsplanung', blocks: [
