@@ -4,7 +4,7 @@ import { solveChallenge } from 'altcha-lib';
 import { deriveKey } from 'altcha-lib/algorithms/pbkdf2';
 import { handleChallenge, handleContact } from '../lib/contact.js';
 
-const env = { RESEND_API_KEY: 'test', CONTACT_FROM: 'web@example.com', ALTCHA_HMAC_KEY: 'secret' };
+const env = { RESEND_API_KEY: 'test' };
 const valid = { name: 'Ada', email: 'ada@example.com', company: 'ACME', message: 'Hallo' };
 
 async function captcha(vars = env) {
@@ -53,7 +53,7 @@ test('reports failure when mail is not set up or not accepted', async () => {
 test('needs a real captcha answer and takes each one only once', async () => {
   const altcha = await captcha();
   assert.equal((await post({ ...valid, altcha })).status, 200);
-  for (const bad of [altcha, undefined, 'x', await captcha({ ALTCHA_HMAC_KEY: 'other' })]) {
+  for (const bad of [altcha, undefined, 'x', await captcha({ RESEND_API_KEY: 'other' })]) {
     const { status, sent } = await post(bad ? { ...valid, altcha: bad } : valid);
     assert.equal(status, 400);
     assert.equal(sent.length, 0);

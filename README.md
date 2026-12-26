@@ -13,15 +13,9 @@ Texts live in `src/content`, contact data in `src/i18n.ts`.
 
 ## Contact form
 
-`/api/contact` hands out an ALTCHA captcha, checks it and sends the message with Resend. Set these on the host:
+`/api/contact` hands out an ALTCHA captcha, checks it and sends the message with Resend. Set `RESEND_API_KEY` (from resend.com) on the host, and verify the domain at Resend so it may send as `website@hawen-engineering.com`.
 
-| Name | What |
-| --- | --- |
-| `ALTCHA_HMAC_KEY` | any long random text |
-| `RESEND_API_KEY` | key from resend.com |
-| `CONTACT_FROM` | sender on a domain verified at Resend |
-
-Without them the form shows the email address instead.
+Without the key the form shows the email address instead.
 
 ## Hosting
 
