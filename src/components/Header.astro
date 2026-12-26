@@ -3,7 +3,7 @@ import { Image } from 'astro:assets';
 import logo from '../assets/logo.png';
 import { contact, href, type Lang } from '../i18n';
 import shared from '../content/shared';
-import Button from './Button.astro';
+import Icon from './Icon.astro';
 import LangSwitch from './LangSwitch.astro';
 interface Props { lang: Lang; path: string }
 const { lang, path } = Astro.props;
@@ -11,30 +11,32 @@ const t = shared[lang];
 const links = [['/', 'Home'], ['/services', t.nav.services], ['/about', t.nav.about]];
 ---
 <header class="header">
-  <div class="header-content">
-    <div class="split-content header-left">
-      <a class="brand" href={href(lang)}><Image class="logo" src={logo} alt="HAWEN Engineering" width={197} densities={[1, 2]} loading="eager" /></a>
-      <nav class="nav-menu" id="menu" popover>
-        <button class="menu-button" type="button" popovertarget="menu" popovertargetaction="hide" aria-label={t.close}>
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12" /></svg>
-        </button>
-        {links.map(([to, label]) => <a class="nav-link" href={href(lang, to)} aria-current={to === path ? 'page' : undefined}>{label}</a>)}
-        <a class="nav-link" href="#contact">{t.nav.contact}</a>
-        <LangSwitch lang={lang} path={path} class="in-menu" />
-      </nav>
-    </div>
-    <div class="split-content header-right">
-      <LangSwitch lang={lang} path={path} class="in-header" />
-      <Button href={contact.phoneHref} class="main-header">{contact.phone}</Button>
-      <button class="menu-button" type="button" popovertarget="menu" aria-label={t.menu}>
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16" /></svg>
-      </button>
-    </div>
+  <div class="wrap bar">
+    <a class="logo" href={href(lang)}><Image src={logo} alt="HAWEN Engineering" width={176} densities={[1, 2]} loading="eager" /></a>
+    <nav class="menu" id="menu" popover>
+      {links.map(([to, label], i) => <a class="nav" style={`--i:${i}`} href={href(lang, to)} aria-current={to === path ? 'page' : undefined}>{label}</a>)}
+      <a class="nav" style="--i:3" href="#contact">{t.nav.contact}</a>
+    </nav>
+    <LangSwitch lang={lang} path={path} />
+    <a class="call" href={contact.phoneHref} aria-label={contact.phone}><Icon name="phone" size={18} /><span>{contact.phone}</span></a>
+    <button class="burger" type="button" popovertarget="menu" aria-label={t.menu}><span></span><span></span></button>
   </div>
 </header>
 <script>
+  const header = document.querySelector<HTMLElement>('.header')!;
   const menu = document.getElementById('menu')!;
   menu.addEventListener('click', (e) => {
     if ((e.target as Element).closest('a') && menu.matches(':popover-open')) menu.hidePopover();
   });
+  let last = scrollY;
+  const update = () => {
+    const y = Math.max(0, scrollY);
+    header.toggleAttribute('data-solid', y > 24);
+    if (Math.abs(y - last) < 8) return;
+    header.toggleAttribute('data-away', y > last && y > 400 && !menu.matches(':popover-open'));
+    last = y;
+  };
+  addEventListener('scroll', update, { passive: true });
+  header.addEventListener('focusin', () => header.removeAttribute('data-away'));
+  update();
 </script>

@@ -1,56 +1,44 @@
 ---
 import Base from '../../layouts/Base.astro';
+import Art from '../../components/Art.astro';
 import Contact from '../../components/Contact.astro';
+import Field from '../../components/Field.astro';
+import Icon from '../../components/Icon.astro';
+import PageHero from '../../components/PageHero.astro';
 import services, { tools } from '../../content/services';
 import { langPaths } from '../../i18n';
 
 export const getStaticPaths = langPaths;
 const { lang } = Astro.props;
 const t = services[lang];
-const icons = import.meta.glob<{ default: ImageMetadata }>('../../assets/services/*-dark.svg', { eager: true });
 ---
 <Base lang={lang} path="/services" title={t.title} description={t.description}>
-  <section class="section services-hero">
-    <div class="container-small-600px text-center w-container">
-      <h1 class="title services">{t.heading}</h1>
-      <p class="paragraph services" set:html={t.introHtml} />
-    </div>
-  </section>
+  <PageHero title={t.heading} text={t.intro}>
+    <nav class="jump late" aria-label={t.heading}>
+      {t.items.map((item) => <a href={`#${item.id}`}>{item.title}<Icon name="down" size={18} /></a>)}
+    </nav>
+  </PageHero>
 
-  <section class="section services">
-    <div class="container-default w-container">
-      <div class="services-page-wrapper">
-        <div class="services-grid">
-          {t.items.map((item) => (
-            <article class="service-wrapper" id={item.id} data-reveal>
-              <div class="service-icon-wrapper"><img class="my-service-icon" src={icons[`../../assets/services/${item.id}-dark.svg`].default.src} alt="" /></div>
-              <h2 class="title service heading-size-h3">{item.title}</h2>
-              <p class="paragraph caption">{item.caption}</p>
-              <div class="w-richtext">
-                {item.blocks.map((block) => Array.isArray(block) ? <ul>{block.map((line) => <li>{line}</li>)}</ul> : <p>{block}</p>)}
-              </div>
-            </article>
-          ))}
+  <div class="wrap">
+    {t.items.map((item) => (
+      <article class="service" id={item.id} data-art-host>
+        <div class="stage ink"><Field /><Art name={item.id} /></div>
+        <div class="service-text" data-stagger>
+          <h2>{item.title}</h2>
+          {item.blocks.map((block) => Array.isArray(block)
+            ? <ul class={block.length > 5 ? 'points two' : 'points'}>{block.map((line) => <li>{line}</li>)}</ul>
+            : <p>{block}</p>)}
         </div>
-      </div>
+      </article>
+    ))}
+  </div>
+
+  <section class="section tint">
+    <div class="wrap tools">
+      <h2 data-reveal>{t.toolsTitle}</h2>
+      <ul data-stagger>{tools.map((tool) => <li>{tool}</li>)}</ul>
     </div>
   </section>
-
-  <section class="section services">
-    <div class="container-default w-container">
-      <div class="testimonials-wrapper" data-reveal>
-        <div class="subtitle testimonials">{t.toolsLabel}</div>
-        <h2 class="title testimonials">{t.toolsTitle}</h2>
-      </div>
-      <div class="services-page-wrapper nopadding">
-        <div class="services-grid" data-reveal>
-          {tools.map((tool) => <div class="service-wrapper"><h3 class="title service heading-size-h3">{tool}</h3></div>)}
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <div class="spacer cta-bottom"></div>
 
   <Contact lang={lang} />
 </Base>

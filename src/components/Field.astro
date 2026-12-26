@@ -1,0 +1,5 @@
+<canvas class="field" data-field aria-hidden="true"></canvas>
+<script>
+  import { start } from '../scripts/field';
+  document.querySelectorAll<HTMLCanvasElement>('[data-field]').forEach(start);
+</script>

@@ -1,20 +1,22 @@
 ---
 import Base from './Base.astro';
+import PageHero from '../components/PageHero.astro';
 import shared from '../content/shared';
-import type { Lang } from '../i18n';
+import { href, type Lang } from '../i18n';
 interface Props { lang: Lang; page: 'datenschutz' | 'impressum' }
 const { lang, page } = Astro.props;
 const files = import.meta.glob<{ frontmatter: { title: string; description: string }; Content: any }>('../content/legal/*.md', { eager: true });
 const { frontmatter, Content } = files[`../content/legal/${page}.${lang}.md`];
+const pages = [['impressum', shared[lang].footer.imprint], ['datenschutz', shared[lang].footer.privacy]];
 ---
 <Base lang={lang} path={`/${page}`} title={`${frontmatter.title} | HAWEN Engineering`} description={frontmatter.description}>
-  <div class="licenses-hero">
-    <div class="container-medium text-center">
-      <h1 class="color-white legal-title">{frontmatter.title}</h1>
-      <div class="color-white">{shared[lang].updated}</div>
+  <PageHero title={frontmatter.title} text={shared[lang].updated} />
+  <section class="section">
+    <div class="wrap legal">
+      <nav aria-label={shared[lang].footer.legal}>
+        {pages.map(([id, label]) => <a href={href(lang, `/${id}`)} aria-current={id === page ? 'page' : undefined}>{label}</a>)}
+      </nav>
+      <div class="prose"><Content /></div>
     </div>
-  </div>
-  <section class="section short">
-    <div class="container-medium-760px"><div class="rich-text w-richtext"><Content /></div></div>
   </section>
 </Base>

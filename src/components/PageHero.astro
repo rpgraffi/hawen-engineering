@@ -1,0 +1,14 @@
+---
+import Field from './Field.astro';
+import Rise from './Rise.astro';
+interface Props { title: string; text?: string }
+const { title, text } = Astro.props;
+---
+<section class="page-hero ink">
+  <Field />
+  <div class="wrap">
+    <h1><Rise text={title} /></h1>
+    {text && <p class="lead late">{text}</p>}
+    <slot />
+  </div>
+</section>

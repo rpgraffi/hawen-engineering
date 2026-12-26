@@ -1,18 +1,23 @@
 ---
 import Base from '../layouts/Base.astro';
 import Button from '../components/Button.astro';
+import Art from '../components/Art.astro';
+import Field from '../components/Field.astro';
+import Rise from '../components/Rise.astro';
 import shared from '../content/shared';
-import { href, type Lang } from '../i18n';
-const langs: Lang[] = ['de', 'en'];
+const [de, en] = [shared.de.notFound, shared.en.notFound];
 ---
 <Base lang="de" path="/" title="404 | HAWEN Engineering" noindex>
-  <section class="section services-hero not-found">
-    {langs.map((lang) => (
-      <div class="container-small-600px text-center" lang={lang}>
-        <h1 class="title services">{shared[lang].notFound.title}</h1>
-        <p class="paragraph hero">{shared[lang].notFound.text}</p>
-        <Button href={href(lang)}>{shared[lang].notFound.back}</Button>
+  <section class="page-hero lost ink">
+    <Field />
+    <div class="wrap">
+      <div>
+        <h1><Rise text={de.title} /></h1>
+        <p class="lead late">{de.text}</p>
+        <div class="late"><Button href="/">{de.back}</Button></div>
+        <div class="other late" lang="en"><p>{en.title}</p><Button href="/en" kind="ghost">{en.back}</Button></div>
       </div>
-    ))}
+      <Art name="risk" />
+    </div>
   </section>
 </Base>

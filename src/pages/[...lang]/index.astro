@@ -1,18 +1,20 @@
 ---
 import { Image } from 'astro:assets';
 import Base from '../../layouts/Base.astro';
+import Art from '../../components/Art.astro';
 import Button from '../../components/Button.astro';
 import Contact from '../../components/Contact.astro';
-import Gears from '../../components/Gears.astro';
-import Globe from '../../components/Globe.astro';
+import Field from '../../components/Field.astro';
+import Icon from '../../components/Icon.astro';
 import Photo from '../../components/Photo.astro';
+import Rise from '../../components/Rise.astro';
+import Voices from '../../components/Voices.astro';
 import hero from '../../assets/photos/hero.png';
 import signature from '../../assets/signature.png';
 import portrait from '../../assets/photos/portrait.jpg';
 import customer from '../../assets/photos/customer.jpg';
 import conference from '../../assets/photos/conference.jpg';
-import car from '../../assets/photos/car.jpg';
-import home, { testimonials } from '../../content/home';
+import home from '../../content/home';
 import shared from '../../content/shared';
 import { href, langPaths } from '../../i18n';
 
@@ -20,180 +22,95 @@ export const getStaticPaths = langPaths;
 const { lang } = Astro.props;
 const t = home[lang];
 const services = href(lang, '/services');
-const icons = import.meta.glob<{ default: ImageMetadata }>('../../assets/services/*.svg', { eager: true });
 const logos = import.meta.glob<{ default: ImageMetadata }>('../../assets/clients/*.svg', { eager: true });
 const clients = [
-  ['aptiv', 'Aptiv'], ['thyssenkrupp', 'thyssenkrupp', 90], ['veoneer', 'Veoneer'], ['continental', 'Continental'],
-  ['sennheiser', 'Sennheiser'], ['bmw', 'BMW', 90], ['fraunhofer', 'Fraunhofer-Gesellschaft'], ['microvast', 'Microvast'],
-  ['claas', 'CLAAS'], ['zf', 'ZF', 87], ['magna', 'Magna'], ['elektrobit', 'Elektrobit', 87],
-] as [string, string, number?][];
+  ['aptiv', 'Aptiv', 132], ['continental', 'Continental', 142], ['bmw', 'BMW', 56], ['sennheiser', 'Sennheiser', 148], ['zf', 'ZF', 54], ['fraunhofer', 'Fraunhofer-Gesellschaft', 138],
+  ['magna', 'Magna', 126], ['veoneer', 'Veoneer', 132], ['thyssenkrupp', 'thyssenkrupp', 92], ['claas', 'CLAAS', 124], ['elektrobit', 'Elektrobit', 54], ['microvast', 'Microvast', 134],
+] as const;
 ---
 <Base lang={lang} path="/" title={t.title} description={t.description}>
-  <section class="section hero">
-    <div class="container-default w-container">
-      <div class="hero-wrapper">
-        <div class="split-content hero-left">
-          <Image class="image hero" src={hero} alt="Hariet Wennmacher" width={561} widths={[400, 561, 800, 1122]} sizes="(max-width: 767px) 80vw, 561px" loading="eager" fetchpriority="high" />
-        </div>
-        <div class="split-content hero-right">
-          <h1 class="title hero" set:html={t.heroHtml} />
-          <p class="paragraph hero">{t.heroLines.map((line, i) => <>{i > 0 && <br />}{line}</>)}</p>
-          <div class="hero-about-coach-wrapper">
-            <Image src={signature} alt="" width={167} densities={[1, 2]} loading="eager" />
-            <div class="divider hero-about-coach"></div>
-            <div>
-              <div class="heading-size-h3 color-white">Hariet Wennmacher</div>
-              <div class="hero-coach-work">CEO HawenEngineering</div>
-            </div>
-          </div>
-          <div class="_2-buttons">
-            <Button href={services}>{shared[lang].nav.services}</Button>
-            <div class="spacer _2-buttons"></div>
-            <Button href="#contact" kind="secondary">{t.toContact}</Button>
-          </div>
+  <section class="hero ink">
+    <Field />
+    <div class="wrap hero-grid">
+      <div class="hero-text">
+        <h1><Rise text={t.hero} /></h1>
+        <p class="lead late">{t.heroText}</p>
+        <div class="actions late">
+          <Button href="#contact">{t.toContact}</Button>
+          <Button href={services} kind="ghost">{shared[lang].nav.services}</Button>
         </div>
       </div>
-    </div>
-  </section>
-
-  <section class="section results">
-    <div class="container-default w-container">
-      <div class="results-wrapper" data-reveal>
-        <h2 class="title results heading-size-h6">{t.facts}</h2>
-        <div class="w-layout-grid results-grid">
-          {t.results.map(([number, label]) => (
-            <div class="result-wrapper">
-              <div class="result-number">{number}<span class="text-accent-color">+</span></div>
-              <div class="result-text">{label}</div>
-            </div>
-          ))}
-        </div>
+      <Image class="hero-photo" src={hero} alt="Hariet Wennmacher" widths={[480, 720, 960, 1213]} sizes="(max-width: 860px) 88vw, 560px" loading="eager" fetchpriority="high" />
+      <div class="signed late">
+        <Image src={signature} alt="" width={150} densities={[1, 2]} loading="eager" />
+        <p>Hariet Wennmacher<span>CEO HawenEngineering</span></p>
       </div>
     </div>
+    <div class="wrap facts" role="group" aria-label={t.facts}>
+      {t.results.map(([number, label]) => (
+        <p class="fact"><span class="number"><span data-count>{number}</span><span class="plus">+</span></span>{label}</p>
+      ))}
+    </div>
   </section>
-
-  <div class="container-default w-container"><div class="divider"></div></div>
 
   <section class="section">
-    <div class="container-default w-container">
-      <div class="about-me-wrapper">
-        <div class="split-content about-me-left" data-reveal>
-          <div class="subtitle-wrapper"><div class="line-accent"></div><div class="subtitle">{t.team.label}</div></div>
-          <h2><span class="text-accent-color">{t.team.title}</span></h2>
-          <p class="paragraph about-me">{t.team.text}</p>
-          <a class="link w-inline-block" href={href(lang, '/about')}>{t.team.more}<span class="underline"><span class="underline-hover"></span></span></a>
-        </div>
-        <div class="split-content about-me-right">
-          <div class="about-me-image-wrapper">
-            <Photo class="image about-me" src={portrait} alt="Hariet Wennmacher" width={449} />
-            <div class="bg about-me-1"></div>
-          </div>
-        </div>
+    <div class="wrap">
+      <div class="head">
+        <h2 data-reveal>{t.services.title}</h2>
+        <p class="lead" data-reveal>{t.services.sub}</p>
       </div>
-    </div>
-  </section>
-
-  <section class="section globe-section">
-    <div class="testimonials-wrapper" data-reveal>
-      <div class="subtitle testimonials">{t.globe.label}</div>
-      <h2 class="title testimonials">{t.globe.title}</h2>
-    </div>
-    <Globe />
-  </section>
-
-  <section class="section my-services">
-    <div class="container-default w-container">
-      <div class="my-services-wrapper">
-        <div data-reveal>
-          <div class="subtitle accent">{t.services.label}</div>
-          <h2 class="title my-services">{t.services.title}<br /><span class="text-span">{t.services.sub}</span></h2>
-        </div>
-        <div class="collection-list-wrapper" data-reveal>
-          {t.services.items.map(([id, title, text, advantage]) => (
-            <div class="my-service-wrapper">
-              <a class="service-icon-wrapper w-inline-block" href={`${services}#${id}`} tabindex="-1" aria-hidden="true"><img class="my-service-icon" src={icons[`../../assets/services/${id}.svg`].default.src} alt="" loading="lazy" /></a>
-              <a class="my-service-title-link w-inline-block" href={`${services}#${id}`}><h3 class="title my-service">{title}</h3></a>
-              <p class="paragraph my-service">{text}</p>
-              <p class="paragraph my-service"><span class="bold-text">{t.services.advantage}</span><br />{advantage}</p>
-            </div>
-          ))}
-        </div>
-        <div class="container-default mg-bottom-56px" data-reveal>
-          <div class="service-middle">
-            <Gears />
-            <div class="service-text-wrapper">
-              <div class="heading-size-h3 color-white">{t.services.gears[0]}</div>
-              <p class="paragraph my-service"><span class="bold-text">{t.services.advantage}</span><br />{t.services.gears[1]}</p>
-            </div>
-          </div>
-        </div>
-        <div class="flex-vc"><Button href={services}>{t.services.all}</Button></div>
-      </div>
-    </div>
-  </section>
-
-  <section class="section why-me">
-    <div class="container-default w-container">
-      <div class="top-content why-me" data-reveal>
-        <div class="split-content why-me-left">
-          <div class="subtitle-wrapper"><div class="line-accent"></div><div class="subtitle">{t.why.label}</div></div>
-          <h2 class="title why-me">{t.why.title[0]}<br />{t.why.title[1]}</h2>
-          <Button href="#contact" class="why-me">{shared[lang].nav.contact}</Button>
-        </div>
-      </div>
-      <div class="services-page-wrapper nopadding">
-        <div class="services-grid" data-reveal>
-          {t.why.items.map(([title, text]) => (
-            <div class="service-wrapper">
-              <h3 class="title service heading-size-h3">{title}</h3>
-              <p class="paragraph service">{text}</p>
-            </div>
-          ))}
-        </div>
-      </div>
-      <div class="w-layout-grid why-me-grid">
-        <Photo class="image why-me _1" src={customer} alt={t.why.photos[0]} width={528} />
-        <Photo class="image why-me" src={conference} alt={t.why.photos[1]} width={528} />
-        <Photo class="image why-me" wrapper="hidden-mb" src={car} alt={t.why.photos[2]} width={440} />
-      </div>
-    </div>
-    <div class="bg why-me"></div>
-  </section>
-
-  <section class="section my-clients">
-    <div class="container-small-600px text-center w-container" data-reveal>
-      <div class="subtitle accent">{t.clients.label}</div>
-      <h2 class="title my-clients">{t.clients.title}</h2>
-      <p class="paragraph my-clients">{t.clients.text}</p>
-    </div>
-    <div class="container-default w-container">
-      <div class="w-layout-grid my-clients-grid" data-reveal>
-        {clients.map(([file, name, height]) => <img class="clients-grid-item" src={logos[`../../assets/clients/${file}.svg`].default.src} alt={name} height={height} style={height && `height: ${height}px`} loading="lazy" />)}
-      </div>
-      <div class="flex-vc"><Button href="#contact">{t.contactUs}</Button></div>
-    </div>
-  </section>
-
-  <section class="section testimonials">
-    <div class="container-default w-container">
-      <div class="testimonials-wrapper" data-reveal>
-        <div class="subtitle testimonials">{t.references.label}</div>
-        <h2 class="title testimonials">{t.references.title}</h2>
-      </div>
-      <div class="testimonials-grid" lang="en">
-        {testimonials.map(([quote, role, place]) => (
-          <figure class="card testimonial" data-reveal>
-            <blockquote class="paragraph testimonial">"{quote}"</blockquote>
-            <figcaption>
-              <div class="about-testimonial-name">{role}</div>
-              <div class="about-testimonial-work">{place}</div>
-            </figcaption>
-          </figure>
+      <div class="offers" data-stagger>
+        {t.services.items.map(([id, title, text, advantage]) => (
+          <a class="offer" href={`${services}#${id}`} data-art-host>
+            <Art name={id} />
+            <h3>{title}</h3>
+            <p>{text}</p>
+            <p class="gain"><span>{t.services.advantage}</span>{advantage}</p>
+            <span class="go"><Icon name="arrow" /></span>
+          </a>
         ))}
       </div>
-      <div class="flex-vc"><Button href="#contact">{t.toContact}</Button></div>
+      <div class="mesh" data-reveal data-art-host>
+        <Art name="gears" />
+        <h3>{t.services.gears[0]}</h3>
+        <p>{t.services.gears[1]}</p>
+        <Button href={services}>{t.services.all}</Button>
+      </div>
     </div>
   </section>
 
+  <section class="section ink clients">
+    <div class="wrap">
+      <div class="head">
+        <h2 data-reveal>{t.clients.title}</h2>
+        <p class="lead" data-reveal>{t.clients.text}</p>
+      </div>
+      <ul class="logos" data-stagger>
+        {clients.map(([file, name, width]) => <li><img src={logos[`../../assets/clients/${file}.svg`].default.src} alt={name} style={`width:${width}px`} loading="lazy" /></li>)}
+      </ul>
+    </div>
+  </section>
+
+  <section class="section why">
+    <div class="wrap">
+      <div class="why-top">
+        <Photo src={portrait} alt="Hariet Wennmacher" sizes="(max-width: 860px) 100vw, 620px" />
+        <div class="why-text">
+          <h2 data-reveal>{t.why.title}</h2>
+          <p class="lead" data-reveal>{t.team.text}</p>
+          <div data-reveal><Button href={href(lang, '/about')}>{t.team.more}</Button></div>
+        </div>
+      </div>
+      <div class="reasons" data-stagger>
+        {t.why.items.map(([title, text]) => <p><strong>{title}</strong> {text}.</p>)}
+      </div>
+      <div class="pair">
+        <Photo src={conference} alt={t.why.photos[1]} sizes="(max-width: 860px) 100vw, 760px" />
+        <Photo src={customer} alt={t.why.photos[0]} sizes="(max-width: 860px) 100vw, 500px" />
+      </div>
+    </div>
+  </section>
+
+  <Voices lang={lang} />
   <Contact lang={lang} />
 </Base>

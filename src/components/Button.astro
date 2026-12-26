@@ -1,8 +1,6 @@
 ---
-interface Props { href: string; kind?: 'primary' | 'secondary'; class?: string; external?: boolean }
-const { href, kind = 'primary', class: extra = '', external } = Astro.props;
+import Icon from './Icon.astro';
+interface Props { href: string; kind?: 'primary' | 'ghost'; icon?: string; external?: boolean; class?: string }
+const { href, kind = 'primary', icon = 'arrow', external, class: cls = '' } = Astro.props;
 ---
-<a class={`button-${kind} w-inline-block ${extra}`} href={href} {...(external && { target: '_blank', rel: 'noopener' })}>
-  <span class={`button-${kind}-text`}><slot /></span>
-  <span class={`hover-button-${kind}`}></span>
-</a>
+<a class={`button ${kind} ${cls}`} href={href} {...(external && { target: '_blank', rel: 'noopener' })}><span><slot /></span><Icon name={icon} /></a>
