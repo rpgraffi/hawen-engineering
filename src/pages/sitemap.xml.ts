@@ -1,7 +1,9 @@
 import type { APIRoute } from 'astro';
+import { articles } from '../content/knowledge';
+import topics from '../content/topics';
 import { href, type Lang } from '../i18n';
 
-const pages = ['/', '/services', '/about', '/datenschutz', '/impressum'];
+const pages = ['/', ...Object.keys(topics.de).map((slug) => `/${slug}`), '/services', '/about', '/referenzen', '/publikationen', '/wissen', ...articles('de').map(({ slug }) => `/wissen/${slug}`), '/datenschutz', '/impressum'];
 
 export const GET: APIRoute = ({ site }) => {
   const urls = (['de', 'en'] as Lang[]).flatMap((lang) => pages.map((page) => new URL(href(lang, page), site).href));

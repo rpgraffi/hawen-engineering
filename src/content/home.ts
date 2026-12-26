@@ -13,9 +13,19 @@ export default {
   de: {
     title: 'FMEA Moderation & Funktionale Sicherheit | HAWEN Engineering',
     description: 'Hariet Wennmacher moderiert FMEAs und unterstützt Sie bei FMEDA, FTA, DRBFM, Funktionaler Sicherheit und Requirements Engineering. Online oder vor Ort.',
-    hero: 'Ihre Expertin für technische Risikoanalysen',
-    heroText: 'FMEA, FMEDA, FTA, DRBFM, Functional Safety Engineering und Requirements Engineering.',
-    toContact: 'Zum Kontakt',
+    hero: 'FMEA-Moderation und funktionale Sicherheit',
+    heroText: 'Hariet Wennmacher moderiert Design- und Prozess-FMEAs für Automotive und Industrie. Aus Wangen im Allgäu, in ganz Deutschland und international.',
+    toContact: 'FMEA-Moderation anfragen',
+    howItWorks: 'So läuft es ab',
+    moderation: {
+      title: 'FMEA-Moderation, die Ihr Team weiterbringt', text: 'Neutral, gut vorbereitet und mit Blick für das Wesentliche. Online oder vor Ort.', more: 'Mehr zur Moderation',
+      items: [
+        ['/design-fmea', 'Design-FMEA', 'Risiken finden, solange Änderungen noch leicht sind.'],
+        ['/prozess-fmea', 'Prozess-FMEA', 'Fehler in Fertigung und Montage vermeiden.'],
+        ['/reverse-fmea', 'Reverse FMEA', 'An der Linie prüfen, ob die FMEA stimmt.'],
+        ['/fmea-training', 'Training und Coaching', 'Teams und Moderatoren sicher in der Methode machen.'],
+      ],
+    },
     facts: 'Fakten, die für sich sprechen',
     results: [['15', 'Jahre Erfahrung'], ['200', 'Projekte'], ['80', 'zufriedene Kunden']],
     team: {
@@ -37,26 +47,36 @@ export default {
       gears: ['Verzahnung aller Kompetenzbereiche', 'Maximale Effizienz durch interdisziplinäre Nutzung der Arbeitsprodukte'],
     },
     why: {
-      title: 'Warum HAWENengineering?',
+      title: 'Warum HAWEN Engineering?',
       items: [
         ['Unsere Erfolgsfaktoren', 'sind seit 2010 Methodensicherheit, technische Kompetenz, Schnittstellendenken, Effizienz und Teamgeist'],
         ['Unsere Leidenschaft', 'gilt der Verbindung von Technischen Risikoanalysen in der Produkt- und Prozessentwicklung, Funktionaler Sicherheit und dem Requirements Engineering'],
         ['Unser Ziel', 'ist es, Ihr Unternehmen optimal bei der Produkt- und Prozessoptimierung und damit bei der Kostenreduzierung im gesamten Produktentstehungsprozess zu unterstützen'],
-        ['Unser Wunsch', 'ist es, uns ganz Ihren Bedürfnissen anzupassen: ob Training, Coaching, Moderation oder Management. Mit HAWENengineering haben Sie immer den richtigen Partner an Ihrer Seite'],
+        ['Unser Wunsch', 'ist es, uns ganz Ihren Bedürfnissen anzupassen: ob Training, Coaching, Moderation oder Management. Mit HAWEN Engineering haben Sie immer den richtigen Partner an Ihrer Seite'],
       ],
       photos: ['Hariet Wennmacher im Gespräch mit einem Kunden', 'Hariet Wennmacher bei einer Konferenz', 'Hariet Wennmacher vor einem Auto'],
     },
     clients: {
-      title: 'Unternehmen, die HAWEN engineering vertrauen',
-      text: 'Ihnen verdanken wir den Erfolg von HAWENengineering. Wir freuen uns auf weitere gemeinsame Projekte.',
+      title: 'Unternehmen, die HAWEN Engineering vertrauen',
+      text: 'Ihnen verdanken wir den Erfolg von HAWEN Engineering. Wir freuen uns auf weitere gemeinsame Projekte.',
     },
   },
   en: {
     title: 'FMEA Moderation & Functional Safety | HAWEN Engineering',
     description: 'Hariet Wennmacher moderates FMEAs and supports you with FMEDA, FTA, DRBFM, functional safety and requirements engineering. Online or on site.',
-    hero: 'Your expert in technical risk analysis',
-    heroText: 'FMEA, FMEDA, FTA, DRBFM, functional safety engineering and requirements engineering.',
-    toContact: 'Contact us',
+    hero: 'FMEA moderation and functional safety',
+    heroText: 'Hariet Wennmacher moderates design and process FMEAs for automotive and industry. Based in Wangen im Allgäu, working across Germany and internationally.',
+    toContact: 'Request FMEA moderation',
+    howItWorks: 'How it works',
+    moderation: {
+      title: 'FMEA moderation that moves your team forward', text: 'Neutral, well prepared and with an eye for what matters. Online or on site.', more: 'More about moderation',
+      items: [
+        ['/design-fmea', 'Design FMEA', 'Find risks while changes are still easy.'],
+        ['/prozess-fmea', 'Process FMEA', 'Prevent failures in manufacturing and assembly.'],
+        ['/reverse-fmea', 'Reverse FMEA', 'Check at the line whether the FMEA is right.'],
+        ['/fmea-training', 'Training and coaching', 'Make teams and moderators confident in the method.'],
+      ],
+    },
     facts: 'Facts that speak for themselves',
     results: [['15', 'years of experience'], ['200', 'projects'], ['80', 'satisfied customers']],
     team: {
@@ -78,18 +98,18 @@ export default {
       gears: ['Integration of all areas of expertise', 'Maximum efficiency through interdisciplinary use of work products'],
     },
     why: {
-      title: 'Why Hawen Engineering?',
+      title: 'Why HAWEN Engineering?',
       items: [
         ['Our success factors', 'have been methodological reliability, technical expertise, interface thinking, efficiency and team spirit since 2010'],
         ['Our passion', 'involves combining technical risk analyses in product and process development, functional safety and requirements engineering'],
         ['Our goal', 'is to optimally support your company in product and process optimization and thus in reducing costs throughout the product development process'],
-        ['Our wish', 'is to adapt ourselves completely to your needs: whether training, coaching, moderation or management. With HawenEngineering, you always have the right partner by your side'],
+        ['Our wish', 'is to adapt ourselves completely to your needs: whether training, coaching, moderation or management. With HAWEN Engineering, you always have the right partner by your side'],
       ],
       photos: ['Hariet Wennmacher talking to a customer', 'Hariet Wennmacher at a conference', 'Hariet Wennmacher in front of a car'],
     },
     clients: {
-      title: 'Companies that trust HAWEN engineering',
-      text: "We owe HAWENEngineering's success to them. We are looking forward to further joint projects.",
+      title: 'Companies that trust HAWEN Engineering',
+      text: "We owe HAWEN Engineering's success to them. We are looking forward to further joint projects.",
     },
   },
 };

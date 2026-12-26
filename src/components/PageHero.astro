@@ -7,6 +7,7 @@ const { title, text } = Astro.props;
 <section class="page-hero ink">
   <Field />
   <div class="wrap">
+    <slot name="top" />
     <h1><Rise text={title} /></h1>
     {text && <p class="lead late">{text}</p>}
     <slot />

@@ -42,21 +42,25 @@ export function toMarkdown(html) {
     .replace(/<\/(span|small)>(?=[^\s<.,])/g, '</$1> ')
     .replace(/([^\s>])<span\b/g, '$1 <span')
     .replace(/<a\b[^>]*?\shref="([^"]+)"[^>]*>(.*?)<\/a>/gs, (all, href, inner) => {
-      if (/!\[|<(h\d|p|div)\b/.test(inner)) return inner;
+      if (/<(h\d)\b/.test(inner)) return inner.replace(/(<h(\d)\b[^>]*>)(.*?)(<\/h\2>)/, (whole, open, level, text, close) => `${open}[${text}](${link(href)})${close}`);
+      if (/!\[|<(p|div)\b/.test(inner)) return inner;
       const text = inner.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
       return text ? `[${text}](${link(href)}) ` : '';
     })
     .replace(/<(strong|b)\b[^>]*>(.*?)<\/\1>/g, '**$2**')
     .replace(/<br\s*\/?>/g, '\n')
+    .replace(/<tr\b[^>]*>(.*?)<\/tr>/g, (all, row) => `\n| ${[...row.matchAll(/<t[hd]\b[^>]*>(.*?)<\/t[hd]>/g)].map(([, cell]) => cell.trim()).join(' | ')} |`)
+    .replace(/<\/thead>/g, '\n|---|---|---|')
     .replace(/<h([1-6])\b[^>]*>(.*?)<\/h\1>/g, (all, level, text) => `\n\n${'#'.repeat(level)} ${text.replace(/\s+/g, ' ').trim()}\n\n`)
     .replace(/<li\b[^>]*>\s*(?!<)/g, '\n- ')
     .replace(/<dt\b[^>]*>(.*?)<\/dt>/g, '\n\n**$1**\n')
     .replace(/<dd\b[^>]*>/g, '\n- ')
     .replace(/<blockquote\b[^>]*>/g, '\n\n> ')
-    .replace(/<\/?(p|div|section|article|figure|figcaption|address|ul|ol|li|dl|blockquote|header)\b[^>]*>/g, '\n\n')
+    .replace(/<\/?(p|div|section|article|figure|figcaption|address|ul|ol|li|dl|blockquote|header|aside|details|summary|table)\b[^>]*>/g, '\n\n')
     .replace(/<[^>]+>/g, '');
   const text = decode(body)
     .split('\n').map((line) => line.replace(/ +/g, ' ').trim()).join('\n')
+    .replace(/\n- (?=#)/g, '\n')
     .replace(/\n{3,}/g, '\n\n')
     .replace(/(?<=\n- [^\n]*)\n\n(?=- )/g, '\n')
     .trim();
@@ -76,6 +80,7 @@ export default function agents({ intro, title = 'Pages' }) {
           const html = await readFile(new URL(`${name}.html`, dir), 'utf8');
           const page = readPage(html);
           if (!page.url) continue;
+          if (process.env.VERCEL_ENV === 'production' && /\sdata-check[\s=>]/.test(html)) throw new Error(`Open assumption on /${name}: confirm it and remove the [[ ]] first`);
           await writeFile(new URL(`${name}.md`, dir), toMarkdown(html));
           list.push([page.url, `- [${page.title}](${new URL(`/${name}.md`, page.url).href}): ${page.description}`]);
         }

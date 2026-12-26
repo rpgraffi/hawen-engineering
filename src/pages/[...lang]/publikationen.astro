@@ -1,0 +1,49 @@
+---
+import Base from '../../layouts/Base.astro';
+import Button from '../../components/Button.astro';
+import Contact from '../../components/Contact.astro';
+import Crumbs from '../../components/Crumbs.astro';
+import Icon from '../../components/Icon.astro';
+import Marked from '../../components/Marked.astro';
+import PageHero from '../../components/PageHero.astro';
+import publications, { book, videos, watch } from '../../content/publications';
+import shared from '../../content/shared';
+import { langPaths } from '../../i18n';
+export const getStaticPaths = langPaths;
+const { lang } = Astro.props;
+const t = publications[lang];
+const name = shared[lang].nav.publications;
+---
+<Base lang={lang} path="/publikationen" name={name} title={t.title} description={t.description}>
+  <PageHero title={t.heading} text={t.lead}><Crumbs slot="top" lang={lang} name={name} /></PageHero>
+  <section class="section"><div class="wrap split">
+    <div class="split-side"><h2 data-reveal>{t.bookTitle}</h2><p class="lead" data-reveal>{t.bookText}</p></div>
+    <div class="book" data-reveal>
+      <p class="meta">{book.year}</p>
+      <h3 lang="de">{book.title}</h3>
+      <dl>
+        <div><dt>{t.labels.chapter}</dt><dd lang="de">{book.chapter}</dd></div>
+        <div><dt>{t.labels.authors}</dt><dd>{book.authors.join(', ')}</dd></div>
+        <div><dt>{t.labels.editor}</dt><dd>{book.editor}</dd></div>
+        <div><dt>{t.labels.publisher}</dt><dd>{book.publisher}, ISBN {book.isbn}</dd></div>
+        <div><dt>{t.labels.pages}</dt><dd>{book.pages}</dd></div>
+      </dl>
+      <p><Marked text={t.second} /></p>
+      <div class="actions"><Button href={book.doi} icon="out" external>{t.toBook}</Button><Button href={book.source} icon="out" kind="ghost" external>{t.toSource}</Button></div>
+    </div>
+  </div></section>
+  <section class="section tint"><div class="wrap">
+    <div class="head"><h2 data-reveal>{t.videoTitle}</h2><p class="lead" data-reveal>{t.videoText}</p></div>
+    <ul class="videos" data-stagger>
+      {videos.map((video, i) => (
+        <li><a href={watch(video.id)} target="_blank" rel="noopener">
+          <span class="play-mark ink"><Icon name="play" size={34} /><i>{video.length}</i></span>
+          <h3>{t.videos[i]}</h3>
+          <p lang="de">{video.name}, {t.channel}</p>
+          <p class="out">{t.watch}<Icon name="out" size={18} /></p>
+        </a></li>
+      ))}
+    </ul>
+  </div></section>
+  <Contact lang={lang} />
+</Base>

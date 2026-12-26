@@ -1,0 +1,22 @@
+export interface Section {
+  title: string;
+  text?: string;
+  list?: string[];
+  cards?: [string, string][];
+  steps?: [string, string][];
+  table?: { head: string[]; rows: string[][]; plain?: boolean };
+  person?: boolean;
+  tint?: boolean;
+  link?: [string, string];
+}
+export interface Topic {
+  nav: string;
+  title: string;
+  description: string;
+  heading: string;
+  lead: string;
+  sections: Section[];
+  quote?: number;
+  faq: [string, string][];
+  related: string[];
+}

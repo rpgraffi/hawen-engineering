@@ -1,0 +1,13 @@
+---
+import { href, type Lang } from '../i18n';
+import shared from '../content/shared';
+interface Props { lang: Lang; trail?: [string, string][]; name: string }
+const { lang, trail = [], name } = Astro.props;
+---
+<nav class="crumbs late" aria-label={shared[lang].crumbs}>
+  <ol>
+    <li><a class="line" href={href(lang)}>{shared[lang].nav.home}</a></li>
+    {trail.map(([label, path]) => <li><a class="line" href={href(lang, path)}>{label}</a></li>)}
+    <li aria-current="page">{name}</li>
+  </ol>
+</nav>

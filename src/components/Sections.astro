@@ -1,0 +1,52 @@
+---
+import type { Section } from '../content/topics/types';
+import { href, type Lang } from '../i18n';
+import portrait from '../assets/photos/portrait.jpg';
+import Button from './Button.astro';
+import Marked from './Marked.astro';
+import Photo from './Photo.astro';
+interface Props { lang: Lang; sections: Section[] }
+const { lang, sections } = Astro.props;
+---
+{sections.map((s) => s.person ? (
+  <section class="section why"><div class="wrap why-top">
+    <Photo src={portrait} alt="Hariet Wennmacher" sizes="(max-width: 860px) 100vw, 520px" />
+    <div class="why-text">
+      <h2 data-reveal>{s.title}</h2>
+      <p class="lead" data-reveal><Marked text={s.text!} /></p>
+      {s.link && <div data-reveal><Button href={href(lang, s.link[1])}>{s.link[0]}</Button></div>}
+    </div>
+  </div></section>
+) : s.steps ? (
+  <section class="section"><div class="wrap story">
+    <h2 data-reveal>{s.title}</h2>
+    <ol class="steps-line counted">
+      {s.steps.map(([title, text]) => <li data-reveal><h3>{title}</h3><p><Marked text={text} /></p></li>)}
+    </ol>
+  </div></section>
+) : s.cards || s.table ? (
+  <section class:list={['section', { tint: s.tint }]}><div class="wrap">
+    <div class="head">
+      <h2 data-reveal>{s.title}</h2>
+      {s.text && <p class="lead" data-reveal><Marked text={s.text} /></p>}
+    </div>
+    {s.cards && <ul class:list={['cards', `of-${s.cards.length}`]} data-stagger>
+      {s.cards.map(([title, text]) => <li><h3>{title}</h3><p><Marked text={text} /></p></li>)}
+    </ul>}
+    {s.table && <table class="table" data-reveal>
+      <thead><tr>{s.table.head.map((cell) => cell ? <th scope="col">{cell}</th> : <td></td>)}</tr></thead>
+      <tbody>{s.table.rows.map(([first, ...rest]) => (
+        <tr><th scope="row"><Marked text={first} /></th>{rest.map((cell, i) => <td data-label={s.table!.plain ? undefined : s.table!.head[i + 1]}><Marked text={cell} /></td>)}</tr>
+      ))}</tbody>
+    </table>}
+  </div></section>
+) : (
+  <section class:list={['section', { tint: s.tint }]}><div class="wrap split">
+    <h2 data-reveal>{s.title}</h2>
+    <div class="split-main">
+      {s.text && <p class="lead" data-reveal><Marked text={s.text} /></p>}
+      {s.list && <ul class="points" data-stagger>{s.list.map((line) => <li><Marked text={line} /></li>)}</ul>}
+      {s.link && <div data-reveal><Button href={href(lang, s.link[1])} kind="ghost">{s.link[0]}</Button></div>}
+    </div>
+  </div></section>
+))}

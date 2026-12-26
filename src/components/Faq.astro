@@ -1,0 +1,17 @@
+---
+import Icon from './Icon.astro';
+import Marked from './Marked.astro';
+interface Props { title: string; items: [string, string][] }
+const { title, items } = Astro.props;
+---
+<section class="section tint" id="faq"><div class="wrap split">
+  <h2 data-reveal>{title}</h2>
+  <div class="faq" data-stagger>
+    {items.map(([question, answer]) => (
+      <details>
+        <summary><h3>{question}</h3><Icon name="plus" size={22} /></summary>
+        <p><Marked text={answer} /></p>
+      </details>
+    ))}
+  </div>
+</div></section>

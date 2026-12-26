@@ -5,14 +5,17 @@ import Contact from '../../components/Contact.astro';
 import Field from '../../components/Field.astro';
 import Icon from '../../components/Icon.astro';
 import PageHero from '../../components/PageHero.astro';
-import services, { tools } from '../../content/services';
-import { langPaths } from '../../i18n';
+import Button from '../../components/Button.astro';
+import shared from '../../content/shared';
+import topics from '../../content/topics';
+import services, { pages, tools } from '../../content/services';
+import { href, langPaths } from '../../i18n';
 
 export const getStaticPaths = langPaths;
 const { lang } = Astro.props;
 const t = services[lang];
 ---
-<Base lang={lang} path="/services" name={t.heading} title={t.title} description={t.description}>
+<Base lang={lang} path="/services" name={shared[lang].nav.services} title={t.title} description={t.description}>
   <PageHero title={t.heading} text={t.intro}>
     <nav class="jump late" aria-label={t.heading}>
       {t.items.map((item) => <a href={`#${item.id}`}>{item.title}<Icon name="down" size={18} /></a>)}
@@ -28,6 +31,7 @@ const t = services[lang];
           {item.blocks.map((block) => Array.isArray(block)
             ? <ul class={block.length > 5 ? 'points two' : 'points'}>{block.map((line) => <li>{line}</li>)}</ul>
             : <p>{block}</p>)}
+          <div><Button href={href(lang, pages[item.id])} kind="ghost">{topics[lang][pages[item.id].slice(1)].nav}</Button></div>
         </div>
       </article>
     ))}

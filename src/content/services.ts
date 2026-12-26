@@ -1,4 +1,5 @@
 type Block = string | string[];
+export const pages: Record<string, string> = { risk: '/fmea-moderation', safety: '/funktionale-sicherheit', requirements: '/requirements-engineering', production: '/prozess-fmea' };
 type Service = { id: string; title: string; blocks: Block[] };
 
 export const tools = ['APIS IQ RM PRO 6.0–7.0', 'Codebeamer', 'PLATO: SCIO / 1', 'DOORS', 'Enterprise Architect', 'IQS', 'medini analyze'];
@@ -13,7 +14,7 @@ export default {
     items: [
       { id: 'risk', title: 'Technische Risikoanalyse', blocks: [
         ['Maximal effiziente Moderation von Design und Prozess FMEAs', 'Empathisches Coaching von FMEA Moderatoren', 'Auf Ihre Projekte angepasstes FMEA Methodentraining', 'Individuelles FMEA Moderatorentraining', 'Auf Ihre Wünsche angepasstes Tooltraining für APIS IQ RM 6.0 – 7.0', 'Reverse FMEA', 'FMEDA Erstellung', 'FTA Erstellung', 'DRBFM Erstellung'],
-        'Wir bleiben für Sie kontinuierlich am Ball und unterstützen Sie mit neuesten Methodenkenntnissen nach VDA/ AIAG Handbuch 2019, ISO/TS 16949, ISO/PAS 21448:2019 (Sotif), IEC 61508 und ISO 26262, 2018',
+        'Wir bleiben für Sie kontinuierlich am Ball und unterstützen Sie mit neuesten Methodenkenntnissen nach AIAG und VDA Handbuch 2019, IATF 16949, ISO 21448 (SOTIF), IEC 61508 und ISO 26262:2018',
       ] },
       { id: 'production', title: 'Produktionsplanung', blocks: [
         'Wir helfen Ihnen bei der Planung Ihres Herstellungsprozesses zur Erfüllung der Anforderungen aus der IATF 16949',
@@ -42,7 +43,7 @@ export default {
     items: [
       { id: 'risk', title: 'Technical risk analysis', blocks: [
         ['Maximum efficient moderation of design and process FMEAs', 'Empathic coaching from FMEA moderators', 'FMEA method training tailored to your projects', 'Individual FMEA moderator training', 'Tool training for APIS IQ RM 6.0 — 7.0 tailored to your needs', 'Reverse FMEA', 'FMEDA creation', 'FTA creation', 'DRBFM creation'],
-        'We are always up to date for you and support you with the latest methodological knowledge in accordance with VDA/ AIAG Handbook 2019, ISO/TS 16949, ISO/PAS 21448:2019 (Sotif), IEC 61508 and ISO 26262, 2018',
+        'We are always up to date for you and support you with the latest methodological knowledge in accordance with the AIAG and VDA Handbook 2019, IATF 16949, ISO 21448 (SOTIF), IEC 61508 and ISO 26262:2018',
       ] },
       { id: 'production', title: 'Production planning', blocks: [
         'We help you plan your manufacturing process to meet the requirements of IATF 16949',

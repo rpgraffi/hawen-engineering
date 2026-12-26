@@ -4,6 +4,7 @@ import Base from '../../layouts/Base.astro';
 import Button from '../../components/Button.astro';
 import Contact from '../../components/Contact.astro';
 import Field from '../../components/Field.astro';
+import Marked from '../../components/Marked.astro';
 import Icon from '../../components/Icon.astro';
 import Photo from '../../components/Photo.astro';
 import Rise from '../../components/Rise.astro';
@@ -13,7 +14,7 @@ import conference from '../../assets/photos/conference.jpg';
 import map from '../../assets/photos/map.jpg';
 import shared from '../../content/shared';
 import about, { partners } from '../../content/about';
-import { contact, langPaths } from '../../i18n';
+import { contact, href, langPaths } from '../../i18n';
 
 export const getStaticPaths = langPaths;
 const { lang } = Astro.props;
@@ -26,14 +27,23 @@ const faces = import.meta.glob<{ default: ImageMetadata }>('../../assets/partner
     <div class="wrap about-grid">
       <div>
         <h1><Rise text="Hariet Wennmacher" /></h1>
-        <p class="lead late">{t.role}, HAWEN Engineering</p>
-        <div class="late"><Socials /></div>
+        <p class="lead late">{t.role}</p>
+        <div class="late actions"><Button href="#contact">{shared[lang].ask}</Button><Socials /></div>
       </div>
       <Photo src={car} alt={t.photos[0]} sizes="(max-width: 860px) 100vw, 480px" eager />
     </div>
   </section>
 
-  <section class="section" id="story">
+  <section class="section"><div class="wrap split">
+    <div class="split-side">
+      <h2 data-reveal>{t.profileTitle}</h2>
+      <p class="lead" data-reveal>{t.intro}</p>
+      <div data-reveal><Button href={href(lang, '/publikationen')} kind="ghost">{t.toPublications}</Button></div>
+    </div>
+    <dl class="profile" data-stagger>{t.profile.map(([label, value]) => <div><dt>{label}</dt><dd><Marked text={value} /></dd></div>)}</dl>
+  </div></section>
+
+  <section class="section tint" id="story">
     <div class="wrap story">
       <h2 data-reveal>{t.storyTitle}</h2>
       <ol class="steps-line">

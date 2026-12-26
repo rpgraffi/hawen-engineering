@@ -8,14 +8,14 @@ import LangSwitch from './LangSwitch.astro';
 interface Props { lang: Lang; path: string; lost?: boolean }
 const { lang, path, lost } = Astro.props;
 const t = shared[lang];
-const links = [['/', 'Home'], ['/services', t.nav.services], ['/about', t.nav.about]];
+const links = [['/fmea-moderation', t.nav.moderation], ['/services', t.nav.services], ['/referenzen', t.nav.references], ['/wissen', t.nav.knowledge], ['/about', t.nav.about]];
 ---
 <header class="header">
   <div class="wrap bar">
     <a class="logo" href={href(lang)}><Image src={logo} alt="HAWEN Engineering" width={176} densities={[1, 2]} loading="eager" /></a>
     <nav class="menu" id="menu" popover>
-      {links.map(([to, label], i) => <a class="nav" style={`--i:${i}`} href={href(lang, to)} aria-current={to === path && !lost ? 'page' : undefined}>{label}</a>)}
-      <a class="nav" style="--i:3" href="#contact">{t.nav.contact}</a>
+      {links.map(([to, label], i) => <a class="nav" style={`--i:${i}`} href={href(lang, to)} aria-current={(path === to || path.startsWith(`${to}/`)) && !lost ? 'page' : undefined}>{label}</a>)}
+      <a class="nav" style={`--i:${links.length}`} href={lost || ['/datenschutz', '/impressum'].includes(path) ? `${href(lang)}#contact` : '#contact'}>{t.nav.contact}</a>
     </nav>
     <LangSwitch lang={lang} path={path} />
     <a class="call" href={contact.phoneHref} aria-label={contact.phone}><Icon name="phone" size={18} /><span>{contact.phone}</span></a>

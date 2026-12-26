@@ -1,0 +1,10 @@
+---
+const logos = import.meta.glob<{ default: ImageMetadata }>('../assets/clients/*.svg', { eager: true });
+const clients = [
+  ['aptiv', 'Aptiv', 132], ['continental', 'Continental', 142], ['bmw', 'BMW', 56], ['sennheiser', 'Sennheiser', 148], ['zf', 'ZF', 54], ['fraunhofer', 'Fraunhofer-Gesellschaft', 138],
+  ['magna', 'Magna', 126], ['veoneer', 'Veoneer', 132], ['thyssenkrupp', 'thyssenkrupp', 92], ['claas', 'CLAAS', 124], ['elektrobit', 'Elektrobit', 54], ['microvast', 'Microvast', 134],
+] as const;
+---
+<ul class="logos" data-stagger>
+  {clients.map(([file, name, width]) => <li><img src={logos[`../assets/clients/${file}.svg`].default.src} alt={name} style={`width:${width}px`} loading="lazy" /></li>)}
+</ul>

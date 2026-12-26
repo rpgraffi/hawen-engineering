@@ -28,5 +28,11 @@ DNS is at Strato. Change only the `A` record of the bare domain and the `CNAME` 
 ## Search and AI helpers
 
 - `agents.js` runs after each build. It writes a Markdown copy of every page (`/page.md`) and `/llms.txt`. The intro text of `llms.txt` is in `astro.config.mjs`.
-- `vercel.json` sends the Markdown copy to clients that ask for `text/markdown`. New pages must be added to that list.
+- `vercel.json` sends the Markdown copy to clients that ask for `text/markdown`.
 - Titles, descriptions and company facts (JSON-LD) are set in `src/layouts/Base.astro` and `src/schema.ts`.
+
+## Assumptions
+
+- Text in `[[double brackets]]` and case studies with `status: 'draft'` are assumptions. On the preview, a button shows them.
+- A production build stops while any `[[ ]]` is left. Draft case studies are left out in production.
+- Hariet's open questions are in `docs/fragen-an-hariet.md`.

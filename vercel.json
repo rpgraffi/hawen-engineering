@@ -33,13 +33,15 @@
     }
   ],
   "redirects": [
+    { "source": "/:page(kontakt|contact)", "destination": "/#contact", "permanent": true },
+    { "source": "/en/:page(kontakt|contact)", "destination": "/en#contact", "permanent": true },
     { "source": "/datenschutzerklaerung", "destination": "/datenschutz", "permanent": true },
     { "source": "/:dir(template|utility-pages)/:path*", "destination": "/", "permanent": true },
     { "source": "/en/:dir(template|utility-pages)/:path*", "destination": "/en", "permanent": true },
     { "source": "/:page(checkout|paypal-checkout|order-confirmation)", "destination": "/", "permanent": true },
     { "source": "/", "has": [{ "type": "header", "key": "accept", "value": ".*text/markdown.*" }], "destination": "/index.md", "permanent": false },
     {
-      "source": "/:page(services|about|impressum|datenschutz|en|en/services|en/about|en/impressum|en/datenschutz)",
+      "source": "/:page((?!api/)[a-z/-]+)",
       "has": [{ "type": "header", "key": "accept", "value": ".*text/markdown.*" }],
       "destination": "/:page.md",
       "permanent": false

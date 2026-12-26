@@ -1,0 +1,31 @@
+---
+import Base from '../../../layouts/Base.astro';
+import Contact from '../../../components/Contact.astro';
+import Crumbs from '../../../components/Crumbs.astro';
+import Marked from '../../../components/Marked.astro';
+import PageHero from '../../../components/PageHero.astro';
+import Rows from '../../../components/Rows.astro';
+import knowledge, { articles } from '../../../content/knowledge';
+import shared from '../../../content/shared';
+import { href, langPaths } from '../../../i18n';
+export const getStaticPaths = () => langPaths().flatMap(({ params, props }) =>
+  articles(props.lang).map(({ slug }) => ({ params: { ...params, article: slug }, props: { ...props, slug } })));
+const { lang, slug } = Astro.props;
+const t = knowledge[lang];
+const nav = shared[lang].nav;
+const list = articles(lang);
+const at = list.findIndex((a) => a.slug === slug);
+const { title, description, Content } = list[at];
+---
+<Base lang={lang} path={`/wissen/${slug}`} name={title} trail={[[nav.knowledge, '/wissen']]} title={`${title} | HAWEN`} description={description} article>
+  <PageHero title={title} text={description}><Crumbs slot="top" lang={lang} trail={[[nav.knowledge, '/wissen']]} name={title} /></PageHero>
+  <section class="section"><div class="wrap split article">
+    <aside><p>{t.author}</p><p><Marked text={t.review} /></p><a class="line" href={href(lang, '/wissen')}>{t.all}</a></aside>
+    <article class="prose"><Content /></article>
+  </div></section>
+  <section class="section tint"><div class="wrap split">
+    <h2 data-reveal>{t.next}</h2>
+    <Rows items={[...list.slice(at + 1), ...list.slice(0, at)].map((a) => ({ href: href(lang, `/wissen/${a.slug}`), title: a.title, text: a.description, meta: a.topic }))} />
+  </div></section>
+  <Contact lang={lang} />
+</Base>

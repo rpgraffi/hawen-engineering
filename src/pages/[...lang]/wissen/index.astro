@@ -1,0 +1,20 @@
+---
+import Base from '../../../layouts/Base.astro';
+import Contact from '../../../components/Contact.astro';
+import Crumbs from '../../../components/Crumbs.astro';
+import PageHero from '../../../components/PageHero.astro';
+import Rows from '../../../components/Rows.astro';
+import knowledge, { articles } from '../../../content/knowledge';
+import shared from '../../../content/shared';
+import { href, langPaths } from '../../../i18n';
+export const getStaticPaths = langPaths;
+const { lang } = Astro.props;
+const t = knowledge[lang];
+---
+<Base lang={lang} path="/wissen" name={shared[lang].nav.knowledge} title={t.title} description={t.description}>
+  <PageHero title={t.heading} text={t.lead}><Crumbs slot="top" lang={lang} name={shared[lang].nav.knowledge} /></PageHero>
+  <section class="section"><div class="wrap">
+    <Rows level="h2" items={articles(lang).map((a) => ({ href: href(lang, `/wissen/${a.slug}`), title: a.title, text: a.description, meta: a.topic }))} />
+  </div></section>
+  <Contact lang={lang} />
+</Base>

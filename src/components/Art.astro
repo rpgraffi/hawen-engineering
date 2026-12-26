@@ -14,6 +14,26 @@ const { name, class: cls = '' } = Astro.props;
     <path class="base" d="M8 86h80" />
     <g class="ball-x"><g class="ball-y"><circle class="accent" cx="17" cy="19" r="6" /></g></g>
   </>}
+  {name === 'moderation' && <>
+    <rect x="31" y="31" width="34" height="34" rx="11" />
+    {[[48, 13], [83, 48], [48, 83], [13, 48]].map(([x, y], i) => <circle class="seat" style={`--i:${i}`} cx={x} cy={y} r="8" />)}
+    <g class="talk"><circle class="accent" cx="48" cy="40" r="3.5" /></g>
+  </>}
+  {name === 'design' && <>
+    <path class="draw" pathLength="1" d="M48 10 80 27v34L48 78 16 61V27Z" />
+    <path class="draw" pathLength="1" d="M16 27l32 17 32-17M48 44v34" />
+    <g class="measure"><path class="accent" d="M16 74v14M48 90v-4M16 81l32 9" /></g>
+  </>}
+  {name === 'reverse' && <>
+    <g class="loop"><path d="M79 34A34 34 0 1 0 82 48" /><path d="M82 16v19H63" /></g>
+    <path class="accent tick" pathLength="1" d="m34 49 10 10 19-21" />
+  </>}
+  {name === 'training' && <>
+    <rect x="10" y="14" width="76" height="50" rx="8" />
+    <path d="M48 14V7M34 64l-9 24M62 64l9 24" />
+    <path class="accent draw" pathLength="1" d="M22 52l14-13 11 7 25-20" />
+    <circle class="accent dot" cx="72" cy="26" r="3.500" />
+  </>}
   {name === 'production' && <>
     <g transform="translate(33 35) rotate(42)">
       <g class="turn"><path class="accent" d="M-5.8-10H5.8L11.5 0 5.8 10H-5.8L-11.5 0Z" /><circle class="accent" r="3.5" /></g>

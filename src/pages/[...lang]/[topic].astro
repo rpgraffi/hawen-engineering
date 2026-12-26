@@ -1,0 +1,47 @@
+---
+import Base from '../../layouts/Base.astro';
+import Art from '../../components/Art.astro';
+import Button from '../../components/Button.astro';
+import Contact from '../../components/Contact.astro';
+import Crumbs from '../../components/Crumbs.astro';
+import Faq from '../../components/Faq.astro';
+import Field from '../../components/Field.astro';
+import Quote from '../../components/Quote.astro';
+import Rise from '../../components/Rise.astro';
+import Rows from '../../components/Rows.astro';
+import Sections from '../../components/Sections.astro';
+import shared from '../../content/shared';
+import topics, { arts } from '../../content/topics';
+import { href, langPaths } from '../../i18n';
+
+export const getStaticPaths = () => langPaths().flatMap(({ params, props }) =>
+  Object.keys(topics[props.lang]).map((topic) => ({ params: { ...params, topic }, props: { ...props, topic } })));
+const { lang, topic } = Astro.props;
+const t = topics[lang][topic];
+const s = shared[lang];
+const main = topic === 'fmea-moderation';
+const half = Math.ceil(t.sections.length / 2);
+---
+<Base lang={lang} path={`/${topic}`} name={t.nav} trail={main ? [] : [[s.nav.services, '/services']]} title={t.title} description={t.description}>
+  <section class="page-hero topic-hero ink">
+    <Field />
+    <div class="wrap">
+      <div>
+        <Crumbs lang={lang} trail={main ? [] : [[s.nav.services, '/services']]} name={t.nav} />
+        <h1><Rise text={t.heading} /></h1>
+        <p class="lead late">{t.lead}</p>
+        <div class="late"><Button href="#contact">{main ? s.askModeration : s.ask}</Button></div>
+      </div>
+      <Art name={arts[topic]} />
+    </div>
+  </section>
+  <Sections lang={lang} sections={t.sections.slice(0, half)} />
+  {t.quote !== undefined && <Quote index={t.quote} />}
+  <Sections lang={lang} sections={t.sections.slice(half)} />
+  <Faq title={s.faq} items={t.faq} />
+  <section class="section"><div class="wrap split">
+    <h2 data-reveal>{s.related}</h2>
+    <Rows items={t.related.map((slug) => ({ href: href(lang, `/${slug}`), title: topics[lang][slug].nav, text: topics[lang][slug].heading }))} />
+  </div></section>
+  <Contact lang={lang} />
+</Base>
