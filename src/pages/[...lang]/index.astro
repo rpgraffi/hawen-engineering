@@ -6,7 +6,7 @@ import Button from '../../components/Button.astro';
 import Contact from '../../components/Contact.astro';
 import Field from '../../components/Field.astro';
 import Icon from '../../components/Icon.astro';
-import Logos from '../../components/Logos.astro';
+import Clients from '../../components/Clients.astro';
 import Rows from '../../components/Rows.astro';
 import Photo from '../../components/Photo.astro';
 import Rise from '../../components/Rise.astro';
@@ -47,8 +47,8 @@ const p = publications[lang];
       </div>
     </div>
     <div class="wrap facts" role="group" aria-label={t.facts}>
-      {t.results.map(([number, label]) => (
-        <p class="fact"><span class="number"><span data-count>{number}</span><span class="plus">+</span></span>{label}</p>
+      {t.results.map(([number, label], i) => (
+        <p class="fact"><span class="number"><span data-count data-years={i === 0 ? '' : undefined}>{number}</span><span class="plus">+</span></span>{label}</p>
       ))}
     </div>
   </section>
@@ -96,7 +96,7 @@ const p = publications[lang];
         <h2 data-reveal>{t.clients.title}</h2>
         <p class="lead" data-reveal>{t.clients.text}</p>
       </div>
-      <Logos />
+      <Clients lang={lang} />
     </div>
   </section>
 

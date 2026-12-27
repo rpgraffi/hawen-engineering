@@ -4,7 +4,8 @@ import Art from '../../components/Art.astro';
 import Contact from '../../components/Contact.astro';
 import Crumbs from '../../components/Crumbs.astro';
 import Icon from '../../components/Icon.astro';
-import Logos from '../../components/Logos.astro';
+import Clients from '../../components/Clients.astro';
+import Marked from '../../components/Marked.astro';
 import PageHero from '../../components/PageHero.astro';
 import home, { testimonials } from '../../content/home';
 import { casesFor, references } from '../../content/cases';
@@ -21,7 +22,7 @@ const cases = casesFor(lang);
   <PageHero title={t.heading} text={t.lead}><Crumbs slot="top" lang={lang} name={name} /></PageHero>
   <section class="section ink clients flush"><div class="wrap">
     <div class="head"><h2 data-reveal>{home[lang].clients.title}</h2></div>
-    <Logos />
+    <Clients lang={lang} />
   </div></section>
   {cases.length > 0 && <section class="section"><div class="wrap">
     <div class="head">
@@ -33,12 +34,12 @@ const cases = casesFor(lang);
         <article class="case" id={c.id} data-art-host data-check={c.status === 'draft' ? '' : undefined}>
           <div class="case-top">
             <Art name={c.art} />
-            <div><p class="meta">{c.industry}, {c.system}</p><h3>{c.title}</h3><p>{c.problem}</p></div>
+            <div><p class="meta">{c.period}</p><h3>{c.title}</h3><p>{c.text}</p>{c.outcome && <p class="outcome"><strong>{l.outcome}:</strong> <Marked text={c.outcome} /></p>}</div>
           </div>
           <details>
             <summary><span>{l.more}</span><Icon name="plus" size={20} /></summary>
             <dl>
-              {([[l.scope, c.scope], [l.role, c.role], [l.challenge, c.challenge], [l.approach, c.approach], [l.method, c.method], [l.standards, c.standards], [l.software, c.software], [l.deliverables, c.deliverables], [l.outcome, c.outcome]] as [string, string | string[]][]).map(([label, value]) => (
+              {([[l.system, c.system], [l.role, c.role], [l.method, c.method]] as [string, string | string[]][]).map(([label, value]) => (
                 <div><dt>{label}</dt><dd>{Array.isArray(value) ? value.join(', ') : value}</dd></div>
               ))}
             </dl>

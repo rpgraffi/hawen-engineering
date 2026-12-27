@@ -1,4 +1,9 @@
+import { years } from '../years';
+
 const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+// Keeps the number right when the site was last built before February.
+document.querySelectorAll('[data-years]').forEach((el) => { el.textContent = String(years()); });
 
 function play(art: Element) {
   art.setAttribute('data-done', '');

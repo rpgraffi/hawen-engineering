@@ -1,3 +1,5 @@
+import { years } from '../years';
+
 export const testimonials = [
   ['Ms. Wennmacher is a very professional and interesting person. Our project goes very well with her assistance. Very looking forward next cooperation.', 'Functional Safety Engineer', 'Industry', 'China'],
   ['It was a pleasure working with Mrs Wennmacher. With her experience and skills, she supported our project with high quality results. Looking forward to our next collaboration.', 'Functional Safety Engineer', 'Automotive', 'France'],
@@ -27,7 +29,7 @@ export default {
       ],
     },
     facts: 'Fakten, die für sich sprechen',
-    results: [['15', 'Jahre Erfahrung'], ['200', 'Projekte'], ['80', 'zufriedene Kunden']],
+    results: [[String(years()), 'Jahre Erfahrung'], ['200', 'Projekte'], ['80', 'zufriedene Kunden']],
     team: {
       text: 'Dank unserer langjährigen Zusammenarbeit mit OEMs und Zulieferern sowie einem ständigen Austausch innerhalb unseres breiten Netzwerks erhöhen wir kontinuierlich unseren Erfahrungsschatz.',
       more: 'Mehr erfahren',
@@ -58,6 +60,21 @@ export default {
     clients: {
       title: 'Unternehmen, die HAWEN Engineering vertrauen',
       text: 'Ihnen verdanken wir den Erfolg von HAWEN Engineering. Wir freuen uns auf weitere gemeinsame Projekte.',
+      groups: [
+        ['safety', 'OEMs', 'FMEAs für Fahrzeugsysteme und geprüfte Analysen für bessere Lieferantenqualität.'],
+        ['design', 'Tier 1', 'Steuergeräte, Sensoren, Lenkungen, Anzeige- und Batteriesysteme.'],
+        ['production', 'Tier 2', 'Chips, Software und Bauteile, sauber mit der FMEA des Kunden verbunden.'],
+        ['plane', 'Luftfahrt', 'FMEA-Schulung und eigene Erfahrung aus dem Versuch für Flugsteuerungen.'],
+        ['monitoring', 'Medizin', 'Risiken in medizinischen Abläufen früh erkennen, damit Patienten sicher sind.'],
+        ['gears', 'Maschinenbau', 'Maschinen-FMEA für Montage- und Fertigungsanlagen.'],
+      ],
+      futureTitle: 'Zukunftsthemen',
+      future: [
+        ['hydrogen', 'Wasserstoffantrieb', 'FMEAs für Steuergeräte und Systeme in Fahrzeugen mit Brennstoffzelle.'],
+        ['battery', 'Elektromobilität', 'Von der Zellfertigung bis zum Batteriesystem im Fahrzeug.'],
+        ['radar', 'Automatisiertes Fahren', 'Radar, LiDAR, Kameras und Steuergeräte für Fahrerassistenz.'],
+        ['chip', 'Chipdesign', 'FMEAs für Hochfrequenzchips (RF) und Systems-on-Chip (SoC).'],
+      ],
     },
   },
   en: {
@@ -77,7 +94,7 @@ export default {
       ],
     },
     facts: 'Facts that speak for themselves',
-    results: [['15', 'years of experience'], ['200', 'projects'], ['80', 'satisfied customers']],
+    results: [[String(years()), 'years of experience'], ['200', 'projects'], ['80', 'satisfied customers']],
     team: {
       text: 'Thanks to our long-standing cooperation with OEMs and suppliers as well as continuous exchange within our broad network, we are continuously increasing our wealth of experience.',
       more: 'More about us',
@@ -108,6 +125,21 @@ export default {
     clients: {
       title: 'Companies that trust HAWEN Engineering',
       text: "We owe HAWEN Engineering's success to them. We are looking forward to further joint projects.",
+      groups: [
+        ['safety', 'OEMs', 'FMEAs for vehicle systems and reviewed analyses for better supplier quality.'],
+        ['design', 'Tier 1', 'Control units, sensors, steering, display and battery systems.'],
+        ['production', 'Tier 2', 'Chips, software and components, properly linked to the customer FMEA.'],
+        ['plane', 'Aviation', 'FMEA training and first-hand experience in flight control testing.'],
+        ['monitoring', 'Healthcare', 'Find risks in medical workflows early to keep patients safe.'],
+        ['gears', 'Machinery', 'Machinery FMEA for assembly and production equipment.'],
+      ],
+      futureTitle: 'Technologies of the future',
+      future: [
+        ['hydrogen', 'Hydrogen drive', 'FMEAs for control units and systems in fuel cell vehicles.'],
+        ['battery', 'Electric mobility', 'From cell production to the battery system in the vehicle.'],
+        ['radar', 'Automated driving', 'Radar, LiDAR, cameras and control units for driver assistance.'],
+        ['chip', 'Chip design', 'FMEAs for radio frequency (RF) chips and systems on chip (SoC).'],
+      ],
     },
   },
 };

@@ -5,6 +5,7 @@ import en from './en';
 
 export const arts: Record<string, string> = {
   'fmea-moderation': 'moderation', 'design-fmea': 'design', 'prozess-fmea': 'production', 'reverse-fmea': 'reverse',
+  'software-fmea': 'software', 'fmea-msr': 'monitoring', 'ki-fmea': 'ai',
   'fmea-training': 'training', 'funktionale-sicherheit': 'safety', 'requirements-engineering': 'requirements',
 };
 const topics: Record<Lang, Record<string, Topic>> = { de, en };

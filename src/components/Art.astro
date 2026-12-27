@@ -24,6 +24,51 @@ const { name, class: cls = '' } = Astro.props;
     <path class="draw" pathLength="1" d="M16 27l32 17 32-17M48 44v34" />
     <g class="measure"><path class="accent" d="M16 74v14M48 90v-4M16 81l32 9" /></g>
   </>}
+  {name === 'software' && <>
+    <rect x="10" y="16" width="76" height="64" rx="8" />
+    <path d="M10 32h76M20 24h.01M28 24h.01" />
+    <path class="draw" pathLength="1" d="M36 44 24 56l12 12M60 44l12 12-12 12" />
+    <path class="accent draw" pathLength="1" d="m53 42-10 28" />
+  </>}
+  {name === 'ai' && <>
+    <rect x="24" y="24" width="48" height="48" rx="8" />
+    <path d="M36 24V12M48 24V12M60 24V12M36 84V72M48 84V72M60 84V72M24 36H12M24 48H12M24 60H12M84 36H72M84 48H72M84 60H72" />
+    <path class="accent draw" pathLength="1" d="M48 35c2 9 4 11 13 13-9 2-11 4-13 13-2-9-4-11-13-13 9-2 11-4 13-13Z" />
+  </>}
+  {name === 'display' && <>
+    <rect x="8" y="22" width="80" height="46" rx="8" />
+    <path d="M36 80h24M48 68v12" />
+    <path class="accent draw" pathLength="1" d="M22 56a14 14 0 0 1 28 0M36 56l7-8" />
+    <path d="M62 38h14M62 48h14M62 58h8" />
+  </>}
+  {name === 'chip' && <>
+    <rect x="24" y="24" width="48" height="48" rx="8" />
+    <path d="M36 24V12M48 24V12M60 24V12M36 84V72M48 84V72M60 84V72M24 36H12M24 48H12M24 60H12M84 36H72M84 48H72M84 60H72" />
+    <rect class="accent" x="38" y="38" width="20" height="20" rx="4" />
+  </>}
+  {name === 'hydrogen' && <>
+    <circle cx="48" cy="48" r="38" />
+    <path d="M30 30v32M52 30v32M30 46h22" />
+    <path class="accent draw" pathLength="1" d="M60 56a5 5 0 0 1 10 0c0 5-10 7-10 13h10" />
+  </>}
+  {name === 'battery' && <>
+    <rect x="8" y="28" width="72" height="40" rx="8" />
+    <path d="M88 42v12" />
+    <path class="accent draw" pathLength="1" d="M48 34 36 50h16L40 62" />
+  </>}
+  {name === 'radar' && <>
+    <circle cx="48" cy="48" r="38" /><circle cx="48" cy="48" r="22" />
+    <path class="accent draw" pathLength="1" d="M48 48 75 21" />
+    <circle class="accent" cx="33" cy="60" r="3" />
+  </>}
+  {name === 'plane' && <>
+    <path class="draw" pathLength="1" d="M48 8c4 0 6 6 6 13v15l33 19v8l-33-9v18l11 9v6l-17-4-17 4v-6l11-9V54L9 63v-8l33-19V21c0-7 2-13 6-13Z" />
+    <path class="accent" d="M48 22v36" />
+  </>}
+  {name === 'monitoring' && <>
+    <circle cx="48" cy="48" r="38" />
+    <path class="accent draw" pathLength="1" d="M18 50h15l7-18 13 34 8-16h17" />
+  </>}
   {name === 'reverse' && <>
     <g class="loop"><path d="M79 34A34 34 0 1 0 82 48" /><path d="M82 16v19H63" /></g>
     <path class="accent tick" pathLength="1" d="m34 49 10 10 19-21" />

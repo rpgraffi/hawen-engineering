@@ -6,7 +6,7 @@ import Crumbs from '../../components/Crumbs.astro';
 import Marked from '../../components/Marked.astro';
 import PageHero from '../../components/PageHero.astro';
 import Rows from '../../components/Rows.astro';
-import publications, { book, videos, watch } from '../../content/publications';
+import publications, { book, press, videos, watch } from '../../content/publications';
 import shared from '../../content/shared';
 import { langPaths } from '../../i18n';
 export const getStaticPaths = langPaths;
@@ -35,6 +35,17 @@ const name = shared[lang].nav.publications;
   <section class="section tint"><div class="wrap split">
     <div class="split-side"><h2 data-reveal>{t.videoTitle}</h2><p class="lead" data-reveal>{t.videoText}</p></div>
     <Rows external items={videos.map((video, i) => ({ href: watch(video.id), title: t.videos[i], text: `${video.name}, ${t.channel}`, meta: `YouTube, ${video.length}` }))} />
+  </div></section>
+  <section class="section"><div class="wrap split">
+    <div class="split-side"><h2 data-reveal>{t.pressTitle}</h2><p class="lead" data-reveal>{t.pressText}</p></div>
+    <div class="book" data-reveal>
+      <p class="meta">{press.year}</p>
+      <h3 lang="de">{press.title}</h3>
+      <dl>
+        <div><dt>{t.pressLabels.author}</dt><dd>{press.author}</dd></div>
+        <div><dt>{t.pressLabels.magazine}</dt><dd><Marked text={t.pressMagazine} /></dd></div>
+      </dl>
+    </div>
   </div></section>
   <Contact lang={lang} />
 </Base>
