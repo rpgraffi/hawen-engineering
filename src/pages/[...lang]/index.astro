@@ -54,6 +54,26 @@ const p = publications[lang];
   </section>
 
   <section class="section">
+    <div class="wrap">
+      <div class="head">
+        <h2 data-reveal>{t.focus.title}</h2>
+        <p class="lead" data-reveal>{t.focus.text}</p>
+      </div>
+      <div class="offers" data-stagger>
+        {t.focus.items.map(([art, to, title, text, advantage]) => (
+          <a class="offer" href={href(lang, to)} data-art-host>
+            <Art name={art} />
+            <h3>{title}</h3>
+            <p>{text}</p>
+            <p class="gain"><span>{t.focus.advantage}</span>{advantage}</p>
+            <span class="go"><Icon name="arrow" /></span>
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
     <div class="wrap split">
       <div class="split-side">
         <h2 data-reveal>{t.moderation.title}</h2>

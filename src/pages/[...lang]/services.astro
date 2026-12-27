@@ -38,9 +38,21 @@ const t = services[lang];
   </div>
 
   <section class="section tint">
-    <div class="wrap tools">
-      <h2 data-reveal>{t.toolsTitle}</h2>
-      <ul data-stagger>{tools.map((tool) => <li>{tool}</li>)}</ul>
+    <div class="wrap">
+      <div class="head">
+        <h2 data-reveal>{t.toolsTitle}</h2>
+        <p class="lead" data-reveal>{t.toolsText}</p>
+      </div>
+      <div class="groups tools" data-stagger>
+        {t.toolGroups.map(([id, title, text]) => (
+          <section data-art-host>
+            <Art name={id} />
+            <h3>{title}</h3>
+            <p>{text}</p>
+            <ul>{tools[id].map((tool) => <li>{tool}</li>)}</ul>
+          </section>
+        ))}
+      </div>
     </div>
   </section>
 

@@ -14,11 +14,19 @@ export const testimonials = [
 export default {
   de: {
     title: 'FMEA Moderation & Funktionale Sicherheit | HAWEN Engineering',
-    description: 'Hariet Wennmacher moderiert FMEAs und unterstützt Sie bei FMEDA, FTA, DRBFM, Funktionaler Sicherheit und Requirements Engineering. Online oder vor Ort.',
+    description: 'Hariet Wennmacher moderiert Design-, Prozess- und Software-FMEAs sowie FMEA-MSR. Dazu funktionale Sicherheit und KI in der FMEA. Online oder vor Ort.',
     hero: 'FMEA-Moderation und funktionale Sicherheit',
-    heroText: 'Hariet Wennmacher moderiert Design- und Prozess-FMEAs für Automotive und Industrie. Aus Wangen im Allgäu, in ganz Deutschland und international.',
+    heroText: 'Die richtigen Fragen, bevor Fehler teuer werden: Hariet Wennmacher führt Ihr Team sicher durch Design-, Prozess- und Software-FMEA sowie FMEA-MSR. Für Automotive und Industrie, aus Wangen im Allgäu, in ganz Deutschland und international.',
     toContact: 'FMEA-Moderation anfragen',
     howItWorks: 'So läuft es ab',
+    focus: {
+      title: 'Unsere Schwerpunkte', text: 'Software, Überwachung im Betrieb und KI: Hier wächst der Bedarf in vielen Projekten.', advantage: 'Der Vorteil für Sie',
+      items: [
+        ['software', '/software-fmea', 'Software-FMEA', 'Fehler in Architektur und Design Ihrer Software systematisch finden', 'Lücken schließen, bevor der Test sie findet'],
+        ['monitoring', '/fmea-msr', 'FMEA-MSR', 'Prüfen, ob Ihr System Fehler im Betrieb erkennt und richtig reagiert', 'Klarheit über Überwachung und Systemreaktion'],
+        ['ai', '/ki-fmea', 'KI in der FMEA', 'Die KI bereitet vor, Ihr Team prüft und bewertet', 'Deutlich weniger Teamsitzungen'],
+      ],
+    },
     moderation: {
       title: 'FMEA-Moderation, die Ihr Team weiterbringt', text: 'Neutral, gut vorbereitet und mit Blick für das Wesentliche. Online oder vor Ort.', more: 'Mehr zur Moderation',
       items: [
@@ -79,11 +87,19 @@ export default {
   },
   en: {
     title: 'FMEA Moderation & Functional Safety | HAWEN Engineering',
-    description: 'Hariet Wennmacher moderates FMEAs and supports you with FMEDA, FTA, DRBFM, functional safety and requirements engineering. Online or on site.',
+    description: 'Hariet Wennmacher moderates design, process and software FMEAs and FMEA-MSR. Plus functional safety and AI in FMEA. Online or on site.',
     hero: 'FMEA moderation and functional safety',
-    heroText: 'Hariet Wennmacher moderates design and process FMEAs for automotive and industry. Based in Wangen im Allgäu, working across Germany and internationally.',
+    heroText: 'The right questions, before failures get expensive: Hariet Wennmacher guides your team confidently through design, process and software FMEA as well as FMEA-MSR. For automotive and industry, based in Wangen im Allgäu, working across Germany and internationally.',
     toContact: 'Request FMEA moderation',
     howItWorks: 'How it works',
+    focus: {
+      title: 'Our focus topics', text: 'Software, monitoring in operation and AI: the need is growing in many projects.', advantage: 'The advantage for you',
+      items: [
+        ['software', '/software-fmea', 'Software FMEA', 'Find faults in the architecture and design of your software systematically', 'Close gaps before testing finds them'],
+        ['monitoring', '/fmea-msr', 'FMEA-MSR', 'Check whether your system detects faults in operation and responds correctly', 'Clarity about monitoring and system response'],
+        ['ai', '/ki-fmea', 'AI in FMEA', 'AI prepares, your team reviews and rates', 'Far fewer team meetings'],
+      ],
+    },
     moderation: {
       title: 'FMEA moderation that moves your team forward', text: 'Neutral, well prepared and with an eye for what matters. Online or on site.', more: 'More about moderation',
       items: [
