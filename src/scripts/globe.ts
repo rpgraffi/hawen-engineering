@@ -3,7 +3,7 @@ import land from './land.txt?raw';
 const RAD = Math.PI / 180;
 const HOME = [47.7, 9.8];
 export const places: Record<string, number[]> = {
-  China: [35.9, 104.2], France: [46.6, 2.5], Germany: [51.2, 10.4], Sweden: [60.5, 15.2], Liechtenstein: [47.2, 9.5], Poland: [52.1, 19.4],
+  China: [35.9, 104.2], France: [46.6, 2.5], Germany: [51.2, 10.4], Sweden: [60.5, 15.2], Liechtenstein: [47.2, 9.5], Poland: [52.1, 19.4], Netherlands: [52.2, 5.3],
 };
 
 const vector = ([lat, lon]: number[]) => [Math.cos(lat * RAD) * Math.sin(lon * RAD), Math.sin(lat * RAD), Math.cos(lat * RAD) * Math.cos(lon * RAD)];

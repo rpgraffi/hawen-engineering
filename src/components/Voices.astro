@@ -4,6 +4,7 @@ import home, { testimonials } from '../content/home';
 import type { Lang } from '../i18n';
 interface Props { lang: Lang }
 const t = home[Astro.props.lang].voices;
+const german = Astro.props.lang === 'de';
 const countries = Object.entries(t.countries);
 ---
 <section class="section ink voices" id="voices">
@@ -21,10 +22,10 @@ const countries = Object.entries(t.countries);
         </div>
       </div>
       <div class="quotes" lang="en" aria-live="polite" data-reveal>
-        {testimonials.map(([quote, role, field, country], i) => (
+        {testimonials.map(([quote, role, field, country, original, originalRole], i) => (
           <figure class="quote" data-country={country} data-on={i === 0 ? '' : undefined}>
-            <blockquote>{quote}</blockquote>
-            <figcaption><span>{role}</span>{field}, {country}</figcaption>
+            <blockquote lang={german && original ? 'de' : 'en'}>{(german && original) || quote}</blockquote>
+            <figcaption><span>{(german && originalRole) || role}</span>{field}, {country}</figcaption>
           </figure>
         ))}
       </div>

@@ -1,5 +1,6 @@
 import { years } from '../years';
 
+// Quote, role, field, country. A quote first given in German also has its original quote and role.
 export const testimonials = [
   ['Ms. Wennmacher is a very professional and interesting person. Our project goes very well with her assistance. Very looking forward next cooperation.', 'Functional Safety Engineer', 'Industry', 'China'],
   ['It was a pleasure working with Mrs Wennmacher. With her experience and skills, she supported our project with high quality results. Looking forward to our next collaboration.', 'Functional Safety Engineer', 'Automotive', 'France'],
@@ -9,6 +10,15 @@ export const testimonials = [
   ['The moderation of the System D-FMEA was performed very structured and in a good atmosphere. Mrs. Wennmacher asks the right questions, to identify all important failure nets and to define the corresponding actions.', 'Project Leader', 'Industry', 'Liechtenstein'],
   ['If you use FMEA not only as a tool, but as an integral part of maturity assurance, then Hawen Engineering is the right partner for you. FMEA moderation with added value. Empathetic, competent and effective.', 'Qualitätsmanager', 'Utility Vehicles', 'Germany'],
   ['Cooperation with Ms. Wennmacher was very successful. She gave us good hints and shared experiences from Software DFMEA area. The results of this work were coherently and professional.', 'SW FMEA Coordinator', 'Automotive', 'Poland'],
+  ['You work very meticulously and transparently, and you do it with a kindness that does everyone good!', 'Project team', 'Automotive', 'Germany', 'Du arbeitest sehr akribisch, transparent und das machst du mit einer überaus wohltuenden Freundlichkeit!', 'Projektteam'],
+  ['Great time working with you on FMEA topics …, especially your professional expertise!', 'Project team', 'Automotive', 'China'],
+  ['Looking forward to your next review. We have invested a lot and worked very hard to improve on this subject.', 'Project team', 'Automotive supplier', 'Netherlands'],
+  ['Thanks to your very good training, we have already been able to score very well with our customer […].', 'Quality Management', 'Automotive', 'Germany', 'Wir konnten aufgrund deiner sehr guten Schulung bei unserm Kunden […] schon sehr gut punkten.', 'Qualitätsmanagement'],
+  ['A dry subject was conveyed perfectly in everyday terms', 'Process FMEA training participant', 'Automotive', 'Germany', 'Ein trockenes Thema wurde perfekt in den Alltag vermittelt', 'Teilnahme an einer Prozess-FMEA-Schulung'],
+  ['Thank you for working together in 2026. I enjoyed it a lot and learned a great deal during the reviews.', 'Project team', 'Automotive', 'Germany', 'Vielen Dank für die Zusammenarbeit in 2026, es hat mir viel Spaß gemacht und habe während der Reviews sehr viel gelernt.', 'Projektteam'],
+  ['[…] the quality of the work speaks for itself.', 'Industrialization and Quality', 'Automotive', 'Germany', '[…] da spricht die Qualität der geleisteten Arbeit für sich.', 'Industrialisierung und Qualität'],
+  ['We discussed and worked through your results internally. We find that they have given the methodological quality of the FMEA a good boost.', 'Quality Management', 'Automotive', 'Germany', 'Wir haben deine Ergebnisse intern diskutiert und bearbeitet. Wir finden, es hat dadurch einen guten Hub in der methodischen Güte der FMEA gegeben.', 'Qualitätsmanagement'],
+  ['I really enjoy working with you, and I greatly value your expert input and your constructive support. Without your expertise and your personality, the [supplier] team would not have grown so quickly, and the FMEA methodology could not have been established so successfully.', 'Project team', 'Automotive', 'Germany', 'Die Zusammenarbeit mit dir macht mir viel Spaß, und ich schätze deinen fachlichen Input sowie deine konstruktive Unterstützung sehr. Ohne deine Fachkompetenz und deine Persönlichkeit wäre das [Lieferanten-]Team nicht so schnell gewachsen, und die FMEA-Methodik hätte sich nicht so erfolgreich etablieren können.', 'Projektteam'],
 ];
 
 export default {
@@ -42,7 +52,7 @@ export default {
       text: 'Dank unserer langjährigen Zusammenarbeit mit OEMs und Zulieferern sowie einem ständigen Austausch innerhalb unseres breiten Netzwerks erhöhen wir kontinuierlich unseren Erfahrungsschatz.',
       more: 'Mehr erfahren',
     },
-    voices: { title: 'Projekte auf der ganzen Welt', sub: 'Stimmen unserer Kunden', prev: 'Vorherige Stimme', next: 'Nächste Stimme', countries: { China: 'China', France: 'Frankreich', Germany: 'Deutschland', Sweden: 'Schweden', Liechtenstein: 'Liechtenstein', Poland: 'Polen' } },
+    voices: { title: 'Projekte auf der ganzen Welt', sub: 'Stimmen von Kunden und Lieferanten', prev: 'Vorherige Stimme', next: 'Nächste Stimme', countries: { China: 'China', France: 'Frankreich', Germany: 'Deutschland', Sweden: 'Schweden', Liechtenstein: 'Liechtenstein', Poland: 'Polen', Netherlands: 'Niederlande' } },
     services: {
       title: 'Weitere Leistungen',
       sub: 'Passend zur FMEA, aus einer Hand',
@@ -115,7 +125,7 @@ export default {
       text: 'Thanks to our long-standing cooperation with OEMs and suppliers as well as continuous exchange within our broad network, we are continuously increasing our wealth of experience.',
       more: 'More about us',
     },
-    voices: { title: 'Projects all over the world', sub: 'Feedback from our customers', prev: 'Previous quote', next: 'Next quote', countries: { China: 'China', France: 'France', Germany: 'Germany', Sweden: 'Sweden', Liechtenstein: 'Liechtenstein', Poland: 'Poland' } },
+    voices: { title: 'Projects all over the world', sub: 'Feedback from customers and suppliers', prev: 'Previous quote', next: 'Next quote', countries: { China: 'China', France: 'France', Germany: 'Germany', Sweden: 'Sweden', Liechtenstein: 'Liechtenstein', Poland: 'Poland', Netherlands: 'Netherlands' } },
     services: {
       title: 'More services',
       sub: 'A good fit with your FMEA, from one source',
