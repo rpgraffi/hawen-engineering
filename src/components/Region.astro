@@ -1,0 +1,37 @@
+---
+import type { Lang } from '../i18n';
+import Icon from './Icon.astro';
+interface Props { lang: Lang; alt: string }
+const { lang, alt } = Astro.props;
+
+// Own schematic map: kilometres from the office, drawn from coordinates.
+const home = [47.686, 9.834];
+const width = 340, height = 255, left = 156, top = 158;
+const km = ([lat, lon]: number[]) => [
+  (lon - home[1]) * 111.32 * Math.cos((home[0] * Math.PI) / 180) + left,
+  top - (lat - home[0]) * 111.2,
+];
+const cities: [string, string, number, number, string?][] = [
+  ['Stuttgart', 'Stuttgart', 48.776, 9.183],
+  ['Ulm', 'Ulm', 48.401, 9.987],
+  ['Augsburg', 'Augsburg', 48.371, 10.898],
+  ['München', 'Munich', 48.137, 11.576, 'west'],
+  ['Zürich', 'Zurich', 47.377, 8.542],
+  ['Innsbruck', 'Innsbruck', 47.269, 11.404, 'west'],
+];
+const lake = [[47.815, 9.03], [47.765, 9.15], [47.694, 9.275], [47.65, 9.48], [47.59, 9.59], [47.55, 9.69], [47.505, 9.74], [47.495, 9.65], [47.478, 9.49], [47.517, 9.433], [47.566, 9.385], [47.64, 9.22], [47.665, 9.18], [47.71, 9.19], [47.795, 9.04]];
+const at = (x: number, y: number) => `left:${((x / width) * 100).toFixed(2)}%;top:${((y / height) * 100).toFixed(2)}%`;
+---
+<div class="region" role="img" aria-label={alt} data-reveal>
+  <svg viewBox={`0 0 ${width} ${height}`} aria-hidden="true">
+    <defs><pattern id="region-dots" width="8.5" height="8.5" patternUnits="userSpaceOnUse"><circle cx="4.25" cy="4.25" r="0.62" /></pattern></defs>
+    <rect width={width} height={height} fill="url(#region-dots)" />
+    {[150, 100, 50].map((r) => <circle class="ring" cx={left} cy={top} r={r} />)}
+    <path class="lake" d={`M${lake.map((p) => km(p).map((n) => n.toFixed(1)).join(' ')).join('L')}Z`} />
+  </svg>
+  <div aria-hidden="true">
+    {[50, 100, 150].map((r) => <small style={at(left + r * Math.sin(-0.95), top - r * Math.cos(-0.95))}>{r} km</small>)}
+    {cities.map(([de, en, lat, lon, side]) => <span class:list={['city', side]} style={at(...(km([lat, lon]) as [number, number]))}>{lang === 'de' ? de : en}</span>)}
+    <span class="home" style={at(left, top)}><i><Icon name="pin" size={22} /></i><b>Wangen im Allgäu</b></span>
+  </div>
+</div>

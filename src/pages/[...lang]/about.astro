@@ -5,13 +5,12 @@ import Button from '../../components/Button.astro';
 import Contact from '../../components/Contact.astro';
 import Field from '../../components/Field.astro';
 import Marked from '../../components/Marked.astro';
-import Icon from '../../components/Icon.astro';
 import Photo from '../../components/Photo.astro';
 import Rise from '../../components/Rise.astro';
 import Socials from '../../components/Socials.astro';
 import car from '../../assets/photos/car.jpg';
 import conference from '../../assets/photos/conference.jpg';
-import map from '../../assets/photos/map.jpg';
+import Region from '../../components/Region.astro';
 import shared from '../../content/shared';
 import about, { partners } from '../../content/about';
 import { contact, href, langPaths } from '../../i18n';
@@ -82,10 +81,11 @@ const faces = import.meta.glob<{ default: ImageMetadata }>('../../assets/partner
     <div class="wrap place">
       <div>
         <h2 data-reveal>{t.location}</h2>
-        <address data-reveal>HAWEN Engineering<br />Ing. Hariet Wennmacher<br />Kreuzkellerweg 36<br />D-88239 Wangen im Allgäu</address>
+        <p class="lead" data-reveal>{t.locationText}</p>
+        <address data-reveal><b>HAWEN Engineering</b>Kreuzkellerweg 36<br />88239 Wangen im Allgäu{lang === 'en' && <><br />Germany</>}</address>
         <div data-reveal><Button href={contact.maps} icon="out" external>{t.maps}</Button></div>
       </div>
-      <div class="map"><Photo src={map} alt={t.photos[2]} sizes="(max-width: 860px) 100vw, 720px" /><span class="here" data-reveal><i><Icon name="pin" size={24} /></i></span></div>
+      <Region lang={lang} alt={t.photos[2]} />
     </div>
   </section>
 

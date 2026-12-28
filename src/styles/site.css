@@ -310,15 +310,22 @@ altcha-widget { display: block; margin-block: 8px; --altcha-color-base: var(--in
 .place { display: grid; grid-template-columns: var(--split); gap: var(--split-gap); align-items: center; }
 .place > div:first-child { display: grid; gap: 24px; }
 .place address { font-size: 18px; color: var(--muted); }
-.map { position: relative; }
-.map .photo { aspect-ratio: 16 / 10; }
-.map img { mix-blend-mode: multiply; }
-.here { position: absolute; left: 52.1%; top: 66.4%; width: 52px; height: 52px; margin: -26px 0 0 -26px; }
-.here i { display: grid; place-items: center; width: 100%; height: 100%; border-radius: calc(18px * var(--round)); corner-shape: squircle; background: var(--accent); color: var(--ink); }
-.here::before { content: ''; position: absolute; inset: -26px; border-radius: 50%; border: 2px solid var(--accent); opacity: 0; }
-.js .here[data-in] { animation: none !important; }
-.js .here[data-in] i { transform-origin: 50% 100%; animation: land 1.1s 0.5s linear backwards; }
-.js .here[data-in]::before { animation: pulse 2.4s 0.85s 3 ease-out; }
+.place address b { display: block; font-weight: 500; color: var(--text); }
+.region { position: relative; aspect-ratio: 4 / 3; border-radius: var(--radius); corner-shape: squircle; overflow: hidden; background: radial-gradient(circle at 45.9% 62%, #12263b, var(--ink) 68%); color: #f3f7fb; }
+.region svg { width: 100%; height: 100%; }
+.region pattern circle { fill: #2b3c4f; }
+.region .ring { fill: rgb(69 145 216 / 0.05); stroke: var(--accent); stroke-opacity: 0.45; stroke-width: 1; stroke-dasharray: 3 5; vector-effect: non-scaling-stroke; }
+.region .lake { fill: #2f6da8; stroke: #2f6da8; stroke-width: 2.5; stroke-linejoin: round; }
+.region small, .city, .home { position: absolute; line-height: 1; white-space: nowrap; }
+.region small { translate: -50% -50%; padding: 4px 6px; border-radius: 6px; background: #0a1420; color: #9fc6ea; font-size: 12px; }
+.city { translate: -4px -50%; display: flex; align-items: center; gap: 9px; font-size: 15px; }
+.city::before { content: ''; width: 8px; height: 8px; border-radius: 50%; background: #fff; }
+.city.west { translate: calc(-100% + 4px) -50%; flex-direction: row-reverse; }
+.home i { position: absolute; left: -22px; top: -22px; display: grid; place-items: center; width: 44px; height: 44px; border-radius: calc(15px * var(--round)); corner-shape: squircle; background: var(--accent); color: var(--ink); }
+.home b { position: absolute; left: 34px; top: -8px; font-size: 16px; font-weight: 500; }
+.home::before { content: ''; position: absolute; inset: -44px; width: 88px; height: 88px; border-radius: 50%; border: 2px solid var(--accent); opacity: 0; }
+.js .region[data-in] .home i { transform-origin: 50% 100%; animation: land 1.1s 0.5s linear backwards; }
+.js .region[data-in] .home::before { animation: pulse 2.4s 0.85s 3 ease-out; }
 @keyframes pulse { from { opacity: 0.9; transform: scale(0.45); } to { opacity: 0; transform: none; } }
 @keyframes land { 0% { transform: translateY(-40px); opacity: 0; animation-timing-function: ease-in; } 30% { transform: none; opacity: 1; animation-timing-function: ease-out; } 40% { transform: scale(1.18, 0.78); } 58% { transform: translateY(-3px) scale(0.93, 1.08); } 76% { transform: scale(1.04, 0.96); } 100% { transform: none; } }
 .lost { min-height: 88vh; display: grid; align-items: center; }
@@ -671,6 +678,19 @@ details[open]::details-content { height: auto; opacity: 1; }
   .actions .button, .jump a { width: 100%; justify-content: space-between; }
   .lost .art { width: 200px; justify-self: start; }
   .langs a { padding-inline: 7px; }
+}
+
+@media (max-width: 560px) {
+  .city { font-size: 13px; gap: 7px; }
+  .city::before { width: 6px; height: 6px; }
+  .home i { left: -18px; top: -18px; width: 36px; height: 36px; }
+  .home b { left: 26px; font-size: 14px; }
+  .region small { font-size: 11px; padding: 3px 4px; }
+}
+
+@media (max-width: 350px) {
+  .home b { left: 23px; font-size: 12px; top: -6px; }
+  .region small:first-child { display: none; }
 }
 
 @media (prefers-reduced-motion: reduce) {
