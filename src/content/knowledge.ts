@@ -9,13 +9,13 @@ export const articles = (lang: Lang): Article[] => Object.entries(files)
 
 export default {
   de: {
-    title: 'Wissen rund um die FMEA | HAWEN Engineering', description: 'Praktische Artikel zu FMEA-Moderation, Design-FMEA, Prozess-FMEA und Workshops. Kurz, verständlich und für die tägliche Arbeit geschrieben.',
-    heading: 'FMEA-Wissen für die Praxis', lead: 'Kurze Artikel zu Fragen, die in Projekten immer wieder auftauchen.', all: 'Alle Artikel', next: 'Weiterlesen',
+    title: 'Wissen rund um die FMEA | HAWEN Engineering', description: 'Praxisnahe Artikel zu FMEA-Moderation, Design-FMEA, Prozess-FMEA und Workshops. Kompakt, fundiert und für den Projektalltag geschrieben.',
+    heading: 'FMEA-Wissen für die Praxis', lead: 'Kompakte Antworten auf Fragen, die in Projekten regelmäßig auftreten.', all: 'Alle Artikel', next: 'Weiterlesen',
     author: 'Redaktion: HAWEN Engineering', review: 'Fachlich geprüft durch Hariet Wennmacher',
   },
   en: {
-    title: 'FMEA Knowledge and Articles | HAWEN Engineering', description: 'Practical articles on FMEA moderation, design FMEA, process FMEA and workshops. Short, clear and written for everyday engineering work.',
-    heading: 'FMEA knowledge for everyday work', lead: 'Short articles on questions that come up in projects again and again.', all: 'All articles', next: 'Read next',
+    title: 'FMEA Knowledge and Articles | HAWEN Engineering', description: 'Practical articles on FMEA moderation, design FMEA, process FMEA and workshops. Concise, sound and written for everyday engineering work.',
+    heading: 'FMEA knowledge for everyday work', lead: 'Concise answers to questions that regularly arise in projects.', all: 'All articles', next: 'Read next',
     author: 'Edited by HAWEN Engineering', review: 'Expert review by Hariet Wennmacher',
   },
 };

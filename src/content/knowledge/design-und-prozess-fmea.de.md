@@ -4,7 +4,7 @@ description: Wie Design-FMEA und Prozess-FMEA zusammenhängen, was sie einander 
 topic: Methode
 order: 2
 ---
-Die Design-FMEA fragt, ob das Produkt richtig ausgelegt ist. Die Prozess-FMEA fragt, ob es zuverlässig so hergestellt wird. Beide beschreiben dasselbe Produkt aus zwei Richtungen.
+Die Design-FMEA untersucht, ob das Produkt richtig ausgelegt ist. Die Prozess-FMEA untersucht, ob es zuverlässig wie vorgesehen hergestellt wird. Beide betrachten dasselbe Produkt aus unterschiedlichen Perspektiven.
 
 ## Ein vereinfachtes Beispiel
 
@@ -13,29 +13,29 @@ Eine Dichtung soll ein Gehäuse vor Wasser schützen.
 - **Design-FMEA:** Die Dichtung ist zu wenig verpresst, weil die Nut falsch ausgelegt wurde. Die Folge ist eindringendes Wasser.
 - **Prozess-FMEA:** Die Dichtung sitzt verdreht in der Nut, weil sie beim Einlegen nicht geführt wird. Die Folge ist dieselbe.
 
-Die Folge für den Kunden ist gleich, die Ursachen und Maßnahmen sind es nicht. Deshalb braucht es beide Analysen.
+Die Folge für den Kunden ist identisch, Ursachen und Maßnahmen sind es nicht. Deshalb sind beide Analysen erforderlich.
 
 ## Was übergeben werden sollte
 
-- Fehlerfolgen und ihre Bedeutung, damit beide gleich bewerten
+- Fehlerfolgen und ihre Bedeutung, damit beide Teams einheitlich bewerten
 - Besondere Merkmale, die in der Fertigung abgesichert werden müssen
 - Annahmen über Toleranzen und Prozessfähigkeit
-- Erkenntnisse aus der Fertigung zurück an die Entwicklung
+- Erkenntnisse aus der Fertigung als Rückmeldung an die Entwicklung
 
-## Wo es oft hakt
+## Typische Schwachstellen
 
-### Verschiedene Bewertungen für dieselbe Folge
+### Unterschiedliche Bewertungen derselben Folge
 
-Wenn die Entwicklung eine Folge als kritisch einstuft, sollte die Fertigung davon wissen. Ein gemeinsamer Abgleich spart späte Diskussionen.
+Stuft die Entwicklung eine Folge als kritisch ein, muss die Fertigung davon wissen. Ein gemeinsamer Abgleich vermeidet späte Diskussionen.
 
 ### Zu viele Besondere Merkmale
 
-Ist alles besonders, ist nichts mehr besonders. Eine klare Herleitung hält die Liste kurz.
+Wenn alles besonders ist, ist nichts mehr besonders. Eine schlüssige Herleitung begrenzt die Liste auf das Wesentliche.
 
-### Kein Weg zurück
+### Fehlende Rückkopplung
 
-Kann die Fertigung eine Toleranz nicht sicher halten, muss das zurück in die Design-FMEA. Dafür braucht es einen festen Termin, nicht nur guten Willen.
+Kann die Fertigung eine Toleranz nicht prozesssicher einhalten, gehört diese Erkenntnis zurück in die Design-FMEA. Dafür braucht es einen festen Termin, nicht nur guten Willen.
 
-## Kurz gesagt
+## Fazit
 
-Planen Sie die Übergabe als eigenen Schritt. Eine Stunde mit beiden Teams klärt oft mehr als viele Kommentare in zwei Dokumenten.
+Planen Sie die Übergabe als eigenen Arbeitsschritt. Eine Stunde mit beiden Teams klärt oft mehr als zahlreiche Kommentare in zwei Dokumenten.

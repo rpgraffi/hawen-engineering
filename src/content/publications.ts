@@ -17,7 +17,7 @@ export default {
   de: {
     title: 'Publikationen und Videos zur FMEA | HAWEN Engineering',
     description: 'Fachbuchbeitrag zur funktionalen Sicherheit und Videos vom FMEA-Forum 2019: Veröffentlichungen und Auftritte von Hariet Wennmacher.',
-    heading: 'Publikationen und Auftritte', lead: 'Beiträge von Hariet Wennmacher zu FMEA und funktionaler Sicherheit, jeweils mit Quelle.',
+    heading: 'Publikationen und Auftritte', lead: 'Beiträge von Hariet Wennmacher zu FMEA und funktionaler Sicherheit, jeweils mit Quellenangabe.',
     bookTitle: 'Fachbuch', bookText: 'Hariet Wennmacher ist Mitautorin des Abschnitts zur funktionalen Sicherheit im Fachbuch von Martin Werdich.',
     second: 'In der 2. Auflage von 2012 ist Hariet Wennmacher auch Mitautorin des Abschnitts zur Fehlerbaumanalyse (FTA).',
     labels: { chapter: 'Abschnitt', authors: 'Autoren', editor: 'Herausgeber', publisher: 'Verlag', pages: 'Seiten' },
@@ -27,7 +27,7 @@ export default {
     pressTitle: 'Presse', pressText: 'Ein Porträt über HAWEN Engineering, vorbeugende Risikoanalyse und die Prüfung von Zulieferern.',
     pressLabels: { author: 'Text', magazine: 'Magazin' }, pressMagazine: 'AWM Allgäuer Wirtschaftsmagazin, Spezialheft 2/2024',
     channel: 'Dietz Consultants',
-    homeTitle: 'Fachwissen, das man nachlesen kann', homeText: 'Buchbeitrag und Videos vom FMEA-Forum', all: 'Alle Publikationen',
+    homeTitle: 'Fachbeiträge und Auftritte', homeText: 'Buchbeitrag und Videos vom FMEA-Forum', all: 'Alle Publikationen',
     homeItems: [['Fachbuch, 2011', 'Funktionale Sicherheit', 'Mitautorin eines Abschnitts in „FMEA – Einführung und Moderation“'], ['FMEA-Forum, 2019', 'Akzeptanz der FMEA', 'Diskussion im FMEA Slam in Osnabrück']],
   },
   en: {
@@ -43,7 +43,7 @@ export default {
     pressTitle: 'Press', pressText: 'A profile of HAWEN Engineering, preventive risk analysis and supplier reviews.',
     pressLabels: { author: 'Author', magazine: 'Magazine' }, pressMagazine: 'AWM Allgäuer Wirtschaftsmagazin, special issue 2/2024',
     channel: 'Dietz Consultants',
-    homeTitle: 'Expertise you can look up', homeText: 'Book section and videos from the FMEA Forum', all: 'All publications',
+    homeTitle: 'Publications and appearances in brief', homeText: 'Book section and videos from the FMEA Forum', all: 'All publications',
     homeItems: [['Specialist book, 2011', 'Functional safety', 'Co-author of a section in “FMEA – Einführung und Moderation”'], ['FMEA Forum, 2019', 'Acceptance of FMEA', 'Discussion in the FMEA Slam in Osnabrück']],
   },
 };

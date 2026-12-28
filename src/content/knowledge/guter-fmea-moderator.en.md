@@ -4,38 +4,38 @@ description: Knowing the method is only the start. How to recognize good FMEA mo
 topic: FMEA moderation
 order: 1
 ---
-An FMEA lives from what the team knows. The moderator makes sure this knowledge gets on the table, is put in order and leads to decisions.
+An FMEA depends on the knowledge of the team. The moderator makes this knowledge visible, structures it and leads it to decisions.
 
 ## Five signs of good moderation
 
-### Knows the method without reading it out
+### Masters the method without lecturing
 
-A moderator must master the seven steps and the rating. In the workshop, however, engineering is the focus, not the handbook.
+A moderator must master the seven steps and the rating. The focus of the workshop, however, is engineering, not the handbook.
 
-### Understands enough of the technology
+### Understands the technical relationships
 
-The moderator does not have to be the best expert in the room. But they must notice when a cause is too general or an interface is missing.
+The moderator does not have to be the leading expert in the room. They must, however, recognize when a cause is too general or an interface is missing.
 
 ### Stays neutral
 
-When development and production rate differently, the loudest voice should not decide. Good moderation asks for evidence.
+When development and production rate differently, the loudest voice must not decide. Good moderation asks for evidence.
 
-### Listens and asks again
+### Listens and questions
 
-“Human error” is rarely a useful cause. The next question helps: what made the error possible at this point?
+“Human error” is rarely a useful cause. Only the next question leads further: what made the error possible at this point?
 
 ### Finds the right depth
 
-Not every detail deserves an hour. A good moderator sees where depth is needed and where the team can move on.
+Not every detail justifies an hour of discussion. Good moderation recognizes where depth is required and where the team can move on.
 
 ## Questions before you book
 
 - Which types of FMEA have you moderated, and in which industries?
 - How do you prepare for our product or process?
 - How do you handle disagreement about a rating?
-- Which software do you use, and in which format do we receive the result?
-- Who will actually moderate?
+- Which software do you use, and in which format will we receive the result?
+- Who will actually moderate the sessions?
 
-## In short
+## Conclusion
 
-You recognize good moderation by the result: the team knows its biggest risks, stands behind the rating and knows who does what next.
+Good moderation shows in the result: the team knows its greatest risks, supports the rating and knows who takes on which task next.
