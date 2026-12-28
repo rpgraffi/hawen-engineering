@@ -1,14 +1,15 @@
 ---
 import { Image } from 'astro:assets';
 import logo from '../assets/logo.png';
-import { contact, href, type Lang } from '../i18n';
+import { contact, href, type Locale } from '../i18n';
 import shared from '../content/shared';
+import { shared as ja } from '../content/ja';
 import Icon from './Icon.astro';
 import LangSwitch from './LangSwitch.astro';
-interface Props { lang: Lang; path: string; lost?: boolean }
+interface Props { lang: Locale; path: string; lost?: boolean }
 const { lang, path, lost } = Astro.props;
-const t = shared[lang];
-const links = [['/fmea-moderation', t.nav.moderation], ['/services', t.nav.services], ['/referenzen', t.nav.references], ['/wissen', t.nav.knowledge], ['/about', t.nav.about]];
+const t = lang === 'ja' ? ja : shared[lang];
+const links = lang === 'ja' ? [['/design-fmea', ja.nav.design], ['/software-fmea', ja.nav.software], ['/about', ja.nav.about]] : [['/fmea-moderation', shared[lang].nav.moderation], ['/services', shared[lang].nav.services], ['/referenzen', shared[lang].nav.references], ['/wissen', shared[lang].nav.knowledge], ['/about', shared[lang].nav.about]];
 ---
 <header class="header">
   <div class="wrap bar">

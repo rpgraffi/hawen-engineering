@@ -1,10 +1,11 @@
 ---
-import { contact, type Lang } from '../i18n';
-import shared from '../content/shared';
+import { contact, type Locale } from '../i18n';
+import texts from '../content/shared';
+import { shared as ja } from '../content/ja';
 import Icon from './Icon.astro';
 import Socials from './Socials.astro';
-interface Props { lang: Lang }
-const { form: t, card } = shared[Astro.props.lang];
+interface Props { lang: Locale }
+const { form: t, card } = { ...texts, ja }[Astro.props.lang];
 ---
 <section class="section ink contact" id="contact">
   <div class="wrap contact-grid">
@@ -45,7 +46,7 @@ const { form: t, card } = shared[Astro.props.lang];
   new IntersectionObserver((entries, observer) => {
     if (!entries.some((entry) => entry.isIntersecting)) return;
     observer.disconnect();
-    import('altcha/i18n/de').then(() => import('altcha'));
+    (document.documentElement.lang === 'ja' ? import('altcha/i18n/ja') : import('altcha/i18n/de')).then(() => import('altcha'));
   }, { rootMargin: '600px' }).observe(form);
 
   widget.addEventListener('statechange', (e) => {

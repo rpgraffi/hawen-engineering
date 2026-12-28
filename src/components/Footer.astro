@@ -1,16 +1,22 @@
 ---
 import { Image } from 'astro:assets';
 import logo from '../assets/logo.png';
-import { contact, href, type Lang } from '../i18n';
+import { contact, href, type Locale } from '../i18n';
 import shared from '../content/shared';
 import topics from '../content/topics';
-interface Props { lang: Lang }
+import { japanese, pages, shared as ja } from '../content/ja';
+interface Props { lang: Locale }
 const { lang } = Astro.props;
-const t = shared[lang];
-const groups = [
+const intro = lang === 'ja' ? ja.footer.text : `${shared[lang].footer.expert} ${shared[lang].footer.lines.join(', ')}`;
+const t = shared[lang === 'ja' ? 'en' : lang];
+const groups = lang === 'ja' ? [
+  { title: ja.footer.pages, links: Object.entries(pages).map(([path, page]) => [href('ja', path), page.name]) },
+  { title: ja.footer.other, links: [['/en', 'English'], ['/', 'Deutsch']] },
+  { title: ja.footer.legal, links: [[href('en', '/datenschutz'), ja.footer.privacy], [href('en', '/impressum'), ja.footer.imprint]] },
+] : [
   { title: t.nav.services, links: Object.entries(topics[lang]).map(([slug, topic]) => [href(lang, `/${slug}`), topic.nav]) },
   { title: t.footer.company, links: [['/about', t.nav.about], ['/referenzen', t.nav.references], ['/publikationen', t.nav.publications], ['/wissen', t.nav.knowledge]].map(([to, label]) => [href(lang, to), label]) },
-  { title: t.footer.legal, links: [[href(lang, '/datenschutz'), t.footer.privacy], [href(lang, '/impressum'), t.footer.imprint]] },
+  { title: t.footer.legal, links: [[href(lang, '/datenschutz'), t.footer.privacy], [href(lang, '/impressum'), t.footer.imprint], ...(japanese('/') ? [[href('ja'), '日本語']] : [])] },
 ];
 ---
 <footer class="footer ink">
@@ -18,7 +24,7 @@ const groups = [
     <div class="footer-grid">
       <div class="footer-main">
         <a class="logo" href={href(lang)}><Image src={logo} alt="HAWEN Engineering" width={176} densities={[1, 2]} /></a>
-        <p>{t.footer.expert} {t.footer.lines.join(', ')}</p>
+        <p>{intro}</p>
       </div>
       <div class="footer-links">{groups.map((group) => (
         <div>

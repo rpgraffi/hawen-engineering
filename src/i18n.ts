@@ -1,12 +1,14 @@
 export type Lang = 'de' | 'en';
+// Japanese has its own, smaller set of pages, see content/ja.ts.
+export type Locale = Lang | 'ja';
 
 export const langPaths = () => [
   { params: { lang: undefined }, props: { lang: 'de' as Lang } },
   { params: { lang: 'en' }, props: { lang: 'en' as Lang } },
 ];
 
-export const href = (lang: Lang, path = '/') =>
-  lang === 'de' ? path : path === '/' ? '/en' : `/en${path}`;
+export const href = (lang: Locale, path = '/') =>
+  lang === 'de' ? path : path === '/' ? `/${lang}` : `/${lang}${path}`;
 
 export const contact = {
   phone: '+49 170 831 2295',

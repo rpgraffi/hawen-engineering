@@ -1,0 +1,91 @@
+---
+import { Image } from 'astro:assets';
+import blazer from '../../assets/photos/blazer.jpg';
+import hero from '../../assets/photos/hero.png';
+import signature from '../../assets/signature.png';
+import Base from '../../layouts/Base.astro';
+import Art from '../../components/Art.astro';
+import Button from '../../components/Button.astro';
+import Contact from '../../components/Contact.astro';
+import Faq from '../../components/Faq.astro';
+import Field from '../../components/Field.astro';
+import Icon from '../../components/Icon.astro';
+import Marked from '../../components/Marked.astro';
+import Photo from '../../components/Photo.astro';
+import Rows from '../../components/Rows.astro';
+import Sections from '../../components/Sections.astro';
+import Socials from '../../components/Socials.astro';
+import type { Section } from '../../content/topics/types';
+import { japanese, pages, shared } from '../../content/ja';
+import { href } from '../../i18n';
+import { years } from '../../years';
+
+type Path = keyof typeof pages;
+interface Page {
+  name: string; title: string; description: string; heading: string; lead: string; art?: string;
+  sections?: Section[]; faq?: [string, string][]; related?: Path[]; quote?: { text: string; role: string; field: string };
+}
+export const getStaticPaths = () => Object.keys(pages).filter(japanese).map((path) => ({ params: { page: path.slice(1) || undefined }, props: { path } }));
+const path = Astro.props.path as Path;
+const t = pages[path] as unknown as Page;
+const home = pages['/'];
+const about = pages['/about'];
+const split = Math.ceil((t.sections?.length ?? 0) / 2);
+const numbers = [String(years()), '200', '80'];
+---
+<Base lang="ja" path={path} title={t.title} description={t.description}>
+  <section class:list={['ink', path === '/' ? 'hero' : 'page-hero', { 'about-hero': path === '/about', 'topic-hero': t.art }]}>
+    <Field />
+    <div class:list={['wrap', { 'hero-grid': path === '/', 'about-grid': path === '/about' }]}>
+      <div class:list={{ 'hero-text': path === '/' }}>
+        {path !== '/' && path !== '/about' && <nav class="crumbs late" aria-label={shared.crumbs}><ol><li><a class="line" href={href('ja')}>{shared.nav.home}</a></li><li aria-current="page">{t.name}</li></ol></nav>}
+        <h1>{t.heading.split('|').map((part, i) => <span class="rise"><span style={`--i:${i}`}>{part}</span></span>)}</h1>
+        <p class="lead late"><Marked text={t.lead} /></p>
+        <div class="late actions">
+          <Button href="#contact">{shared.ask}</Button>
+          {path === '/' && <Button href={href('ja', '/about')} kind="ghost">{home.more}</Button>}
+          {path === '/about' && <Socials />}
+        </div>
+      </div>
+      {path === '/' && <Image class="hero-photo" src={hero} alt={about.heading.replace('|', '')} widths={[480, 720, 960, 1152]} sizes="(max-width: 860px) 88vw, 560px" loading="eager" fetchpriority="high" />}
+      {path === '/' && <div class="signed late"><Image src={signature} alt="" width={150} densities={[1, 2]} loading="eager" /><p>Hariet Wennmacher<span>{home.signature}</span></p></div>}
+      {path === '/about' && <Photo src={blazer} alt={about.photo} sizes="(max-width: 860px) 100vw, 480px" eager />}
+      {t.art && <Art name={t.art} />}
+    </div>
+    {path === '/' && <div class="wrap facts">
+      {home.facts.map((label, i) => <p class="fact"><span class="number"><span data-count data-years={i === 0 ? '' : undefined}>{numbers[i]}</span><span class="plus">+</span></span>{label}</p>)}
+    </div>}
+  </section>
+
+  {path === '/' && <section class="section"><div class="wrap">
+    <div class="head"><h2 data-reveal>{home.focus.title}</h2><p class="lead" data-reveal>{home.focus.text}</p></div>
+    <div class="offers" data-stagger>
+      {home.focus.items.map(([art, to, title, text]) => <a class="offer" href={href('ja', to)} data-art-host><Art name={art} /><h3>{title}</h3><p>{text}</p><span class="go"><Icon name="arrow" /></span></a>)}
+    </div>
+  </div></section>}
+
+  {path === '/about' && <>
+    <section class="section"><div class="wrap split">
+      <div class="split-side"><h2 data-reveal>{about.profileTitle}</h2><p class="lead" data-reveal>{about.intro}</p></div>
+      <dl class="profile" data-stagger>{about.profile.map(([label, value]) => <div><dt>{label}</dt><dd>{value}</dd></div>)}</dl>
+    </div></section>
+    <section class="section tint"><div class="wrap story">
+      <h2 data-reveal>{about.storyTitle}</h2>
+      <ol class="steps-line">{about.story.map(([when, title, text]) => <li data-reveal><p class="when">{when}</p><h3>{title}</h3><p>{text}</p></li>)}</ol>
+    </div></section>
+    <Sections lang="ja" sections={[{ title: about.casesTitle, text: about.casesText, cards: about.cases as [string, string][] }]} />
+  </>}
+
+  {t.sections && <Sections lang="ja" sections={t.sections.slice(0, split)} />}
+  {t.quote && <section class="section ink single"><div class="wrap"><figure data-reveal>
+    <blockquote>{t.quote.text}</blockquote>
+    <figcaption><span>{t.quote.role}</span>{t.quote.field}<br />{shared.translated}</figcaption>
+  </figure></div></section>}
+  {t.sections && <Sections lang="ja" sections={t.sections.slice(split)} />}
+  {t.faq && <Faq title={shared.faq} items={t.faq} />}
+  {t.related && <section class="section"><div class="wrap split">
+    <h2 data-reveal>{shared.related}</h2>
+    <Rows items={t.related.map((to) => ({ href: href('ja', to), title: pages[to].name, text: (pages[to] as unknown as Page).description }))} />
+  </div></section>}
+  <Contact lang="ja" />
+</Base>
