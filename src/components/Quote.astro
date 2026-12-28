@@ -1,11 +1,14 @@
 ---
-import { testimonials } from '../content/home';
-interface Props { index: number }
-const [quote, role, field, country] = testimonials[Astro.props.index];
+import home, { testimonials } from '../content/home';
+import type { Lang } from '../i18n';
+interface Props { index: number; lang: Lang }
+const { index, lang } = Astro.props;
+const { country, [lang]: [quote, role, field] } = testimonials[index];
+const countries: Record<string, string> = home[lang].voices.countries;
 ---
 <section class="section ink single"><div class="wrap">
-  <figure lang="en" data-reveal>
+  <figure data-reveal>
     <blockquote>{quote}</blockquote>
-    <figcaption><span>{role}</span>{field}, {country}</figcaption>
+    <figcaption><span>{role}</span>{field}, {countries[country]}</figcaption>
   </figure>
 </div></section>

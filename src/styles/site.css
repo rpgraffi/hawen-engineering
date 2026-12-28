@@ -194,18 +194,25 @@ h3 { font-size: 22px; line-height: 1.25; letter-spacing: -0.015em; }
 .quote { grid-area: 1 / 1; display: flex; flex-direction: column; gap: 22px; opacity: 0; visibility: hidden; transform: translateX(calc(var(--way, 1) * -44px)); transition: opacity 0.18s, visibility 0s 0.18s, transform 0.42s; }
 .quote[data-enter] { transform: translateX(calc(var(--way, 1) * 44px)); transition: none; }
 .quote[data-on] { opacity: 1; visibility: visible; transform: none; transition: opacity 0.35s 0.14s, transform 0.7s 0.1s var(--soft); }
-.quote blockquote { font-size: clamp(20px, 1.9vw, 25px); line-height: 1.42; letter-spacing: -0.012em; }
-.quote figcaption { color: var(--muted); font-size: 16px; }
+.quote :is(blockquote, .what) { font-size: clamp(20px, 1.9vw, 25px); line-height: 1.42; letter-spacing: -0.012em; }
+.quote :is(figcaption, .where) { color: var(--muted); font-size: 16px; }
+.quote .kind { color: var(--accent); font-size: 16px; font-weight: 500; }
 .quote figcaption span { display: block; color: var(--text); font-weight: 500; }
 .voices-nav { display: flex; align-items: end; justify-content: space-between; gap: 24px; margin-top: 20px; }
-.countries { display: flex; flex-wrap: wrap; gap: 8px; }
-.countries button { padding: 8px 14px; border: 0; border-radius: calc(12px * var(--round)); corner-shape: squircle; background: var(--ink-2); color: var(--muted); font-size: 15px; transition: background-color 0.2s, color 0.2s, transform 0.42s var(--snap); }
-.countries button[aria-pressed='true'] { background: var(--accent); color: var(--ink); }
+.regions { display: flex; flex-wrap: wrap; gap: 8px; }
+.regions button { padding: 8px 14px; border: 0; border-radius: calc(12px * var(--round)); corner-shape: squircle; background: var(--ink-2); color: var(--muted); font-size: 15px; transition: background-color 0.2s, color 0.2s, transform 0.42s var(--snap); }
+.regions button[aria-pressed='true'] { background: var(--accent); color: var(--ink); }
+.countries { display: grid; }
+.countries > div { grid-area: 1 / 1; display: flex; flex-wrap: wrap; align-content: start; gap: 2px 18px; opacity: 0; visibility: hidden; transition: opacity 0.2s; }
+.countries > div[data-on] { opacity: 1; visibility: visible; }
+.countries button { padding: 5px 0; border: 0; background: none; color: var(--muted); font-size: 15px; transition: color 0.2s; }
+.countries button[aria-pressed='true'] { color: var(--accent); }
 .steps { display: flex; gap: 8px; }
 .steps button { display: grid; place-items: center; width: 48px; height: 48px; border: 0; border-radius: calc(16px * var(--round)); corner-shape: squircle; background: var(--ink-2); transition: background-color 0.2s, transform 0.42s var(--snap); }
-.steps button:active, .countries button:active { transform: scale(0.92); }
+.steps button:active, .regions button:active { transform: scale(0.92); }
 @media (hover: hover) {
-  .countries button:not([aria-pressed='true']):hover, .steps button:hover { background: #1a2431; color: var(--text); }
+  .regions button:not([aria-pressed='true']):hover, .steps button:hover { background: #1a2431; color: var(--text); }
+  .countries button:not([aria-pressed='true']):hover { color: var(--text); }
 }
 
 .contact { border-top: 1px solid var(--line); }
@@ -476,6 +483,9 @@ details[open]::details-content { height: auto; opacity: 1; }
 .single blockquote { font-size: clamp(24px, 2.9vw, 40px); line-height: 1.3; letter-spacing: -0.02em; text-wrap: pretty; }
 :is(.single, .wall) figcaption { color: var(--muted); font-size: 16px; }
 :is(.single, .wall) figcaption span { display: block; color: var(--text); font-weight: 500; }
+.note { color: var(--muted); font-size: 14px; }
+.voices-text > .note { margin-top: 8px; }
+.wall + .note { margin-top: 24px; }
 .wall { columns: 2; column-gap: 16px; }
 .wall figure { break-inside: avoid; display: grid; gap: 22px; margin-bottom: 16px; padding: 30px 28px; border-radius: var(--radius); corner-shape: squircle; background: #fff; }
 
@@ -622,7 +632,7 @@ details[open]::details-content { height: auto; opacity: 1; }
   .offer .gain { margin-top: 16px; padding-top: 14px; }
   .go { top: 44px; right: 22px; }
   .voices-text { grid-template-columns: 1fr auto; align-items: center; }
-  .voices-text > :is(h2, .quotes), .countries { grid-column: 1 / -1; }
+  .voices-text > :is(h2, .note, .countries, .quotes), .regions { grid-column: 1 / -1; }
   .voices-nav { display: contents; }
   .steps { grid-area: 2 / 2; }
   .mesh { grid-template-columns: 1fr; padding: 24px; }

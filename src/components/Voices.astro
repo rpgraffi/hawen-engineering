@@ -1,33 +1,52 @@
 ---
 import Icon from './Icon.astro';
-import home, { testimonials } from '../content/home';
+import home, { projects, regions, testimonials } from '../content/home';
 import type { Lang } from '../i18n';
 interface Props { lang: Lang }
-const t = home[Astro.props.lang].voices;
-const german = Astro.props.lang === 'de';
-const countries = Object.entries(t.countries);
+const { lang } = Astro.props;
+const t = home[lang].voices;
+const names: Record<string, string> = t.countries;
+const groups = Object.entries(regions) as [keyof typeof regions, string[]][];
+const within = <T extends { country: string }>(list: T[], keys: string[]) => list.filter((item) => keys.includes(item.country));
 ---
 <section class="section ink voices" id="voices">
   <div class="wrap voices-grid">
     <div class="voices-text">
       <h2 data-reveal>{t.title}</h2>
       <p class="lead" data-reveal>{t.sub}</p>
+      <p class="note" data-reveal>{t.translated}</p>
       <div class="voices-nav" data-reveal>
-        <div class="countries">
-          {countries.map(([key, label]) => <button type="button" data-country={key} aria-pressed="false">{label}</button>)}
+        <div class="regions">
+          {groups.map(([key]) => <button type="button" data-region={key} aria-pressed="false">{t.regions[key]}</button>)}
         </div>
         <div class="steps">
           <button type="button" data-step="-1" aria-label={t.prev}><Icon name="prev" /></button>
           <button type="button" data-step="1" aria-label={t.next}><Icon name="next" /></button>
         </div>
       </div>
-      <div class="quotes" lang="en" aria-live="polite" data-reveal>
-        {testimonials.map(([quote, role, field, country, original, originalRole], i) => (
-          <figure class="quote" data-country={country} data-on={i === 0 ? '' : undefined}>
-            <blockquote lang={german && original ? 'de' : 'en'}>{(german && original) || quote}</blockquote>
-            <figcaption><span>{(german && originalRole) || role}</span>{field}, {country}</figcaption>
+      <div class="countries" data-reveal>
+        {groups.map(([key, keys]) => (
+          <div data-region={key}>
+            {keys.map((country) => <button type="button" data-country={country} aria-pressed="false">{names[country]}</button>)}
+          </div>
+        ))}
+      </div>
+      <div class="quotes" aria-live="polite" data-reveal>
+        {groups.map(([key, keys]) => <>
+        {within(testimonials, keys).map(({ country, [lang]: [quote, role, field] }, i) => (
+          <figure class="quote" data-region={key} data-country={country} data-on={key === 'europe' && i === 0 ? '' : undefined}>
+            <blockquote>{quote}</blockquote>
+            <figcaption><span>{role}</span>{field}, {names[country]}</figcaption>
           </figure>
         ))}
+        {within(projects, keys).map(({ country, [lang]: [text, field] }) => (
+          <div class="quote project" data-region={key} data-country={country}>
+            <p class="kind">{t.project}</p>
+            <p class="what">{text}</p>
+            <p class="where">{field}, {names[country]}</p>
+          </div>
+        ))}
+        </>)}
       </div>
     </div>
     <div class="globe"><canvas id="globe" aria-hidden="true"></canvas></div>
@@ -38,6 +57,8 @@ const countries = Object.entries(t.countries);
   const root = document.getElementById('voices')!;
   const quotes = [...root.querySelectorAll<HTMLElement>('.quote')];
   const buttons = [...root.querySelectorAll<HTMLElement>('.countries button')];
+  const areas = [...root.querySelectorAll<HTMLElement>('.regions button')];
+  const lists = [...root.querySelectorAll<HTMLElement>('.countries > div')];
   const fly = start(document.getElementById('globe') as HTMLCanvasElement);
   let at = 0;
   const box = root.querySelector<HTMLElement>('.quotes')!;
@@ -55,15 +76,18 @@ const countries = Object.entries(t.countries);
     }
     quotes.forEach((other) => other.toggleAttribute('data-on', other === quote));
     fit();
-    const country = quote.dataset.country!;
+    const { country, region } = quote.dataset as { country: string; region: string };
+    areas.forEach((area) => area.setAttribute('aria-pressed', String(area.dataset.region === region)));
+    lists.forEach((list) => list.toggleAttribute('data-on', list.dataset.region === region));
     buttons.forEach((button) => button.setAttribute('aria-pressed', String(button.dataset.country === country)));
     fly(country);
   };
-  root.querySelector('.voices-nav')!.addEventListener('click', (e) => {
+  root.querySelector('.voices-text')!.addEventListener('click', (e) => {
     const button = (e.target as Element).closest<HTMLElement>('button');
     if (!button) return;
     if (button.dataset.step) return show(at + Number(button.dataset.step));
-    const same = quotes.flatMap((quote, i) => (quote.dataset.country === button.dataset.country ? [i] : []));
+    const key = button.dataset.region ? 'region' : 'country';
+    const same = quotes.flatMap((quote, i) => (quote.dataset[key] === button.dataset[key] ? [i] : []));
     show(same[(same.indexOf(at) + 1) % same.length]);
   });
   show(0);

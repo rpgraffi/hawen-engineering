@@ -13,7 +13,8 @@ import shared from '../../content/shared';
 import { langPaths } from '../../i18n';
 export const getStaticPaths = langPaths;
 const { lang } = Astro.props;
-const german = lang === 'de';
+const voices = home[lang].voices;
+const countries: Record<string, string> = voices.countries;
 const t = references[lang];
 const l = t.labels;
 const name = shared[lang].nav.references;
@@ -51,11 +52,12 @@ const cases = casesFor(lang);
   </div></section>}
   <section class="section tint"><div class="wrap">
     <div class="head"><h2 data-reveal>{t.voices}</h2></div>
-    <div class="wall" lang="en">
-      {testimonials.map(([quote, role, field, country, original, originalRole]) => (
-        <figure data-reveal><blockquote lang={german && original ? 'de' : 'en'}>{(german && original) || quote}</blockquote><figcaption><span>{(german && originalRole) || role}</span>{field}, {country}</figcaption></figure>
+    <div class="wall">
+      {testimonials.map(({ country, [lang]: [quote, role, field] }) => (
+        <figure data-reveal><blockquote>{quote}</blockquote><figcaption><span>{role}</span>{field}, {countries[country]}</figcaption></figure>
       ))}
     </div>
+    <p class="note">{voices.translated}</p>
   </div></section>
   <Contact lang={lang} />
 </Base>

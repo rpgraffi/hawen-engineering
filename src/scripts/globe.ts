@@ -4,6 +4,7 @@ const RAD = Math.PI / 180;
 const HOME = [47.7, 9.8];
 export const places: Record<string, number[]> = {
   China: [35.9, 104.2], France: [46.6, 2.5], Germany: [51.2, 10.4], Sweden: [60.5, 15.2], Liechtenstein: [47.2, 9.5], Poland: [52.1, 19.4], Netherlands: [52.2, 5.3],
+  USA: [39.8, -98.6], Romania: [45.9, 24.9], Austria: [47.6, 14.1], Italy: [42.8, 12.6], Serbia: [44.2, 20.9], Canada: [56.1, -106.3], India: [22.4, 79], Japan: [36.5, 138.3], Australia: [-25.3, 133.8], Denmark: [56, 9.5], Mexico: [23.6, -102.5],
 };
 
 const vector = ([lat, lon]: number[]) => [Math.cos(lat * RAD) * Math.sin(lon * RAD), Math.sin(lat * RAD), Math.cos(lat * RAD) * Math.cos(lon * RAD)];

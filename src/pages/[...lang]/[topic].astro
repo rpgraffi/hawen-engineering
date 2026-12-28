@@ -36,7 +36,7 @@ const half = Math.ceil(t.sections.length / 2);
     </div>
   </section>
   <Sections lang={lang} sections={t.sections.slice(0, half)} />
-  {t.quote !== undefined && <Quote index={t.quote} />}
+  {t.quote !== undefined && <Quote index={t.quote} lang={lang} />}
   <Sections lang={lang} sections={t.sections.slice(half)} />
   <Faq title={s.faq} items={t.faq} />
   <section class="section"><div class="wrap split">
