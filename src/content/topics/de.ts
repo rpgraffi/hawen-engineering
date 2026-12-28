@@ -17,10 +17,10 @@ export default {
         ['Festgefahrene FMEA', 'Die FMEA ist zu umfangreich, veraltet oder überzeugt den Kunden nicht. Ein unabhängiger Blick bringt sie wieder voran.'],
       ] },
       { title: 'Diese FMEAs moderieren wir', tint: true, list: ['Design-FMEA für Systeme, Baugruppen, Elektronik und Software', 'Prozess-FMEA für Fertigung und Montage', 'Reverse FMEA direkt an der Linie', 'FMEA-MSR für Monitoring und Systemreaktion', 'Überarbeitung bestehender FMEAs, auch bei der Umstellung auf AIAG und VDA'] },
-      { title: 'Lieferantenqualität durch geprüfte FMEAs verbessern', text: 'Hariet Wennmacher prüft regelmäßig Lieferanten-FMEAs zu System, Design, Software, Monitoring und Prozess. Sie erfahren, ob die Analyse belastbar ist und wo der Lieferant nachbessern muss.', list: ['Sind Betrachtungsumfang und Schnittstellen vollständig?', 'Sind die Ursachen konkret genug, um wirksame Maßnahmen abzuleiten?', 'Sind Maßnahmen und Bewertungen in sich schlüssig?', 'Sind systematische und sporadische Fehler klar getrennt?'] },
+      { title: 'Lieferantenqualität durch geprüfte FMEAs verbessern', text: 'Wir prüfen regelmäßig Lieferanten-FMEAs zu System, Design, Software, Monitoring und Prozess. Sie erfahren, ob die Analyse belastbar ist und wo der Lieferant nachbessern muss.', list: ['Sind Betrachtungsumfang und Schnittstellen vollständig?', 'Sind die Ursachen konkret genug, um wirksame Maßnahmen abzuleiten?', 'Sind Maßnahmen und Bewertungen in sich schlüssig?', 'Sind systematische und sporadische Fehler klar getrennt?'] },
       { title: 'So läuft eine Moderation ab', steps: [
         ['Erstgespräch', 'Wir klären Ziel, Umfang, Zeitplan und Kundenanforderungen. Das Gespräch dauert etwa 30 Minuten und ist kostenfrei.'],
-        ['Vorbereitung', 'Hariet Wennmacher sichtet Ihre Unterlagen, grenzt den Betrachtungsumfang ab und legt die Struktur in der Software an.'],
+        ['Vorbereitung', 'Wir sichten Ihre Unterlagen, grenzen den Betrachtungsumfang ab und legen die Struktur in der Software an.'],
         ['Workshops', 'Das Team erarbeitet Funktionen, Fehler, Ursachen und Folgen. Die Moderation sorgt für Fokus und Tempo. Die Dauer der Termine stimmen wir mit Ihnen ab.'],
         ['Risiken und Maßnahmen', 'Das Team bewertet die Risiken und legt Maßnahmen fest, jeweils mit verantwortlicher Person und Termin.'],
         ['Abschluss', 'Sie erhalten die abgeschlossene FMEA und eine Übersicht der offenen Maßnahmen. Auf Wunsch begleiten wir deren Umsetzung bis zum Abschluss.'],
@@ -97,7 +97,7 @@ export default {
         ['Deckt der vorgesehene Test den Fehler auf?', 'Jede Ursache wird der passenden Teststufe zugeordnet. So wird erkennbar, wo ein Nachweis fehlt.'],
       ] },
       { title: 'Wann sie sich lohnt', list: ['Neue Softwarearchitektur oder zahlreiche neue Schnittstellen', 'Software aus mehreren Teams oder von mehreren Lieferanten', 'Sicherheitsbezogene Funktionen', 'Kundenforderung nach einer Software-FMEA'] },
-      { title: 'Moderation, Training und Coaching', tint: true, text: 'Hariet Wennmacher moderiert Software-FMEAs, schult Entwicklungsteams in der Methode und begleitet Moderatoren bei der eigenständigen Anwendung.', list: ['Moderation neuer Software-FMEAs', 'Fachliche Prüfung vorhandener Analysen, auch von Lieferanten', 'Methodentraining für Softwareteams', 'Coaching für FMEA-Moderatoren'], link: ['Zum FMEA-Training', '/fmea-training'] },
+      { title: 'Moderation, Training und Coaching', tint: true, text: 'Wir moderieren Software-FMEAs, schulen Entwicklungsteams in der Methode und begleiten Moderatoren bei der eigenständigen Anwendung.', list: ['Moderation neuer Software-FMEAs', 'Fachliche Prüfung vorhandener Analysen, auch von Lieferanten', 'Methodentraining für Softwareteams', 'Coaching für FMEA-Moderatoren'], link: ['Zum FMEA-Training', '/fmea-training'] },
     ],
     faq: [
       ['Was ist eine Software-FMEA?', 'Eine Software-FMEA ist eine präventive Risikoanalyse für Software. Ein Team untersucht, wie Funktionen und Schnittstellen versagen können, welche Folgen sich für das Produkt ergeben und welche Maßnahmen Fehler vermeiden oder entdecken.'],
@@ -125,7 +125,7 @@ export default {
         ['Ein Ausfall hat sicherheitsrelevante Folgen', 'Die Analyse zeigt, ob Erkennung und Reaktion zusammen schnell genug erfolgen.'],
         ['Ihr Kunde fordert die Analyse', 'In diesem Fall klären wir zunächst, welche Funktionen und Fehler tatsächlich zu betrachten sind.'],
       ] },
-      { title: 'Erfahrung aus Projekten', text: 'Hariet Wennmacher hat Monitoring und Systemreaktion in FMEAs für unterschiedliche Produkte moderiert und Teams in der Methode geschult.', list: ['Steuergeräte und Sensoren für Fahrerassistenz', 'Radar und LiDAR', 'Chipdesign: Hochfrequenz (RF) und System-on-Chip (SoC)', 'Batteriesysteme für Elektrofahrzeuge', 'Schließsysteme', 'Fachliche Prüfung von FMEA-MSR der Lieferanten'], link: ['Zu den Referenzen', '/referenzen'] },
+      { title: 'Erfahrung aus Projekten', text: 'Wir haben Monitoring und Systemreaktion in FMEAs für unterschiedliche Produkte moderiert und Teams in der Methode geschult.', list: ['Steuergeräte und Sensoren für Fahrerassistenz', 'Radar und LiDAR', 'Chipdesign: Hochfrequenz (RF) und System-on-Chip (SoC)', 'Batteriesysteme für Elektrofahrzeuge', 'Schließsysteme', 'Fachliche Prüfung von FMEA-MSR der Lieferanten'], link: ['Zu den Referenzen', '/referenzen'] },
     ],
     faq: [
       ['Was bedeutet FMEA-MSR?', 'MSR steht für Monitoring und Systemreaktion. Die FMEA-MSR ist eine ergänzende Analyse im FMEA-Handbuch von AIAG und VDA. Sie untersucht, ob ein System Fehler im Kundenbetrieb erkennt und angemessen darauf reagiert.'],
@@ -140,7 +140,7 @@ export default {
     title: 'KI in der FMEA: schneller vorbereitet | HAWEN Engineering',
     description: 'FMEA mit KI-Unterstützung: ChatGPT und Claude helfen bei Struktur, Funktionen und Fehlern. Geprüft von der Moderation, bewertet und entschieden im Team.',
     heading: 'KI in der FMEA: schneller vorbereitet, im Team entschieden',
-    lead: 'Die Entwicklungszeiten werden kürzer, und die FMEA muss Schritt halten. Hariet Wennmacher setzt KI gezielt in der Vorbereitung ein. Ihr Team beginnt dadurch mit einem geprüften Entwurf statt mit einem leeren Blatt.',
+    lead: 'Die Entwicklungszeiten werden kürzer, und die FMEA muss Schritt halten. Wir setzen KI gezielt in der Vorbereitung ein. Ihr Team beginnt dadurch mit einem geprüften Entwurf statt mit einem leeren Blatt.',
     sections: [
       { title: 'Klare Aufgabenteilung', table: { head: ['Schritt', 'KI in der Vorbereitung', 'Mensch'], rows: [
         ['Struktur', 'Schlägt Elemente und Ebenen vor', 'Moderation prüft Umfang und Schnittstellen'],
@@ -184,7 +184,7 @@ export default {
         ['Vermeidung vor Entdeckung', 'Zunächst suchen wir Lösungen, die den Fehler ausschließen. Erst danach geht es um zusätzliche Prüfungen.'],
         ['In die Serie überführen', 'Die Maßnahmen fließen in Produktionslenkungsplan, Arbeitsanweisungen und Prüfanweisungen ein.'],
       ] },
-      { title: 'Systematische und sporadische Fehler trennen', text: 'Ein falsch eingestellter Parameter betrifft jedes Teil, ein einzelner Fehlgriff nur eines. Systematische und sporadische Prozessfehler erfordern deshalb unterschiedliche Maßnahmen. Auf diese Unterscheidung ist Hariet Wennmacher spezialisiert.' },
+      { title: 'Systematische und sporadische Fehler trennen', text: 'Ein falsch eingestellter Parameter betrifft jedes Teil, ein einzelner Fehlgriff nur eines. Systematische und sporadische Prozessfehler erfordern deshalb unterschiedliche Maßnahmen. Auf diese Unterscheidung sind wir spezialisiert.' },
       { title: 'Besondere Merkmale', text: 'Besondere Merkmale gehören zu unseren Kernkompetenzen. Wir unterstützen Sie dabei, sie schlüssig aus der Design-FMEA abzuleiten, in der Fertigung abzusichern und auf das notwendige Maß zu begrenzen.', link: ['Alle Leistungen zur Produktionsplanung', '/services#production'] },
     ],
     quote: 6,
@@ -235,7 +235,7 @@ export default {
       { title: 'Vier Formate', cards: [
         ['Methodentraining für Teams', 'Alle Beteiligten verstehen Zweck, Vorgehen und Bewertung. Das macht spätere Workshops deutlich effizienter.'],
         ['Training für Moderatoren', 'Fragetechnik, Umgang mit schwierigen Situationen, Vorbereitung und Dokumentation.'],
-        ['Coaching im Projekt', 'Hariet Wennmacher begleitet Ihre Moderatorin oder Ihren Moderator in realen Terminen und gibt gezieltes Feedback.'],
+        ['Coaching im Projekt', 'Wir begleiten Ihre Moderatorin oder Ihren Moderator in realen Terminen und geben gezieltes Feedback.'],
         ['Training für APIS IQ', 'Sicherer Umgang mit APIS IQ, abgestimmt auf Ihre Version und Ihre Vorlagen.'],
       ] },
       { title: 'Trainings im Überblick', tint: true, text: 'Inhalt und Dauer richten sich nach Ihrem Ziel. Zur Orientierung:', table: { head: ['Training', 'Dauer'], rows: [
@@ -270,7 +270,7 @@ export default {
         ['DRBFM', 'Welche Auswirkungen hat eine Änderung an einem bewährten Design?', 'Bewertete Änderungen und Tests'],
       ] } },
       { title: 'Unsere Unterstützung', tint: true, list: ['Funktionale Sicherheitskonzepte', 'Technische Sicherheitskonzepte', 'FMEDA, FTA und DRBFM', 'DFA auf Ebene von System, Hardware und Software', 'Abgleich von FMEA und Sicherheitsanforderungen'] },
-      { title: 'Warum FMEA und Sicherheit zusammengehören', text: 'Häufig entstehen beide Analysen in getrennten Teams, mit unterschiedlichen Begriffen und doppeltem Aufwand. Hariet Wennmacher ist mit beiden Disziplinen vertraut und entwickelt Strukturen, die sich durchgängig nutzen lassen.', link: ['Veröffentlichung zum Thema', '/publikationen'] },
+      { title: 'Warum FMEA und Sicherheit zusammengehören', text: 'Häufig entstehen beide Analysen in getrennten Teams, mit unterschiedlichen Begriffen und doppeltem Aufwand. Wir sind mit beiden Disziplinen vertraut und entwickeln Strukturen, die sich durchgängig nutzen lassen.', link: ['Veröffentlichung zum Thema', '/publikationen'] },
       { title: 'Normative Grundlagen', cards: [
         ['ISO 26262', 'Funktionale Sicherheit für Straßenfahrzeuge, von der Konzeptphase bis zur Produktion.'],
         ['IEC 61508', 'Die Grundnorm für elektrische, elektronische und programmierbare elektronische Systeme mit Sicherheitsfunktion.'],

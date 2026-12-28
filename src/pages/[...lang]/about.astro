@@ -46,6 +46,7 @@ const faces = import.meta.glob<{ default: ImageMetadata }>('../../assets/partner
   <section class="section tint" id="story">
     <div class="wrap story">
       <h2 data-reveal>{t.storyTitle}</h2>
+      <div>
       <ol class="steps-line">
         {t.story.map(([when, title, text]) => (
           <li data-reveal>
@@ -55,6 +56,8 @@ const faces = import.meta.glob<{ default: ImageMetadata }>('../../assets/partner
           </li>
         ))}
       </ol>
+      <p class="note" data-reveal>{t.personal}</p>
+      </div>
     </div>
   </section>
 

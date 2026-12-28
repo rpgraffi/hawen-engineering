@@ -17,10 +17,10 @@ export default {
         ['An FMEA that got stuck', 'The FMEA is too extensive, out of date or fails to convince your customer. An independent view gets it moving again.'],
       ] },
       { title: 'The FMEAs we moderate', tint: true, list: ['Design FMEA for systems, assemblies, electronics and software', 'Process FMEA for manufacturing and assembly', 'Reverse FMEA directly on the line', 'FMEA-MSR for monitoring and system response', 'Revision of existing FMEAs, including the transition to AIAG and VDA'] },
-      { title: 'Improving supplier quality with FMEA reviews', text: 'Hariet Wennmacher regularly reviews supplier FMEAs covering systems, design, software, monitoring and processes. You learn whether the analysis is robust and where the supplier needs to improve it.', list: ['Are scope and interfaces complete?', 'Are the causes specific enough to derive effective actions?', 'Are actions and ratings consistent?', 'Are systematic and sporadic failures clearly separated?'] },
+      { title: 'Improving supplier quality with FMEA reviews', text: 'We regularly review supplier FMEAs covering systems, design, software, monitoring and processes. You learn whether the analysis is robust and where the supplier needs to improve it.', list: ['Are scope and interfaces complete?', 'Are the causes specific enough to derive effective actions?', 'Are actions and ratings consistent?', 'Are systematic and sporadic failures clearly separated?'] },
       { title: 'How moderation works', steps: [
         ['First call', 'We clarify objectives, scope, schedule and customer requirements. The call takes about 30 minutes and is free of charge.'],
-        ['Preparation', 'Hariet Wennmacher reviews your documents, defines the scope and sets up the structure in the software.'],
+        ['Preparation', 'We review your documents, define the scope and set up the structure in the software.'],
         ['Workshops', 'The team works out functions, failures, causes and effects. The moderator maintains focus and pace. We agree the length of the sessions with you.'],
         ['Risks and actions', 'The team rates the risks and defines actions, each with an owner and a due date.'],
         ['Completion', 'You receive the completed FMEA and an overview of open actions. On request, we support their implementation through to closure.'],
@@ -97,7 +97,7 @@ export default {
         ['Does the planned test reveal the fault?', 'Every cause is assigned to the appropriate test level. This reveals where evidence is missing.'],
       ] },
       { title: 'When it pays off', list: ['New software architecture or numerous new interfaces', 'Software from several teams or suppliers', 'Safety-related functions', 'Customer requirement for a software FMEA'] },
-      { title: 'Moderation, training and coaching', tint: true, text: 'Hariet Wennmacher moderates software FMEAs, trains development teams in the method and supports moderators in applying it independently.', list: ['Moderation of new software FMEAs', 'Expert review of existing analyses, including those from suppliers', 'Method training for software teams', 'Coaching for FMEA moderators'], link: ['Go to FMEA training', '/fmea-training'] },
+      { title: 'Moderation, training and coaching', tint: true, text: 'We moderate software FMEAs, train development teams in the method and support moderators in applying it independently.', list: ['Moderation of new software FMEAs', 'Expert review of existing analyses, including those from suppliers', 'Method training for software teams', 'Coaching for FMEA moderators'], link: ['Go to FMEA training', '/fmea-training'] },
     ],
     faq: [
       ['What is a software FMEA?', 'A software FMEA is a preventive risk analysis for software. A team examines how functions and interfaces can fail, what consequences this has for the product and which actions prevent or detect faults.'],
@@ -125,7 +125,7 @@ export default {
         ['A failure has safety-related consequences', 'The analysis shows whether detection and response together are fast enough.'],
         ['Your customer requires the analysis', 'In this case, we first clarify which functions and faults actually need to be considered.'],
       ] },
-      { title: 'Project experience', text: 'Hariet Wennmacher has moderated monitoring and system response in FMEAs for a wide range of products and trained teams in the method.', list: ['Control units and sensors for driver assistance', 'Radar and LiDAR', 'Chip design: radio frequency (RF) and system on chip (SoC)', 'Battery systems for electric vehicles', 'Locking systems', 'Expert review of supplier FMEA-MSR'], link: ['See our references', '/referenzen'] },
+      { title: 'Project experience', text: 'We have moderated monitoring and system response in FMEAs for a wide range of products and trained teams in the method.', list: ['Control units and sensors for driver assistance', 'Radar and LiDAR', 'Chip design: radio frequency (RF) and system on chip (SoC)', 'Battery systems for electric vehicles', 'Locking systems', 'Expert review of supplier FMEA-MSR'], link: ['See our references', '/referenzen'] },
     ],
     faq: [
       ['What does FMEA-MSR mean?', 'MSR stands for monitoring and system response. FMEA-MSR is a supplemental analysis in the AIAG and VDA FMEA Handbook. It examines whether a system detects faults in customer operation and responds appropriately.'],
@@ -140,7 +140,7 @@ export default {
     title: 'AI in FMEA: Faster Preparation | HAWEN Engineering',
     description: 'FMEA with AI support: ChatGPT and Claude help with structure, functions and failures. Reviewed by the moderator, rated and decided by your team.',
     heading: 'AI in FMEA: prepared faster, decided by the team',
-    lead: 'Development times are getting shorter, and the FMEA has to keep pace. Hariet Wennmacher uses AI selectively during preparation. Your team starts with a reviewed draft instead of a blank page.',
+    lead: 'Development times are getting shorter, and the FMEA has to keep pace. We use AI selectively during preparation. Your team starts with a reviewed draft instead of a blank page.',
     sections: [
       { title: 'A clear division of tasks', table: { head: ['Step', 'AI in preparation', 'People'], rows: [
         ['Structure', 'Suggests elements and levels', 'Moderator checks scope and interfaces'],
@@ -184,7 +184,7 @@ export default {
         ['Prevention before detection', 'We first look for solutions that rule out the failure. Only then do we consider additional checks.'],
         ['Transfer to series production', 'The actions are incorporated into the control plan, work instructions and test instructions.'],
       ] },
-      { title: 'Separating systematic and sporadic failures', text: 'An incorrect machine setting affects every part, a single slip only one. Systematic and sporadic process failures therefore require different actions. Hariet Wennmacher specializes in this distinction.' },
+      { title: 'Separating systematic and sporadic failures', text: 'An incorrect machine setting affects every part, a single slip only one. Systematic and sporadic process failures therefore require different actions. We specialize in this distinction.' },
       { title: 'Special characteristics', text: 'Special characteristics are among our core competencies. We help you derive them coherently from the design FMEA, control them in production and limit them to what is necessary.', link: ['All production planning services', '/services#production'] },
     ],
     quote: 6,
@@ -235,7 +235,7 @@ export default {
       { title: 'Four formats', cards: [
         ['Method training for teams', 'All participants understand purpose, procedure and rating. This makes subsequent workshops considerably more efficient.'],
         ['Training for moderators', 'Questioning techniques, handling difficult situations, preparation and documentation.'],
-        ['Coaching in the project', 'Hariet Wennmacher accompanies your moderator in real sessions and provides targeted feedback.'],
+        ['Coaching in the project', 'We accompany your moderator in real sessions and provide targeted feedback.'],
         ['Training for APIS IQ', 'Confident use of APIS IQ, tailored to your version and your templates.'],
       ] },
       { title: 'Training at a glance', tint: true, text: 'Content and length depend on your objectives. As a guide:', table: { head: ['Training', 'Length'], rows: [
@@ -270,7 +270,7 @@ export default {
         ['DRBFM', 'What effects does a change to a proven design have?', 'Assessed changes and tests'],
       ] } },
       { title: 'How we support you', tint: true, list: ['Functional safety concepts', 'Technical safety concepts', 'FMEDA, FTA and DRBFM', 'DFA at system, hardware and software level', 'Alignment of FMEA and safety requirements'] },
-      { title: 'Why FMEA and safety belong together', text: 'The two analyses are often created in separate teams, with different terminology and duplicated effort. Hariet Wennmacher is familiar with both disciplines and develops structures that can be used throughout.', link: ['Publication on this topic', '/publikationen'] },
+      { title: 'Why FMEA and safety belong together', text: 'The two analyses are often created in separate teams, with different terminology and duplicated effort. We are familiar with both disciplines and develop structures that can be used throughout.', link: ['Publication on this topic', '/publikationen'] },
       { title: 'Applicable standards', cards: [
         ['ISO 26262', 'Functional safety for road vehicles, from the concept phase to production.'],
         ['IEC 61508', 'The basic standard for electrical, electronic and programmable electronic systems with a safety function.'],
