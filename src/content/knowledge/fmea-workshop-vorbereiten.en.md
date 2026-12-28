@@ -25,7 +25,7 @@ A small core team attends all sessions. Other experts join specifically for thei
 
 ### Prepare the structure
 
-The moderator can set up the structure and initial functions in advance. The team reviews and completes them instead of starting with a blank page.
+The facilitator can set up the structure and initial functions in advance. The team reviews and completes them instead of starting with a blank page.
 
 ## Rules for the session
 

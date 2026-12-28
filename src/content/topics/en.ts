@@ -2,26 +2,26 @@ import type { Topic } from './types';
 
 export default {
   'fmea-moderation': {
-    nav: 'FMEA moderation',
+    nav: 'FMEA facilitation',
     short: 'Neutral facilitation, traceable documentation.',
-    title: 'External FMEA Moderator in Germany | HAWEN Engineering',
-    description: 'Hire an external FMEA facilitator for DFMEA, PFMEA and reverse FMEA. Hariet Wennmacher has moderated since 2010, online and on site, in Germany and abroad.',
-    heading: 'FMEA moderation for development and production',
+    title: 'FMEA Facilitator and Consultant, Germany | HAWEN Engineering',
+    description: 'External FMEA facilitator and consultant for DFMEA, PFMEA and reverse FMEA. Hariet Wennmacher leads workshops online and on site, in Germany and abroad.',
+    heading: 'FMEA facilitation for development and production',
     lead: 'Your team knows the product; Hariet Wennmacher contributes method, structure and a neutral outside view. Differing assessments become one robust FMEA.',
     sections: [
-      { title: 'Who moderates', person: true, text: 'Hariet Wennmacher is an engineer and has run HAWEN Engineering since 2010. From 1996 to 1999 she worked in flight control testing at Liebherr Aerospace. She moderates in person, from preparation to the completed documentation.', link: ['More about Hariet Wennmacher', '/about'] },
-      { title: 'When an external moderator pays off', cards: [
-        ['Neutral between departments', 'Development, production and quality assess risks from different perspectives. An external moderator represents no departmental interests.'],
-        ['Full focus on engineering', 'Your experts discuss the technical relationships. The moderator takes care of structure, software and documentation.'],
+      { title: 'Who facilitates', person: true, text: 'Hariet Wennmacher is an engineer and has run HAWEN Engineering since 2010. From 1996 to 1999 she worked in flight control testing at Liebherr Aerospace. She facilitates in person, from preparation to the completed documentation.', link: ['More about Hariet Wennmacher', '/about'] },
+      { title: 'When an external facilitator pays off', cards: [
+        ['Neutral between departments', 'Development, production and quality assess risks from different perspectives. An external facilitator represents no departmental interests.'],
+        ['Full focus on engineering', 'Your experts discuss the technical relationships. The facilitator takes care of structure, software and documentation.'],
         ['Capacity when you need it', 'Your customer requires an FMEA, but capacity or experience is currently short in-house.'],
         ['An FMEA that got stuck', 'The FMEA is too extensive, out of date or fails to convince your customer. An independent view gets it moving again.'],
       ] },
-      { title: 'The FMEAs we moderate', tint: true, list: ['Design FMEA for systems, assemblies, electronics and software', 'Process FMEA for manufacturing and assembly', 'Reverse FMEA directly on the line', 'FMEA-MSR for monitoring and system response', 'Revision of existing FMEAs, including the transition to AIAG and VDA'] },
+      { title: 'The FMEAs we facilitate', tint: true, list: ['Design FMEA for systems, assemblies, electronics and software', 'Process FMEA for manufacturing and assembly', 'Reverse FMEA directly on the line', 'FMEA-MSR for monitoring and system response', 'Revision of existing FMEAs, including the transition to AIAG and VDA'] },
       { title: 'Improving supplier quality with FMEA reviews', text: 'We regularly review supplier FMEAs covering systems, design, software, monitoring and processes. You learn whether the analysis is robust and where the supplier needs to improve it.', list: ['Are scope and interfaces complete?', 'Are the causes specific enough to derive effective actions?', 'Are actions and ratings consistent?', 'Are systematic and sporadic failures clearly separated?'] },
-      { title: 'How moderation works', steps: [
+      { title: 'How facilitation works', steps: [
         ['First call', 'We clarify objectives, scope, schedule and customer requirements. The call takes about 30 minutes and is free of charge.'],
         ['Preparation', 'We review your documents, define the scope and set up the structure in the software.'],
-        ['Workshops', 'The team works out functions, failures, causes and effects. The moderator maintains focus and pace. We agree the length of the sessions with you.'],
+        ['Workshops', 'The team works out functions, failures, causes and effects. The facilitator maintains focus and pace. We agree the length of the sessions with you.'],
         ['Risks and actions', 'The team rates the risks and defines actions, each with an owner and a due date.'],
         ['Completion', 'You receive the completed FMEA and an overview of open actions. On request, we support their implementation through to closure.'],
       ] },
@@ -41,10 +41,10 @@ export default {
     ],
     quote: 2,
     faq: [
-      ['What does an FMEA moderator do?', 'The moderator, also called a facilitator, leads the team through the analysis, asks the decisive questions and documents the results. Technical expertise and decisions about risk remain with the team.'],
-      ['What does FMEA moderation cost?', 'It depends on the scope: complexity of the system or process, number of workshops, existing documents, software and travel. After the first call you receive a quote with a clearly defined scope of services.'],
+      ['What does an FMEA facilitator do?', 'The facilitator, often called an FMEA moderator in Europe, leads the team through the analysis, asks the decisive questions and documents the results. Technical expertise and decisions about risk remain with the team.'],
+      ['What does FMEA facilitation cost?', 'It depends on the scope: complexity of the system or process, number of workshops, existing documents, software and travel. After the first call you receive a quote with a clearly defined scope of services.'],
       ['How long does an FMEA take?', 'A small, well-defined scope requires only a few sessions. The FMEA of a complete system accompanies development over months. Scope, preparation and team availability are decisive.'],
-      ['What makes a good FMEA moderator?', 'Methodological confidence, technical understanding, attentive listening and the readiness to question critically. Added to this is a sense of when a topic has been explored in sufficient depth.'],
+      ['What makes a good FMEA facilitator?', 'Methodological confidence, technical understanding, attentive listening and the readiness to question critically. Added to this is a sense of when a topic has been explored in sufficient depth.'],
       ['How do design and process FMEA differ?', 'The design FMEA examines whether the product is designed correctly. The process FMEA examines whether it is reliably manufactured as intended.'],
       ['How do I get a quote?', 'Briefly outline your project, your preferred start date and any requirements from your customer. You will receive an answer within two working days.'],
     ],
@@ -87,7 +87,7 @@ export default {
     nav: 'Software FMEA',
     short: 'Identify risks in the software architecture early.',
     title: 'Software FMEA (SW FMEA) Facilitator | HAWEN Engineering',
-    description: 'Software FMEA for architecture and design: moderation, training and coaching. Uncover systematic faults, clarify interfaces and plan tests where they matter.',
+    description: 'Software FMEA for architecture and design: facilitation, training and coaching. Uncover systematic faults, clarify interfaces and plan tests where they matter.',
     heading: 'Software FMEA from architecture to design',
     lead: 'A software FMEA (SW FMEA) examines how software functions and interfaces can fail and how this affects the product. It looks at architecture and design, not at individual lines of code.',
     sections: [
@@ -97,7 +97,7 @@ export default {
         ['Does the planned test reveal the fault?', 'Every cause is assigned to the appropriate test level. This reveals where evidence is missing.'],
       ] },
       { title: 'When it pays off', list: ['New software architecture or numerous new interfaces', 'Software from several teams or suppliers', 'Safety-related functions', 'Customer requirement for a software FMEA'] },
-      { title: 'Moderation, training and coaching', tint: true, text: 'We moderate software FMEAs, train development teams in the method and support moderators in applying it independently.', list: ['Moderation of new software FMEAs', 'Expert review of existing analyses, including those from suppliers', 'Method training for software teams', 'Coaching for FMEA moderators'], link: ['Go to FMEA training', '/fmea-training'] },
+      { title: 'Facilitation, training and coaching', tint: true, text: 'We facilitate software FMEAs, train development teams in the method and support facilitators in applying it independently.', list: ['Facilitation of new software FMEAs', 'Expert review of existing analyses, including those from suppliers', 'Method training for software teams', 'Coaching for FMEA facilitators'], link: ['Go to FMEA training', '/fmea-training'] },
     ],
     quote: 3,
     faq: [
@@ -112,7 +112,7 @@ export default {
     nav: 'FMEA-MSR',
     short: 'Assess monitoring and system response in operation.',
     title: 'FMEA-MSR: Monitoring, System Response | HAWEN Engineering',
-    description: 'FMEA-MSR according to AIAG and VDA: moderation, training and coaching. Does your system detect faults in customer operation in time and respond appropriately?',
+    description: 'FMEA-MSR according to AIAG and VDA: facilitation, training and coaching. Does your system detect faults in customer operation in time and respond appropriately?',
     heading: 'FMEA-MSR for faults that only appear in operation',
     lead: 'FMEA-MSR adds one decisive question to the design FMEA: does the system detect a fault while the customer is using it, and does it respond appropriately? MSR stands for monitoring and system response.',
     sections: [
@@ -126,7 +126,7 @@ export default {
         ['A failure has safety-related consequences', 'The analysis shows whether detection and response together are fast enough.'],
         ['Your customer requires the analysis', 'In this case, we first clarify which functions and faults actually need to be considered.'],
       ] },
-      { title: 'Project experience', text: 'We have moderated monitoring and system response in FMEAs for a wide range of products and trained teams in the method.', list: ['Control units and sensors for driver assistance', 'Radar and LiDAR', 'Chip design: radio frequency (RF) and system on chip (SoC)', 'Battery systems for electric vehicles', 'Locking systems', 'Expert review of supplier FMEA-MSR'], link: ['See our references', '/referenzen'] },
+      { title: 'Project experience', text: 'We have facilitated monitoring and system response in FMEAs for a wide range of products and trained teams in the method.', list: ['Control units and sensors for driver assistance', 'Radar and LiDAR', 'Chip design: radio frequency (RF) and system on chip (SoC)', 'Battery systems for electric vehicles', 'Locking systems', 'Expert review of supplier FMEA-MSR'], link: ['See our references', '/referenzen'] },
     ],
     faq: [
       ['What does FMEA-MSR mean?', 'MSR stands for monitoring and system response. FMEA-MSR is a supplemental analysis in the AIAG and VDA FMEA Handbook. It examines whether a system detects faults in customer operation and responds appropriately.'],
@@ -139,29 +139,29 @@ export default {
     nav: 'AI in FMEA',
     short: 'Prepared faster, decided by the team.',
     title: 'AI in FMEA: Faster Preparation | HAWEN Engineering',
-    description: 'FMEA with AI support: ChatGPT and Claude help with structure, functions and failures. Reviewed by the moderator, rated and decided by your team.',
+    description: 'FMEA with AI support: ChatGPT and Claude help with structure, functions and failures. Reviewed by the facilitator, rated and decided by your team.',
     heading: 'AI in FMEA: prepared faster, decided by the team',
     lead: 'Development times are getting shorter, and the FMEA has to keep pace. We use AI selectively during preparation. Your team starts with a reviewed draft instead of a blank page.',
     sections: [
       { title: 'A clear division of tasks', table: { head: ['Step', 'AI in preparation', 'People'], rows: [
-        ['Structure', 'Suggests elements and levels', 'Moderator checks scope and interfaces'],
-        ['Functions and characteristics', 'Writes initial drafts', 'Moderator and team compare them with the requirements'],
+        ['Structure', 'Suggests elements and levels', 'Facilitator checks scope and interfaces'],
+        ['Functions and characteristics', 'Writes initial drafts', 'Facilitator and team compare them with the requirements'],
         ['Failures', 'Suggests possible failures', 'Team adds, corrects and removes'],
         ['Links', 'Not a task for AI', 'Team connects causes, failures and effects'],
         ['Actions', 'Not a task for AI', 'Team defines actions and owners'],
         ['Rating', 'Not a task for AI', 'Team rates the risk'],
       ] } },
       { title: 'The benefit for your team', tint: true, cards: [
-        ['Far fewer team sessions', 'The moderator does more of the groundwork. The team meets for the questions that require its expertise.'],
+        ['Far fewer team sessions', 'The facilitator does more of the groundwork. The team meets for the questions that require its expertise.'],
         ['More time for engineering', 'Instead of filling in lists, the team discusses relationships, risks and actions.'],
         ['Productive sooner', 'Structure, functions and possible failures are already available as a reviewed draft.'],
       ] },
-      { title: 'Why expert review remains essential', text: 'AI can make incorrect statements sound convincing, and it does not fully know your product or the experience of your team. An AI draft is therefore a starting point, not a finished FMEA.', link: ['Go to FMEA moderation', '/fmea-moderation'] },
+      { title: 'Why expert review remains essential', text: 'AI can make incorrect statements sound convincing, and it does not fully know your product or the experience of your team. An AI draft is therefore a starting point, not a finished FMEA.', link: ['Go to FMEA facilitation', '/fmea-moderation'] },
     ],
     faq: [
       ['Can AI create an FMEA?', 'AI can draft the structure, functions, characteristics and possible failures. Links, actions and ratings are the responsibility of the team. All AI-generated content requires expert review.'],
       ['Which AI tools do you use?', 'Currently ChatGPT and Claude.'],
-      ['Does AI replace the moderator?', 'No. AI shortens preparation. Asking questions, resolving contradictions and guiding the team to decisions remain the task of the moderator.'],
+      ['Does AI replace the facilitator?', 'No. AI shortens preparation. Asking questions, resolving contradictions and guiding the team to decisions remain the task of the facilitator.'],
     ],
     related: ['fmea-moderation', 'software-fmea', 'fmea-msr', 'design-fmea'],
   },
@@ -227,16 +227,16 @@ export default {
   },
   'fmea-training': {
     nav: 'FMEA training',
-    short: 'Build methodological confidence in teams and moderators.',
-    title: 'FMEA Training and Moderator Coaching | HAWEN Engineering',
-    description: 'FMEA training for teams, training and coaching for FMEA moderators, and APIS IQ training. Tailored to your projects, online or on site.',
+    short: 'Build methodological confidence in teams and facilitators.',
+    title: 'FMEA Training and Facilitator Coaching | HAWEN Engineering',
+    description: 'FMEA training for teams, training and coaching for FMEA facilitators, and APIS IQ training. Tailored to your projects, online or on site.',
     heading: 'FMEA training on your own projects',
     lead: 'A method is best understood through a real example. That is why we work with your products and processes in the training.',
     sections: [
       { title: 'Four formats', cards: [
         ['Method training for teams', 'All participants understand purpose, procedure and rating. This makes subsequent workshops considerably more efficient.'],
-        ['Training for moderators', 'Questioning techniques, handling difficult situations, preparation and documentation.'],
-        ['Coaching in the project', 'We accompany your moderator in real sessions and provide targeted feedback.'],
+        ['Training for facilitators', 'Questioning techniques, handling difficult situations, preparation and documentation.'],
+        ['Coaching in the project', 'We accompany your facilitator in real sessions and provide targeted feedback.'],
         ['Training for APIS IQ', 'Confident use of APIS IQ, tailored to your version and your templates.'],
       ] },
       { title: 'Training at a glance', tint: true, text: 'Content and length depend on your objectives. As a guide:', table: { head: ['Training', 'Length'], rows: [
@@ -251,7 +251,7 @@ export default {
       ['How large can the group be?', 'There is no fixed limit. We adapt the format to the size of your group.'],
       ['Is there a final test and a certificate?', 'Yes, the training can end with a test and a certificate.'],
       ['Is the training available in English?', 'Yes, training is available in German and English.'],
-      ['Do we need prior knowledge?', 'Not for the method training. For the moderator training, practical FMEA experience is an advantage.'],
+      ['Do we need prior knowledge?', 'Not for the method training. For the facilitator training, practical FMEA experience is an advantage.'],
     ],
     related: ['fmea-moderation', 'design-fmea', 'prozess-fmea'],
   },
@@ -305,7 +305,7 @@ export default {
         ['Verify', 'Uncover gaps, contradictions and statements that cannot be tested.'],
         ['Manage', 'Document changes and links traceably, for example in Polarion, DOORS or Codebeamer.'],
       ] },
-      { title: 'The benefit for your FMEA', text: 'An FMEA examines how a function can fail. This requires a clear description of what the function is supposed to do. Good requirements make the FMEA leaner and more precise. Conversely, the FMEA shows which requirements are missing.', link: ['Go to FMEA moderation', '/fmea-moderation'] },
+      { title: 'The benefit for your FMEA', text: 'An FMEA examines how a function can fail. This requires a clear description of what the function is supposed to do. Good requirements make the FMEA leaner and more precise. Conversely, the FMEA shows which requirements are missing.', link: ['Go to FMEA facilitation', '/fmea-moderation'] },
     ],
     faq: [
       ['Do you work according to IREB?', 'Yes, we follow the methods of the International Requirements Engineering Board.'],

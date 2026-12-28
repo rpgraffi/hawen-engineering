@@ -55,27 +55,27 @@ const cases: Record<Lang, CaseStudy[]> = {
   en: [
     {
       id: 'software-aktuator', status: 'approved', art: 'software', title: 'Software FMEA for a smart actuator', period: '2025, three months', system: 'Actuator with its own software',
-      text: 'Moderation of the software FMEA, closely integrated with functional safety and software development.',
-      role: 'Moderation, support with functional safety, software architecture and detailed design', method: ['Software FMEA', 'FMEA-MSR'],
+      text: 'Facilitation of the software FMEA, closely integrated with functional safety and software development.',
+      role: 'Facilitation, support with functional safety, software architecture and detailed design', method: ['Software FMEA', 'FMEA-MSR'],
       outcome: 'Software faults, monitoring and safety requirements were considered together. Gaps could be closed at the architecture stage rather than during testing.',
     },
     {
       id: 'batterie-elektrofahrzeug', status: 'approved', art: 'design', title: 'System FMEA for electric vehicle batteries', period: '2021 to 2025', system: 'Battery system with a controller for several battery packs',
       text: 'Four years of support, from the overall system and its monitoring in operation to special characteristics.',
-      role: 'Moderation', method: ['System FMEA', 'Design FMEA', 'FMEA-MSR', 'Process FMEA', 'Special characteristics'],
+      role: 'Facilitation', method: ['System FMEA', 'Design FMEA', 'FMEA-MSR', 'Process FMEA', 'Special characteristics'],
       outcome: 'One continuous analysis from design to process FMEA. Special characteristics were known early and could be controlled specifically in manufacturing.',
     },
     {
       id: 'sensoren-fahrerassistenz', status: 'approved', art: 'safety', title: 'Radar, LiDAR, cameras and control units', period: 'Since 2014', system: 'Sensors and control units for driver assistance',
-      text: 'FMEA moderation for the sensors and control units that assistance systems rely on.',
-      role: 'Moderation', method: ['System FMEA', 'FMEA-MSR'],
+      text: 'FMEA facilitation for the sensors and control units that assistance systems rely on.',
+      role: 'Facilitation', method: ['System FMEA', 'FMEA-MSR'],
       outcome: 'Lessons learned fed into follow-up projects for the same customer. New FMEAs were prepared faster, while the data of each customer remained separate.',
     },
     {
       id: 'training-drei-standorte', status: 'approved', art: 'training', title: 'Process FMEA training at three sites', period: '2019, five days each', system: 'Manufacturing at three sites',
-      text: 'Method, software and moderation in one integrated training, five days at each site.',
-      role: 'Training', method: ['Method training', 'Tool training', 'Moderator training'],
-      outcome: 'All three sites work to a uniform method and can moderate their process FMEAs independently.',
+      text: 'Method, software and facilitation in one integrated training, five days at each site.',
+      role: 'Training', method: ['Method training', 'Tool training', 'Facilitator training'],
+      outcome: 'All three sites work to a uniform method and can facilitate their process FMEAs independently.',
     },
     {
       id: 'anzeigesysteme-lieferkette', status: 'approved', art: 'display', title: 'Display systems along the supply chain', period: 'Since 2021', system: 'Display systems and their control units',
@@ -107,7 +107,7 @@ export const references = {
   },
   en: {
     title: 'References and FMEA Projects | HAWEN Engineering',
-    description: 'Customers, project examples and feedback on FMEA moderation, FMEA training and functional safety with Hariet Wennmacher.',
+    description: 'Customers, project examples and feedback on FMEA facilitation, FMEA training and functional safety with Hariet Wennmacher.',
     heading: 'References', lead: 'More than 200 projects for over 80 customers, mainly in automotive and industry.',
     casesTitle: 'Project examples', casesText: 'Our project examples are anonymized, because the risks of our customers remain confidential.',
     labels: { system: 'Product', role: 'Role', method: 'Method', outcome: 'Benefit for the customer', more: 'View project' },

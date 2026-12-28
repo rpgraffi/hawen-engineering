@@ -30,7 +30,7 @@ export const schema = ({ lang, path, name, trail = [], title, description, artic
         makesOffer: slugs.map((id) => ({ '@type': 'Offer', itemOffered: id === slug ? ref(id) : service(lang, id) })),
       },
       {
-        '@type': 'Person', ...person, name: 'Hariet Wennmacher', jobTitle: lang === 'de' ? 'FMEA-Moderatorin' : 'FMEA moderator', worksFor: business, url: at('de', '/about'),
+        '@type': 'Person', ...person, name: 'Hariet Wennmacher', jobTitle: lang === 'de' ? 'FMEA-Moderatorin' : 'FMEA facilitator and consultant', worksFor: business, url: at('de', '/about'),
         knowsAbout: ['FMEA', 'Design FMEA', 'Process FMEA', 'Software FMEA', 'FMEA-MSR', 'AI-assisted FMEA', 'Reverse FMEA', 'FMEDA', 'Fault tree analysis', 'Dependent failure analysis', 'DRBFM', 'ISO 26262', 'Requirements Engineering'], knowsLanguage: ['de', 'en'],
         sameAs: [contact.linkedin, contact.xing],
       },

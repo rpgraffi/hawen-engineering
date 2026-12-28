@@ -14,7 +14,7 @@ export default {
     author: 'Redaktion: HAWEN Engineering', review: 'Fachlich geprüft durch Hariet Wennmacher',
   },
   en: {
-    title: 'FMEA Knowledge and Articles | HAWEN Engineering', description: 'Practical articles on FMEA moderation, design FMEA, process FMEA and workshops. Concise, sound and written for everyday engineering work.',
+    title: 'FMEA Knowledge and Articles | HAWEN Engineering', description: 'Practical articles on FMEA facilitation, design FMEA, process FMEA and workshops. Concise, sound and written for everyday engineering work.',
     heading: 'FMEA knowledge for everyday work', lead: 'Concise answers to questions that regularly arise in projects.', all: 'All articles', next: 'Read next',
     author: 'Edited by HAWEN Engineering', review: 'Expert review by Hariet Wennmacher',
   },

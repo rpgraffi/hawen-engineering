@@ -47,7 +47,7 @@ export default {
     title: 'FMEA, Safety Concepts, Training | HAWEN Engineering',
     description: 'Design and process FMEA, FMEDA, FTA, DRBFM, safety concepts, production planning for IATF 16949 and requirements engineering. With training and coaching.',
     heading: 'Our services',
-    intro: 'Benefit from many years of experience in moderation, training and coaching.',
+    intro: 'Benefit from many years of experience in facilitation, training and coaching.',
     toolsTitle: 'Our tools',
     toolsText: 'We work in your system environment, with the software your team already uses.',
     toolGroups: [
@@ -57,7 +57,7 @@ export default {
     ],
     items: [
       { id: 'risk', title: 'Technical risk analysis', blocks: [
-        ['Efficient moderation of design and process FMEAs', 'Individual coaching for FMEA moderators', 'FMEA method training based on your own projects', 'FMEA moderator training tailored to your needs', 'Tool training for APIS IQ-RM 6.0 – 8.0, matched to your application', 'Reverse FMEA', 'FMEDA creation', 'FTA creation', 'DRBFM creation'],
+        ['Efficient facilitation of design and process FMEAs', 'Individual coaching for FMEA facilitators', 'FMEA method training based on your own projects', 'FMEA facilitator training tailored to your needs', 'Tool training for APIS IQ-RM 6.0 – 8.0, matched to your application', 'Reverse FMEA', 'FMEDA creation', 'FTA creation', 'DRBFM creation'],
         'We keep our methodological knowledge continuously up to date: AIAG and VDA FMEA Handbook 2019, IATF 16949, ISO 21448 (SOTIF), IEC 61508 and ISO 26262:2018.',
       ] },
       { id: 'production', title: 'Production planning', blocks: [

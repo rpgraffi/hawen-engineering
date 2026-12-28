@@ -50,8 +50,8 @@ export default {
   en: {
     title: 'Hariet Wennmacher, FMEA Expert | HAWEN Engineering',
     description: 'Hariet Wennmacher has run HAWEN Engineering in Wangen im Allgäu, Germany, since 2010. Learn more about her career, partners and location.',
-    role: 'FMEA moderator and expert in functional safety',
-    intro: 'Hariet Wennmacher is an engineer and runs HAWEN Engineering in Wangen im Allgäu, Germany. Since 2010 she has moderated FMEAs, trained teams and supported the development of safety concepts in more than 200 projects.',
+    role: 'FMEA facilitator and expert in functional safety',
+    intro: 'Hariet Wennmacher is an engineer and runs HAWEN Engineering in Wangen im Allgäu, Germany. Since 2010 she has facilitated FMEAs, trained teams and supported the development of safety concepts in more than 200 projects.',
     profileTitle: 'Profile',
     profile: [
       ['Focus', 'Design, software, process and reverse FMEA, FMEA-MSR, FMEDA, FTA, DFA, DRBFM, functional safety, requirements engineering'],
@@ -67,7 +67,7 @@ export default {
     story: [
       ['1996 – 1999', 'Engineer at Liebherr Aerospace', 'Responsible for test plans, test execution and documentation in the testing of primary and secondary flight controls, and technical interface between development and customer.'],
       ['2000 – 2010', 'Family time', 'Career break to raise three children.'],
-      ['Since 2010', 'Head of HAWEN Engineering', `Moderation, training and coaching on FMEA and functional safety in more than 200 projects and ${countries} countries.`],
+      ['Since 2010', 'Head of HAWEN Engineering', `Facilitation, training and coaching on FMEA and functional safety in more than 200 projects and ${countries} countries.`],
       ['2011', 'Specialist book contribution', 'Co-author of the section on functional safety in “FMEA – Einführung und Moderation”, edited by Martin Werdich.'],
       ['2019', 'FMEA Forum in Osnabrück', 'Participant in the FMEA Slam with experts from industry, consulting and research.'],
     ],
