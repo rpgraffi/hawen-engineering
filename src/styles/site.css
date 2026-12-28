@@ -719,3 +719,6 @@ details[open]::details-content { height: auto; opacity: 1; }
   .js [data-photo]::after { display: none; }
   .js [data-art]:not([data-done]) { opacity: 1; }
 }
+
+/* Very narrow phones: make room for the menu button, the number is in the contact section */
+@media (max-width: 359px) { .call { display: none; } }
