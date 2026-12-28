@@ -1,11 +1,11 @@
 ---
 import type { Section } from '../content/topics/types';
-import { href, type Lang } from '../i18n';
+import { href, type Locale } from '../i18n';
 import portrait from '../assets/photos/portrait.jpg';
 import Button from './Button.astro';
 import Marked from './Marked.astro';
 import Photo from './Photo.astro';
-interface Props { lang: Lang; sections: Section[] }
+interface Props { lang: Locale; sections: Section[] }
 const { lang, sections } = Astro.props;
 ---
 {sections.map((s) => s.person ? (
@@ -25,7 +25,7 @@ const { lang, sections } = Astro.props;
     </ol>
   </div></section>
 ) : s.cards || s.table ? (
-  <section class:list={['section', { tint: s.tint }]}><div class="wrap">
+  <section id={s.id} class:list={['section', { tint: s.tint }]}><div class="wrap">
     <div class="head">
       <h2 data-reveal>{s.title}</h2>
       {s.text && <p class="lead" data-reveal><Marked text={s.text} /></p>}

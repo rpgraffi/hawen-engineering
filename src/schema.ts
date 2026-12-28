@@ -1,20 +1,28 @@
 import home from './content/home';
 import publications, { book, videos, watch } from './content/publications';
 import topics from './content/topics';
-import { contact, href, type Lang } from './i18n';
+import { contact, href, type Lang, type Locale } from './i18n';
 
-export interface Page { lang: Lang; path: string; name?: string; trail?: [string, string][]; title: string; description?: string; article?: boolean; url: string; image: string }
+export interface Page { lang: Locale; path: string; name?: string; trail?: [string, string][]; title: string; description?: string; article?: boolean; url: string; image: string }
 
 const root = 'https://www.hawen-engineering.com/';
 const ref = (id: string) => ({ '@id': `${root}#${id}` });
 const [business, person, website, chapter] = ['business', 'hariet-wennmacher', 'website', 'book-section'].map(ref);
-const at = (lang: Lang, path: string) => new URL(href(lang, path), root).href;
+const at = (lang: Locale, path: string) => new URL(href(lang, path), root).href;
 const service = (lang: Lang, slug: string) => {
   const topic = topics[lang][slug];
   return { '@type': 'Service', ...ref(slug), name: topic.nav, description: topic.description, provider: business, areaServed: ['DE', 'Europe'], url: at(lang, `/${slug}`) };
 };
 
 export const schema = ({ lang, path, name, trail = [], title, description, article, url, image }: Page) => {
+  if (lang === 'ja') return {
+    '@context': 'https://schema.org',
+    '@graph': [
+      { '@type': path === '/about' ? 'ProfilePage' : path === '/contact' ? 'ContactPage' : 'WebPage', '@id': `${url}#page`, url, name: title, description, inLanguage: lang, isPartOf: website, about: business, ...(path === '/about' ? { mainEntity: person } : {}) },
+      { '@type': 'ProfessionalService', ...business, name: 'HAWEN Engineering', url: root, image, telephone: contact.phoneHref.slice(4), email: contact.email, founder: person },
+      { '@type': 'Person', ...person, name: 'Hariet Wennmacher', alternateName: 'ハリエット・ヴェンマッハー', jobTitle: 'FMEAファシリテーター', worksFor: business, url: at('de', '/about'), sameAs: [contact.linkedin, contact.xing] },
+    ],
+  };
   const slug = path.slice(1);
   const slugs = Object.keys(topics[lang]);
   const isService = slugs.includes(slug);

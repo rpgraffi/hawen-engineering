@@ -3,16 +3,20 @@ import '../styles/site.css';
 import { getImage } from 'astro:assets';
 import portrait from '../assets/photos/portrait.jpg';
 import font from '../assets/fonts/dm-sans.woff2?url';
-import { href, type Lang } from '../i18n';
+import { href, type Locale } from '../i18n';
 import shared from '../content/shared';
+import { japanese, shared as ja } from '../content/ja';
 import { schema } from '../schema';
 import { live } from '../content/cases';
 import { markdownPath } from '../../agents';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
-interface Props { lang: Lang; path: string; name?: string; title: string; description?: string; noindex?: boolean; trail?: [string, string][]; article?: boolean }
+interface Props { lang: Locale; path: string; name?: string; title: string; description?: string; noindex?: boolean; trail?: [string, string][]; article?: boolean }
 const { lang, path, name, title, description, noindex, trail, article } = Astro.props;
-const url = (l: Lang) => new URL(href(l, path), Astro.site).href.replace(/\/$/, path === '/' && l === 'de' ? '/' : '');
+const url = (l: Locale) => new URL(href(l, path), Astro.site).href.replace(/\/$/, path === '/' && l === 'de' ? '/' : '');
+const texts = lang === 'ja' ? ja : shared[lang];
+const locales = { de: 'de_DE', en: 'en_US', ja: 'ja_JP' };
+const versions = (path === '/contact' ? ['ja'] : japanese(path) ? ['de', 'en', 'ja'] : ['de', 'en']) as Locale[];
 const og = new URL((await getImage({ src: portrait, width: 1200, height: 630, fit: 'cover', format: 'jpg' })).src, Astro.site).href;
 const graph = schema({ lang, path, name, trail, title, description, article, url: url(lang), image: og });
 ---
@@ -26,9 +30,8 @@ const graph = schema({ lang, path, name, trail, title, description, article, url
     {noindex ? <meta name="robots" content="noindex" /> : (
       <>
         <link rel="canonical" href={url(lang)} />
-        <link rel="alternate" hreflang="x-default" href={url('de')} />
-        <link rel="alternate" hreflang="de" href={url('de')} />
-        <link rel="alternate" hreflang="en" href={url('en')} />
+        {versions.length > 1 && <link rel="alternate" hreflang="x-default" href={url('de')} />}
+        {versions.map((l) => <link rel="alternate" hreflang={l} href={url(l)} />)}
         <link rel="alternate" type="text/markdown" href={markdownPath(href(lang, path))} />
         <meta name="robots" content="max-image-preview:large" />
         <meta property="og:url" content={url(lang)} />
@@ -37,8 +40,8 @@ const graph = schema({ lang, path, name, trail, title, description, article, url
     )}
     <meta property="og:type" content={article ? 'article' : 'website'} />
     <meta property="og:site_name" content="HAWEN Engineering" />
-    <meta property="og:locale" content={lang === 'de' ? 'de_DE' : 'en_US'} />
-    <meta property="og:locale:alternate" content={lang === 'de' ? 'en_US' : 'de_DE'} />
+    <meta property="og:locale" content={locales[lang]} />
+    {versions.filter((l) => l !== lang).map((l) => <meta property="og:locale:alternate" content={locales[l]} />)}
     <meta property="og:title" content={title} />
     {description && <meta property="og:description" content={description} />}
     <meta property="og:image" content={og} />
@@ -53,11 +56,11 @@ const graph = schema({ lang, path, name, trail, title, description, article, url
     <script is:inline>document.documentElement.classList.add('js')</script>
   </head>
   <body>
-    <a class="skip" href="#main">{shared[lang].skip}</a>
+    <a class="skip" href="#main">{texts.skip}</a>
     <Header lang={lang} path={path} lost={noindex} />
     <main id="main"><slot /></main>
     <Footer lang={lang} />
-    {!live && <button class="check-toggle" type="button" data-hide={shared[lang].check[1]} data-show={shared[lang].check[0]}>{shared[lang].check[0]}</button>}
+    {!live && <button class="check-toggle" type="button" data-hide={texts.check[1]} data-show={texts.check[0]}>{texts.check[0]}</button>}
     <script>import '../scripts/motion';</script>
     {!live && <script is:inline>
       {

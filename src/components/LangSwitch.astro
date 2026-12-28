@@ -1,10 +1,13 @@
 ---
-import { href, type Lang } from '../i18n';
+import { href, type Locale } from '../i18n';
 import shared from '../content/shared';
-interface Props { lang: Lang; path: string }
-const { lang, path } = Astro.props;
+import { shared as ja } from '../content/ja';
+interface Props { lang: Locale; path: string }
+const { lang, path: page } = Astro.props;
+const path = page === '/contact' ? '/' : page;
 ---
-<nav class="langs" aria-label={shared[lang].language}>
+<nav class="langs" aria-label={lang === 'ja' ? ja.language : shared[lang].language}>
   <a href={href('de', path)} hreflang="de" lang="de" aria-label="Deutsch" aria-current={lang === 'de' ? 'true' : undefined}>DE</a>
   <a href={href('en', path)} hreflang="en" lang="en" aria-label="English" aria-current={lang === 'en' ? 'true' : undefined}>EN</a>
+  {lang === 'ja' && <a href={href('ja', page)} hreflang="ja" lang="ja" aria-label="日本語" aria-current="true">JA</a>}
 </nav>

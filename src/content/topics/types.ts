@@ -1,5 +1,6 @@
 export interface Section {
   title: string;
+  id?: string;
   text?: string;
   list?: string[];
   cards?: [string, string][];
