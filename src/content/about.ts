@@ -3,12 +3,16 @@ import { countries } from './home';
 export const partners = [
   ['slitisa', 'Dr. Katja Landgraf', 'Slitisa Consulting'],
   ['martin-werdich', 'Martin Werdich', 'FMEA Plus Akademie'],
-  ['', 'Winfried Dietz', 'Dietz Consultants'],
-  ['', 'Waldemar Schmidt', 'NEBIDT'],
-  ['', 'Matthias Größler', 'FSQ Experts'],
+  ['winfried-dietz', 'Winfried Dietz', 'Dietz Consultants'],
+  ['waldemar-schmidt', 'Waldemar Schmidt', 'NEBIDT'],
+  ['matthias-groessler', 'Matthias Größler', 'FSQ Experts'],
+  ['denis-jaschik', 'Denis Jaschik', 'CLEAR MOTIVE'],
+  ['martin-aschenmeier', 'Martin Aschenmeier', '1A CUE'],
+  ['adnan-haider', 'Adnan Haider', 'ibeXvision'],
+  ['joerg-hermes', 'Jörg Hermes', 'Hermes Sicherheits- & Qualitätsmanagement'],
+  ['ruediger-nortmann', 'Dr. Rüdiger Nortmann', 'MCG Management Consult'],
   ['veronique-delabarre', 'Veronique Delabarre', 'SafeRiver'],
   ['elbon', 'Dr. Frank Edler', 'Elbon'],
-  ['cyres', 'CYRES Consulting', ''],
 ];
 
 export default {
