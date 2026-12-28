@@ -8,7 +8,7 @@ import Marked from '../../components/Marked.astro';
 import Photo from '../../components/Photo.astro';
 import Rise from '../../components/Rise.astro';
 import Socials from '../../components/Socials.astro';
-import car from '../../assets/photos/car.jpg';
+import blazer from '../../assets/photos/blazer.jpg';
 import conference from '../../assets/photos/conference.jpg';
 import Region from '../../components/Region.astro';
 import shared from '../../content/shared';
@@ -29,7 +29,7 @@ const faces = import.meta.glob<{ default: ImageMetadata }>('../../assets/partner
         <p class="lead late">{t.role}</p>
         <div class="late actions"><Button href="#contact">{shared[lang].ask}</Button><Socials /></div>
       </div>
-      <Photo src={car} alt={t.photos[0]} sizes="(max-width: 860px) 100vw, 480px" eager />
+      <Photo src={blazer} alt={t.photos[0]} sizes="(max-width: 860px) 100vw, 480px" eager />
     </div>
   </section>
 

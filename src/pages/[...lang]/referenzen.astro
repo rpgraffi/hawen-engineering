@@ -3,6 +3,7 @@ import Base from '../../layouts/Base.astro';
 import Art from '../../components/Art.astro';
 import Contact from '../../components/Contact.astro';
 import Crumbs from '../../components/Crumbs.astro';
+import Field from '../../components/Field.astro';
 import Icon from '../../components/Icon.astro';
 import Clients from '../../components/Clients.astro';
 import Marked from '../../components/Marked.astro';
@@ -35,7 +36,7 @@ const cases = casesFor(lang);
       {cases.map((c) => (
         <article class="case" id={c.id} data-art-host data-check={c.status === 'draft' ? '' : undefined}>
           <div class="case-top">
-            <Art name={c.art} />
+            <div class="stage ink"><Field /><Art name={c.art} /></div>
             <div><p class="meta">{c.period}</p><h3>{c.title}</h3><p>{c.text}</p>{c.outcome && <p class="outcome"><strong>{l.outcome}:</strong> <Marked text={c.outcome} /></p>}</div>
           </div>
           <details>
@@ -52,12 +53,24 @@ const cases = casesFor(lang);
   </div></section>}
   <section class="section tint"><div class="wrap">
     <div class="head"><h2 data-reveal>{t.voices}</h2></div>
-    <div class="wall">
+    <div class="wall" id="voices">
       {testimonials.map(({ country, [lang]: [quote, role, field] }) => (
         <figure data-reveal><blockquote>{quote}</blockquote><figcaption><span>{role}</span>{field}, {countries[country]}</figcaption></figure>
       ))}
     </div>
+    <button class="button ghost more-voices" type="button" aria-controls="voices">{t.moreVoices}<Icon name="plus" size={20} /></button>
     <p class="note">{voices.translated}</p>
   </div></section>
   <Contact lang={lang} />
 </Base>
+
+<script>
+  const button = document.querySelector<HTMLButtonElement>('.more-voices')!;
+  button.addEventListener('click', () => {
+    const wall = document.getElementById('voices')!;
+    wall.classList.add('open');
+    const next = wall.children[6] as HTMLElement;
+    next.tabIndex = -1;
+    next.focus({ preventScroll: true });
+  });
+</script>

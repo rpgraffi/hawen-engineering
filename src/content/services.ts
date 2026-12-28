@@ -33,13 +33,12 @@ export default {
         'Industrie 4.0: Wir begleiten Sie auch bei der praktischen Umsetzung.',
       ] },
       { id: 'safety', title: 'Funktionale Sicherheit', blocks: [
-        'Auf Grundlage der technischen Risikoanalyse erstellen wir für Sie fundierte und nachvollziehbare',
+        'Auf Grundlage der technischen Risikoanalyse erstellen wir fundierte und nachvollziehbare Konzepte für Ihre Produkte:',
         ['Funktionale Sicherheitskonzepte', 'Technische Sicherheitskonzepte'],
       ] },
       { id: 'requirements', title: 'Requirements Engineering', blocks: [
-        'Wir verbinden Requirements Engineering mit technischer Risikoanalyse und funktionaler Sicherheit und unterstützen Sie bei der',
-        ['Anforderungsermittlung', 'Anforderungsspezifikation und -dokumentation (natürlichsprachlich/UML)', 'Anforderungsüberprüfung', 'Anforderungsverwaltung'],
-        'über alle Ebenen, vom Kunden bis zum Lieferanten.',
+        'Wir verbinden Requirements Engineering mit technischer Risikoanalyse und funktionaler Sicherheit. Dabei unterstützen wir Sie über alle Ebenen, vom Kunden bis zum Lieferanten:',
+        ['Anforderungsermittlung', 'Spezifikation und Dokumentation von Anforderungen (natürlichsprachlich/UML)', 'Anforderungsüberprüfung', 'Anforderungsverwaltung'],
         'Grundlage sind die aktuellen Methoden des International Requirements Engineering Board (IREB).',
       ] },
     ] as Service[],
@@ -68,13 +67,12 @@ export default {
         'Industry 4.0: we also support you in putting it into practice.',
       ] },
       { id: 'safety', title: 'Functional safety', blocks: [
-        'On the basis of the technical risk analysis, we create well-founded and traceable',
+        'On the basis of the technical risk analysis, we create well-founded and traceable concepts for your products:',
         ['Functional safety concepts', 'Technical safety concepts'],
       ] },
       { id: 'requirements', title: 'Requirements Engineering', blocks: [
-        'We combine requirements engineering with technical risk analysis and functional safety and support you with',
+        'We combine requirements engineering with technical risk analysis and functional safety. We support you across all levels, from customer to supplier:',
         ['Requirements elicitation', 'Requirements specification and documentation (natural language/UML)', 'Requirements verification', 'Requirements management'],
-        'across all levels, from customer to supplier.',
         'Our work is based on the current methods of the International Requirements Engineering Board (IREB).',
       ] },
     ] as Service[],

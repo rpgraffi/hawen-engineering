@@ -39,7 +39,7 @@ export default {
         ['Kombiniert', 'Auftakt vor Ort, Fortsetzung online. Das reduziert den Reiseaufwand, ohne auf persönlichen Kontakt zu verzichten.'],
       ] },
     ],
-    quote: 5,
+    quote: 2,
     faq: [
       ['Was macht ein FMEA-Moderator?', 'Der Moderator oder die Moderatorin führt das Team methodisch durch die Analyse, stellt die entscheidenden Fragen und dokumentiert die Ergebnisse. Fachwissen und Risikoentscheidungen verbleiben beim Team.'],
       ['Was kostet eine FMEA-Moderation?', 'Das richtet sich nach dem Umfang: Komplexität des Systems oder Prozesses, Anzahl der Workshops, vorhandene Unterlagen, Software und Reiseaufwand. Nach dem Erstgespräch erhalten Sie ein Angebot mit klar definiertem Leistungsumfang.'],
@@ -75,7 +75,7 @@ export default {
       ] },
       { title: 'Übergang in die Fertigung', text: 'Besondere Merkmale und kritische Ursachen fließen direkt in die Prozess-FMEA ein. So bleiben beide Analysen konsistent.', link: ['Zur Prozess-FMEA', '/prozess-fmea'] },
     ],
-    quote: 3,
+    quote: 5,
     faq: [
       ['Wann sollte eine Design-FMEA starten?', 'Sobald ein erstes Konzept vorliegt. Je später sie beginnt, desto aufwendiger werden Änderungen.'],
       ['Wer gehört ins Team?', 'Entwicklung, Versuch und Qualität bilden das Kernteam. Fertigung, Einkauf und Lieferanten werden themenbezogen einbezogen.'],
@@ -99,6 +99,7 @@ export default {
       { title: 'Wann sie sich lohnt', list: ['Neue Softwarearchitektur oder zahlreiche neue Schnittstellen', 'Software aus mehreren Teams oder von mehreren Lieferanten', 'Sicherheitsbezogene Funktionen', 'Kundenforderung nach einer Software-FMEA'] },
       { title: 'Moderation, Training und Coaching', tint: true, text: 'Wir moderieren Software-FMEAs, schulen Entwicklungsteams in der Methode und begleiten Moderatoren bei der eigenständigen Anwendung.', list: ['Moderation neuer Software-FMEAs', 'Fachliche Prüfung vorhandener Analysen, auch von Lieferanten', 'Methodentraining für Softwareteams', 'Coaching für FMEA-Moderatoren'], link: ['Zum FMEA-Training', '/fmea-training'] },
     ],
+    quote: 3,
     faq: [
       ['Was ist eine Software-FMEA?', 'Eine Software-FMEA ist eine präventive Risikoanalyse für Software. Ein Team untersucht, wie Funktionen und Schnittstellen versagen können, welche Folgen sich für das Produkt ergeben und welche Maßnahmen Fehler vermeiden oder entdecken.'],
       ['Wann sollte eine Software-FMEA beginnen?', 'Sobald die Systemanforderungen weitgehend bekannt sind und ein erster Entwurf der Softwarearchitektur vorliegt. Konzeptfehler lassen sich dann noch mit geringem Aufwand beheben.'],

@@ -2,10 +2,11 @@
 import home from '../content/home';
 import type { Lang } from '../i18n';
 import Art from './Art.astro';
-interface Props { lang: Lang }
+interface Props { lang: Lang; brief?: boolean }
 // Customer logos need written consent before they are shown. The files are in src/assets/clients.
 const { groups, futureTitle, future } = home[Astro.props.lang].clients;
+const brief = Astro.props.brief ? 'brief' : '';
 ---
-<ul class="groups" data-stagger>{groups.map(([art, title, text]) => <li data-art-host><Art name={art} /><h3>{title}</h3><p>{text}</p></li>)}</ul>
+<ul class={`groups ${brief}`} data-stagger>{groups.map(([art, title, text]) => <li data-art-host><Art name={art} /><h3>{title.replace('stoffantrieb', 'stoff\u00adantrieb')}</h3><p>{text}</p></li>)}</ul>
 <h2 class="groups-title" data-reveal>{futureTitle}</h2>
-<ul class="groups of-4" data-stagger>{future.map(([art, title, text]) => <li data-art-host><Art name={art} /><h3>{title}</h3><p>{text}</p></li>)}</ul>
+<ul class={`groups of-4 ${brief}`} data-stagger>{future.map(([art, title, text]) => <li data-art-host><Art name={art} /><h3>{title.replace('stoffantrieb', 'stoff\u00adantrieb')}</h3><p>{text}</p></li>)}</ul>

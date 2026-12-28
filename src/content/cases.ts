@@ -103,6 +103,7 @@ export const references = {
     casesTitle: 'Beispiele aus der Praxis', casesText: 'Unsere Projektbeispiele sind anonymisiert, denn die Risiken unserer Kunden bleiben vertraulich.',
     labels: { system: 'Produkt', role: 'Aufgabe', method: 'Methode', outcome: 'Nutzen für den Kunden', more: 'Projekt ansehen' },
     voices: 'Stimmen aus Projekten',
+    moreVoices: 'Weitere Stimmen anzeigen',
   },
   en: {
     title: 'References and FMEA Projects | HAWEN Engineering',
@@ -111,5 +112,6 @@ export const references = {
     casesTitle: 'Project examples', casesText: 'Our project examples are anonymized, because the risks of our customers remain confidential.',
     labels: { system: 'Product', role: 'Role', method: 'Method', outcome: 'Benefit for the customer', more: 'View project' },
     voices: 'Feedback from projects',
+    moreVoices: 'Show more feedback',
   },
 };
