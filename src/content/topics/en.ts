@@ -335,6 +335,7 @@ export default {
       ] },
     ],
     quote: 0,
+    cases: ['fmeda-kameras', 'dfa-steuergeraet'],
     faq: [
       ['Is an FMEA enough for ISO 26262?', 'Usually not on its own. Depending on the safety goal, deductive analyses such as fault tree analysis and hardware metrics are added.'],
       ['How do FMEA and FMEDA differ?', 'FMEA identifies risks and leads to preventive actions. FMEDA takes failure rates and the effectiveness of diagnostics into account and delivers hardware metrics. It can assess the safety architecture early on and is refined later with more precise data.'],
@@ -375,6 +376,7 @@ export default {
       ] } },
       { title: 'A task for the whole team', text: 'Dependencies often lie between the disciplines. That is why we bring system architecture, hardware, software and functional safety to one table, and cybersecurity where needed. We facilitate the analysis and make sure the method is applied consistently.', link: ['Go to functional safety', '/funktionale-sicherheit'] },
     ],
+    cases: ['dfa-steuergeraet'],
     faq: [
       ['What is a DFA?', 'Dependent failure analysis (DFA) is a safety analysis. It examines whether elements that are meant to be independent can fail together because of a common cause or a cascading failure.'],
       ['Does ISO 26262 require a DFA?', 'Yes, if the safety concept relies on independence or freedom from interference, for example in an ASIL decomposition. The analysis of dependent failures is described in Part 9 of the standard.'],

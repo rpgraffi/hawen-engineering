@@ -69,6 +69,12 @@ const { name, class: cls = '' } = Astro.props;
     <circle cx="48" cy="48" r="38" />
     <path class="accent draw" pathLength="1" d="M18 50h15l7-18 13 34 8-16h17" />
   </>}
+  {name === 'camera' && <>
+    <rect x="8" y="30" width="30" height="36" rx="8" />
+    <path d="M38 38h6a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4h-6M18 40h10M18 48h6" />
+    <path class="accent draw" pathLength="1" d="M56 42 88 20M56 54l32 22" />
+    <path class="accent" d="M66 44a10 10 0 0 1 0 8M76 38a22 22 0 0 1 0 20" />
+  </>}
   {name === 'dependency' && <>
     <rect x="8" y="12" width="32" height="32" rx="8" /><rect x="56" y="12" width="32" height="32" rx="8" />
     <path class="base" stroke-dasharray="3 5" d="M48 8v44" />

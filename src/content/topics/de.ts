@@ -335,6 +335,7 @@ export default {
       ] },
     ],
     quote: 0,
+    cases: ['fmeda-kameras', 'dfa-steuergeraet'],
     faq: [
       ['Reicht eine FMEA für ISO 26262 aus?', 'Für sich genommen meist nicht. Je nach Sicherheitsziel kommen deduktive Analysen wie der Fehlerbaum sowie Hardwaremetriken hinzu.'],
       ['Was unterscheidet FMEA und FMEDA?', 'Die FMEA ermittelt Risiken und leitet vorbeugende Maßnahmen ab. Die FMEDA berücksichtigt Ausfallraten sowie die Wirksamkeit der Diagnose und liefert Hardwaremetriken. Sie kann früh die Sicherheitsarchitektur bewerten und wird später mit genaueren Daten verfeinert.'],
@@ -375,6 +376,7 @@ export default {
       ] } },
       { title: 'Eine Aufgabe für das ganze Team', text: 'Abhängigkeiten liegen oft zwischen den Fachgebieten. Deshalb bringen wir Systemarchitektur, Hardware, Software und funktionale Sicherheit an einen Tisch, bei Bedarf auch Cybersecurity. Wir moderieren die Analyse und achten darauf, dass die Methode einheitlich angewendet wird.', link: ['Zur funktionalen Sicherheit', '/funktionale-sicherheit'] },
     ],
+    cases: ['dfa-steuergeraet'],
     faq: [
       ['Was ist eine DFA?', 'Die DFA (Dependent Failure Analysis) ist eine Sicherheitsanalyse. Sie untersucht, ob Elemente, die unabhängig sein sollen, durch eine gemeinsame Ursache oder einen Folgefehler zusammen versagen können.'],
       ['Verlangt die ISO 26262 eine DFA?', 'Ja, wenn das Sicherheitskonzept auf Unabhängigkeit oder Rückwirkungsfreiheit beruht, etwa bei einer ASIL-Dekomposition. Die Analyse abhängiger Fehler ist in Teil 9 der Norm beschrieben.'],
