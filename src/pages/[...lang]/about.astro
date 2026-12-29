@@ -9,7 +9,6 @@ import Photo from '../../components/Photo.astro';
 import Rise from '../../components/Rise.astro';
 import Socials from '../../components/Socials.astro';
 import blazer from '../../assets/photos/blazer.jpg';
-import conference from '../../assets/photos/conference.jpg';
 import Region from '../../components/Region.astro';
 import shared from '../../content/shared';
 import about, { partners } from '../../content/about';
@@ -57,8 +56,6 @@ const faces = import.meta.glob<{ default: ImageMetadata }>('../../assets/partner
     </div>
   </section>
 
-  <div class="wrap"><Photo class="wide" src={conference} alt={t.photos[1]} sizes="(max-width: 1280px) 100vw, 1240px" /></div>
-
   <section class="section">
     <div class="wrap">
       <div class="head">
@@ -85,7 +82,7 @@ const faces = import.meta.glob<{ default: ImageMetadata }>('../../assets/partner
         <address data-reveal><b>HAWEN Engineering</b>Kreuzkellerweg 36<br />88239 Wangen im Allgäu{lang === 'en' && <><br />Germany</>}</address>
         <div data-reveal><Button href={contact.maps} icon="out" external>{t.maps}</Button></div>
       </div>
-      <Region lang={lang} alt={t.photos[2]} />
+      <Region lang={lang} alt={t.photos[1]} />
     </div>
   </section>
 
