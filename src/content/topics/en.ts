@@ -202,7 +202,7 @@ export default {
       { title: 'Special characteristics', text: 'Special characteristics are among our core competencies. We help you derive them coherently from the design FMEA, control them in production and limit them to what is necessary.', link: ['All production planning services', '/services#production'] },
     ],
     quote: 6,
-    cases: ['batterie-elektrofahrzeug'],
+    cases: ['batterie-elektrofahrzeug', 'notfallmedikamente-arztpraxis'],
     faq: [
       ['Is a design FMEA required first?', 'It is very helpful, because effects and special characteristics are then already known. If none exists, we clarify the product functions at the beginning of the process FMEA.'],
       ['Who should take part?', 'Process planning, production, quality and maintenance. The experience of the people on the line is particularly valuable.'],
@@ -301,7 +301,7 @@ export default {
       { title: 'What participants take away', list: ['A shared understanding of the method within the team', 'A worked example from their own project', 'Confidence in structure and rating', 'A certificate after the final test'] },
     ],
     quote: 4,
-    cases: ['training-drei-standorte'],
+    cases: ['training-drei-standorte', 'training-luftfahrt'],
     faq: [
       ['How large can the group be?', 'There is no fixed limit. We adapt the format to the size of your group.'],
       ['Is there a final test and a certificate?', 'Yes, the training concludes with a test and a certificate.'],

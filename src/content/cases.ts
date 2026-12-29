@@ -40,6 +40,12 @@ const cases: Record<Lang, CaseStudy[]> = {
       outcome: 'Alle drei Standorte arbeiten nach einer einheitlichen Methode und können ihre Prozess-FMEAs eigenständig moderieren.',
     },
     {
+      id: 'training-luftfahrt', status: 'approved', art: 'plane', title: 'Design-FMEA-Training für die Luftfahrt', period: '2014', system: 'Komponente für die Luftfahrt',
+      text: 'Training für Entwicklung und Qualität bei einem Zulieferer der Luftfahrt, direkt an einem eigenen Produkt.',
+      role: 'Training', method: ['Design-FMEA', 'Methodentraining'],
+      outcome: 'Das Unternehmen hat eigene Methodenkompetenz aufgebaut, und das Team kennt die Design-FMEA aus der Anwendung am eigenen Produkt.',
+    },
+    {
       id: 'anzeigesysteme-lieferkette', status: 'approved', art: 'display', title: 'Anzeigesysteme entlang der Lieferkette', period: 'Seit 2021', system: 'Anzeigesysteme und ihre Steuergeräte',
       text: 'FMEAs für OEM und Lieferanten sowie Prüfung der Lieferantenqualität, für Anzeigen und zugehörige Steuergeräte.',
       role: 'Erstellung der FMEAs für OEM und Lieferanten, Prüfung der Lieferantenqualität', method: ['Schnittstellen-FMEA', 'Besondere Merkmale'],
@@ -50,6 +56,12 @@ const cases: Record<Lang, CaseStudy[]> = {
       text: 'Regelmäßige Prüfung von Lieferanten-FMEAs, von Design und Software über Monitoring bis zum Prozess.',
       role: 'Fachliche Prüfung', method: ['Design-FMEA', 'Software-FMEA', 'FMEA-MSR', 'Prozess-FMEA'],
       outcome: 'Lücken in den Analysen werden erkannt, bevor Teile in Serie gehen. Lieferanten wissen genau, wo Nachbesserungsbedarf besteht.',
+    },
+    {
+      id: 'notfallmedikamente-arztpraxis', status: 'approved', art: 'medication', title: 'Notfallmedikamente in der Arztpraxis', period: 'Medizin', system: 'Logistik für Notfallmedikamente',
+      text: 'FMEA zur Logistik der Notfallmedikamente, gemeinsam mit Arzt und Praxisteam. Vorab wurde das Team zum Thema geschult.',
+      role: 'Schulung und Moderation', method: ['Prozess-FMEA'],
+      outcome: 'Die Maßnahmen zur Optimierung des Logistikprozesses wurden umgesetzt, damit das Praxisteam im Notfall schnell handeln kann.',
     },
   ],
   en: [
@@ -78,6 +90,12 @@ const cases: Record<Lang, CaseStudy[]> = {
       outcome: 'All three sites work to a uniform method and can facilitate their process FMEAs independently.',
     },
     {
+      id: 'training-luftfahrt', status: 'approved', art: 'plane', title: 'Design FMEA training for aviation', period: '2014', system: 'Component for aviation',
+      text: 'Training for the development and quality teams of an aviation supplier, working directly on one of their own products.',
+      role: 'Training', method: ['Design FMEA', 'Method training'],
+      outcome: 'The company built up its own method expertise, and the team knows design FMEA from applying it to its own product.',
+    },
+    {
       id: 'anzeigesysteme-lieferkette', status: 'approved', art: 'display', title: 'Display systems along the supply chain', period: 'Since 2021', system: 'Display systems and their control units',
       text: 'FMEAs for the OEM and suppliers as well as supplier quality reviews, for displays and the associated control units.',
       role: 'Creating FMEAs for the OEM and suppliers, reviewing supplier quality', method: ['Interface FMEA', 'Special characteristics'],
@@ -88,6 +106,12 @@ const cases: Record<Lang, CaseStudy[]> = {
       text: 'Regular reviews of supplier FMEAs, from design and software to monitoring and process.',
       role: 'Technical review', method: ['Design FMEA', 'Software FMEA', 'FMEA-MSR', 'Process FMEA'],
       outcome: 'Gaps in the analyses are identified before parts go into series production. Suppliers know exactly where improvement is needed.',
+    },
+    {
+      id: 'notfallmedikamente-arztpraxis', status: 'approved', art: 'medication', title: 'Emergency medication in a medical practice', period: 'Healthcare', system: 'Logistics for emergency medication',
+      text: 'FMEA of the logistics for emergency medication, together with the doctor and the practice team. The team received training on the topic beforehand.',
+      role: 'Training and facilitation', method: ['Process FMEA'],
+      outcome: 'The actions to optimize the logistics process were implemented so that the practice team can act quickly in an emergency.',
     },
   ],
 };

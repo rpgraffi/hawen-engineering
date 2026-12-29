@@ -69,6 +69,14 @@ const { name, class: cls = '' } = Astro.props;
     <circle cx="48" cy="48" r="38" />
     <path class="accent draw" pathLength="1" d="M18 50h15l7-18 13 34 8-16h17" />
   </>}
+  {name === 'medication' && <>
+    <rect x="14" y="18" width="68" height="46" rx="8" />
+    <path d="M36 18v-4a6 6 0 0 1 6-6h12a6 6 0 0 1 6 6v4" />
+    <path class="accent draw" pathLength="1" d="M48 30v22M37 41h22" />
+    <circle cx="19" cy="82" r="5" /><circle cx="48" cy="82" r="5" />
+    <path class="draw" pathLength="1" d="M24 82h19M53 82h17" />
+    <path class="accent tick" pathLength="1" d="m73 82 5 5 10-11" />
+  </>}
   {name === 'reverse' && <>
     <g class="loop"><path d="M79 34A34 34 0 1 0 82 48" /><path d="M82 16v19H63" /></g>
     <path class="accent tick" pathLength="1" d="m34 49 10 10 19-21" />

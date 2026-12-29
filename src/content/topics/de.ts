@@ -202,7 +202,7 @@ export default {
       { title: 'Besondere Merkmale', text: 'Besondere Merkmale gehören zu unseren Kernkompetenzen. Wir unterstützen Sie dabei, sie schlüssig aus der Design-FMEA abzuleiten, in der Fertigung abzusichern und auf das notwendige Maß zu begrenzen.', link: ['Alle Leistungen zur Produktionsplanung', '/services#production'] },
     ],
     quote: 6,
-    cases: ['batterie-elektrofahrzeug'],
+    cases: ['batterie-elektrofahrzeug', 'notfallmedikamente-arztpraxis'],
     faq: [
       ['Ist zuvor eine Design-FMEA erforderlich?', 'Sie ist sehr hilfreich, weil Folgen und Besondere Merkmale dann bereits bekannt sind. Liegt keine vor, klären wir die Produktfunktionen zu Beginn der Prozess-FMEA.'],
       ['Wer sollte teilnehmen?', 'Prozessplanung, Fertigung, Qualität und Instandhaltung. Besonders wertvoll ist die Erfahrung der Mitarbeitenden an der Linie.'],
@@ -301,7 +301,7 @@ export default {
       { title: 'Was Teilnehmende mitnehmen', list: ['Ein gemeinsames Methodenverständnis im Team', 'Ein bearbeitetes Beispiel aus dem eigenen Projekt', 'Sicherheit in Strukturierung und Bewertung', 'Ein Zertifikat nach dem Abschlusstest'] },
     ],
     quote: 4,
-    cases: ['training-drei-standorte'],
+    cases: ['training-drei-standorte', 'training-luftfahrt'],
     faq: [
       ['Wie groß darf die Gruppe sein?', 'Eine feste Vorgabe gibt es nicht. Wir stimmen den Ablauf auf Ihre Gruppengröße ab.'],
       ['Gibt es einen Abschlusstest und ein Zertifikat?', 'Ja, das Training schließt mit einem Test und einem Zertifikat ab.'],
