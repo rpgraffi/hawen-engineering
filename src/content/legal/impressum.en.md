@@ -16,7 +16,7 @@ Email: [fmea@hawen-engineering.com](mailto:fmea@hawen-engineering.com)
 Web: www.hawen-engineering.com
 
 Managing Director: Hariet Wennmacher  
-Wangen tax office tax number 91388/45667
+VAT identification number in accordance with § 27a UStG (German VAT Act): DE277745353
 
 [Link to the privacy policy](/en/datenschutz)
 

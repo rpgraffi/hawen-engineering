@@ -16,7 +16,7 @@ E-Mail: [fmea@hawen-engineering.com](mailto:fmea@hawen-engineering.com)
 Internet: www.hawen-engineering.com
 
 Geschäftsführerin: Hariet Wennmacher  
-Finanzamt Wangen Steuernummer 91388/45667
+Umsatzsteuer-Identifikationsnummer gemäß § 27a UStG: DE277745353
 
 [Verlinkung zur Datenschutzerklärung](/datenschutz)
 
