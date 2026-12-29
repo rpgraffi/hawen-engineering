@@ -14,10 +14,10 @@ export default {
     language: 'Sprache',
     form: {
       title: 'Wir freuen uns auf Ihre Nachricht.',
-      hint: 'Das Erstgespräch dauert etwa 30 Minuten und ist kostenfrei. Schreiben Sie uns kurz, worum es geht und wann Sie starten möchten.',
+      hint: 'Das Erstgespräch dauert etwa 30 Minuten und ist kostenfrei. Beschreiben Sie uns kurz Ihr Vorhaben und den gewünschten Starttermin.',
       name: 'Ihr Name',
       email: 'Ihre E-Mail-Adresse',
-      company: 'Ihr Unternehmen (freiwillig)',
+      company: 'Ihr Unternehmen (optional)',
       message: 'Ihre Nachricht',
       send: 'Nachricht senden',
       sending: 'Wird gesendet …',
@@ -52,7 +52,7 @@ export default {
     language: 'Language',
     form: {
       title: 'We look forward to your message.',
-      hint: 'The first call takes about 30 minutes and is free of charge. Briefly tell us about your project and when you would like to start.',
+      hint: 'The first call takes about 30 minutes and is free of charge. Please briefly describe your project and your preferred start date.',
       name: 'Your name',
       email: 'Your email address',
       company: 'Your company (optional)',

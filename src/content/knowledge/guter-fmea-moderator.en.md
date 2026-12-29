@@ -1,6 +1,6 @@
 ---
 title: What makes a good FMEA facilitator?
-description: Knowing the method is only the start. How to recognize good FMEA facilitation and which questions to ask before you book a facilitator.
+description: Knowing the method is only the start. How to recognize good FMEA facilitation and which questions to ask before engaging a facilitator.
 topic: FMEA facilitation
 order: 1
 ---
@@ -28,7 +28,7 @@ When development and production rate differently, the loudest voice must not dec
 
 Not every detail justifies an hour of discussion. Good facilitation recognizes where depth is required and where the team can move on.
 
-## Questions before you book
+## Questions to ask before engaging a facilitator
 
 - Which types of FMEA have you facilitated, and in which industries?
 - How do you prepare for our product or process?

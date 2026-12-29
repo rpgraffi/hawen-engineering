@@ -24,7 +24,7 @@ export default {
     toBook: 'Zum Buch', toSource: 'Nachweis im Jahresbericht',
     videoTitle: 'FMEA-Forum in Osnabrück', videoText: 'Beim 14. FMEA-Forum im März 2019 diskutierte Hariet Wennmacher im FMEA Slam mit vier weiteren Fachleuten aus Industrie, Beratung und Forschung.',
     videos: ['Wie gewinnt die FMEA Akzeptanz im Unternehmen?', 'Wie verfolgt man Maßnahmen nachhaltig?', 'Was bedeutet die Harmonisierung von AIAG und VDA?'],
-    pressTitle: 'Presse', pressText: 'Ein Porträt über HAWEN Engineering, vorbeugende Risikoanalyse und die Prüfung von Zulieferern.',
+    pressTitle: 'Presse', pressText: 'Ein Porträt von HAWEN Engineering über vorbeugende Risikoanalyse und die Prüfung von Lieferanten.',
     pressLabels: { author: 'Text', magazine: 'Magazin' }, pressMagazine: 'AWM Allgäuer Wirtschaftsmagazin, Spezialheft 2/2024',
     channel: 'Dietz Consultants',
     homeTitle: 'Fachbeiträge und Auftritte', homeText: 'Buchbeitrag und Videos vom FMEA-Forum', all: 'Alle Publikationen',

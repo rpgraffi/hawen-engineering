@@ -50,7 +50,7 @@ export default {
     toolsTitle: 'Our tools',
     toolsText: 'We work in your system environment, with the software your team already uses.',
     toolGroups: [
-      ['risk', 'FMEA and safety', 'Analyze risks and track actions.'],
+      ['risk', 'FMEA and safety', 'Analyse risks and track actions.'],
       ['requirements', 'Requirements and models', 'Manage requirements and describe systems.'],
       ['moderation', 'Collaboration', 'Share tasks and documents within the team.'],
     ],

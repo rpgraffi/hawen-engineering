@@ -31,7 +31,7 @@ export const testimonials = [
     de: ['Sehr akribisch und transparent, und das mit einer überaus wohltuenden Freundlichkeit!', 'Projektteam', 'Automotive'] },
   { country: 'China', original: 'en',
     en: ['Great time working with Ms. Wennmacher on FMEA topics …, especially the professional expertise!', 'Project team', 'Automotive'],
-    de: ['Es war toll, mit Frau Wennmacher an FMEA-Themen zu arbeiten …, besonders wegen der Fachkompetenz!', 'Projektteam', 'Automotive'] },
+    de: ['Die Zusammenarbeit mit Frau Wennmacher an FMEA-Themen war großartig …, besonders die Fachkompetenz!', 'Projektteam', 'Automotive'] },
   { country: 'Netherlands', original: 'en',
     en: ['Looking forward to the next review with Ms. Wennmacher. We have invested a lot and worked very hard to improve on this subject.', 'Project team', 'Automotive supplier'],
     de: ['Wir freuen uns auf das nächste Review mit Frau Wennmacher. Wir haben viel investiert und sehr hart daran gearbeitet, uns bei diesem Thema zu verbessern.', 'Projektteam', 'Automobilzulieferer'] },
@@ -62,7 +62,7 @@ export const projects = [
     en: ['System and design FMEA down to chip level, plus training for design and process FMEA.', 'Automotive'],
     de: ['System- und Design-FMEA bis auf Chipebene, dazu Trainings für Design- und Prozess-FMEA.', 'Automotive'] },
   { country: 'Romania',
-    en: ['Coaching for moderators who run process FMEAs with their own teams.', 'Automotive'],
+    en: ['Coaching for facilitators who run process FMEAs with their own teams.', 'Automotive'],
     de: ['Coaching für die Moderation von Prozess-FMEAs im eigenen Team.', 'Automotive'] },
   { country: 'Serbia',
     en: ['Software FMEA training: finding failures in functions and interfaces early.', 'Automotive'],
@@ -116,15 +116,15 @@ export default {
         ['software', '/software-fmea', 'Software-FMEA', 'Potenzielle Fehler in Softwarearchitektur und Softwaredesign systematisch aufdecken', 'Schwachstellen beheben, bevor sie im Test auffallen'],
         ['monitoring', '/fmea-msr', 'FMEA-MSR', 'Bewerten, ob Ihr System Fehler im Betrieb erkennt und angemessen reagiert', 'Belastbare Aussagen zu Überwachung und Systemreaktion'],
         ['ai', '/ki-fmea', 'KI in der FMEA', 'KI beschleunigt die Vorbereitung, Ihr Team prüft, bewertet und entscheidet', 'Deutlich weniger Teamsitzungen'],
-        ['review', '/fmea-review', 'FMEA-Review', 'Vorhandene FMEAs unabhängig prüfen, auch von Lieferanten oder mit KI vorbereitet', 'Klarheit, ob die Analyse trägt und was zuerst zu tun ist'],
+        ['review', '/fmea-review', 'FMEA-Review', 'Vorhandene FMEAs unabhängig prüfen, auch von Lieferanten oder mit KI vorbereitet', 'Klarheit über Qualität und vorrangigen Handlungsbedarf'],
       ],
     },
     moderation: {
       title: 'FMEA-Moderation, die Ihr Team weiterbringt', text: 'Früh analysieren, Maßnahmen konsequent verfolgen, Wirksamkeit prüfen. Neutral moderiert, online oder vor Ort.', more: 'Mehr zur Moderation',
       items: [
-        ['/design-fmea', 'Design-FMEA', 'Risiken erkennen, solange Änderungen wenig kosten.'],
+        ['/design-fmea', 'Design-FMEA', 'Risiken erkennen, bevor Änderungen teuer werden.'],
         ['/prozess-fmea', 'Prozess-FMEA', 'Fehler in Fertigung und Montage wirksam vermeiden.'],
-        ['/reverse-fmea', 'Reverse FMEA', 'An der Linie überprüfen, ob die FMEA trägt.'],
+        ['/reverse-fmea', 'Reverse FMEA', 'An der Linie überprüfen, ob die FMEA der Praxis standhält.'],
         ['/fmea-training', 'Training und Coaching', 'Teams und Moderatoren methodisch sicher machen.'],
       ],
     },
@@ -134,7 +134,7 @@ export default {
       text: 'Die langjährige Zusammenarbeit mit OEMs und Zulieferern und der fachliche Austausch in unserem Netzwerk fließen in jedes neue Projekt ein.',
       more: 'Mehr erfahren',
     },
-    voices: { title: 'Projekte auf der ganzen Welt', sub: `Kundenstimmen und Projekte aus ${countries} Ländern`, prev: 'Vorherige Stimme', next: 'Nächste Stimme', translated: 'Teilweise aus dem Englischen übersetzt', countries: { China: 'China', France: 'Frankreich', Germany: 'Deutschland', Sweden: 'Schweden', Liechtenstein: 'Liechtenstein', Poland: 'Polen', Netherlands: 'Niederlande', USA: 'USA', Romania: 'Rumänien', Serbia: 'Serbien', Japan: 'Japan', Denmark: 'Dänemark', Australia: 'Australien', Mexico: 'Mexiko', Austria: 'Österreich', Canada: 'Kanada', India: 'Indien', Italy: 'Italien' }, project: 'Projekt', regions: { europe: 'Europa', america: 'Amerika', asia: 'Asien und Pazifik' } },
+    voices: { title: 'Projekte weltweit', sub: `Kundenstimmen und Projekte aus ${countries} Ländern`, prev: 'Vorherige Stimme', next: 'Nächste Stimme', translated: 'Teilweise aus dem Englischen übersetzt', countries: { China: 'China', France: 'Frankreich', Germany: 'Deutschland', Sweden: 'Schweden', Liechtenstein: 'Liechtenstein', Poland: 'Polen', Netherlands: 'Niederlande', USA: 'USA', Romania: 'Rumänien', Serbia: 'Serbien', Japan: 'Japan', Denmark: 'Dänemark', Australia: 'Australien', Mexico: 'Mexiko', Austria: 'Österreich', Canada: 'Kanada', India: 'Indien', Italy: 'Italien' }, project: 'Projekt', regions: { europe: 'Europa', america: 'Amerika', asia: 'Asien und Pazifik' } },
     services: {
       title: 'Weitere Leistungen',
       sub: 'Eng mit der FMEA verzahnt, aus einer Hand',
@@ -159,7 +159,7 @@ export default {
     },
     clients: {
       title: 'Erfahrung in vielen Branchen und entlang der Lieferkette',
-      text: 'Vom Fahrzeughersteller bis zum Chipentwickler. Namen nennen wir nicht, denn unsere Projekte sind vertraulich.',
+      text: 'Unsere Projekte reichen vom Fahrzeughersteller bis zum Chipentwickler. Kundennamen veröffentlichen wir aus Gründen der Vertraulichkeit nicht.',
       groups: [
         ['safety', 'OEMs', 'FMEAs für Fahrzeugsysteme und fachliche Prüfung von Lieferantenanalysen.'],
         ['design', 'Tier 1', 'Steuergeräte, Sensoren und Lenkungen sowie Anzeige- und Batteriesysteme.'],
@@ -191,15 +191,15 @@ export default {
         ['software', '/software-fmea', 'Software FMEA', 'Systematically uncover potential faults in software architecture and design', 'Resolve weaknesses before they surface in testing'],
         ['monitoring', '/fmea-msr', 'FMEA-MSR', 'Assess whether your system detects faults in operation and responds appropriately', 'Reliable conclusions on monitoring and system response'],
         ['ai', '/ki-fmea', 'AI in FMEA', 'AI accelerates preparation; your team reviews, rates and decides', 'Far fewer team meetings'],
-        ['review', '/fmea-review', 'FMEA review', 'Independent reviews of existing FMEAs, including supplier FMEAs and AI-assisted drafts', 'Clarity on whether the analysis is robust and what to do first'],
+        ['review', '/fmea-review', 'FMEA review', 'Independent reviews of existing FMEAs, including supplier FMEAs and AI-assisted drafts', 'Clarity on quality and the most urgent need for action'],
       ],
     },
     moderation: {
       title: 'FMEA facilitation that moves your team forward', text: 'Identify risks early, follow through on actions, verify effectiveness. Neutral facilitation, online or on site.', more: 'More about facilitation',
       items: [
-        ['/design-fmea', 'Design FMEA', 'Identify risks while changes are still inexpensive.'],
+        ['/design-fmea', 'Design FMEA', 'Identify risks before changes become expensive.'],
         ['/prozess-fmea', 'Process FMEA', 'Effectively prevent failures in manufacturing and assembly.'],
-        ['/reverse-fmea', 'Reverse FMEA', 'Verify on the line whether the FMEA holds up.'],
+        ['/reverse-fmea', 'Reverse FMEA', 'Verify on the line whether the FMEA stands up in practice.'],
         ['/fmea-training', 'Training and coaching', 'Build methodological confidence in teams and facilitators.'],
       ],
     },
@@ -209,7 +209,7 @@ export default {
       text: 'Our long-standing work with OEMs and suppliers and the professional exchange within our network inform every new project.',
       more: 'More about us',
     },
-    voices: { title: 'Projects all over the world', sub: `Customer feedback and projects from ${countries} countries`, prev: 'Previous quote', next: 'Next quote', translated: 'Some quotes are translated from German', countries: { China: 'China', France: 'France', Germany: 'Germany', Sweden: 'Sweden', Liechtenstein: 'Liechtenstein', Poland: 'Poland', Netherlands: 'Netherlands', USA: 'USA', Romania: 'Romania', Serbia: 'Serbia', Japan: 'Japan', Denmark: 'Denmark', Australia: 'Australia', Mexico: 'Mexico', Austria: 'Austria', Canada: 'Canada', India: 'India', Italy: 'Italy' }, project: 'Project', regions: { europe: 'Europe', america: 'Americas', asia: 'Asia Pacific' } },
+    voices: { title: 'Projects worldwide', sub: `Customer feedback and projects from ${countries} countries`, prev: 'Previous quote', next: 'Next quote', translated: 'Some quotes are translated from German', countries: { China: 'China', France: 'France', Germany: 'Germany', Sweden: 'Sweden', Liechtenstein: 'Liechtenstein', Poland: 'Poland', Netherlands: 'Netherlands', USA: 'USA', Romania: 'Romania', Serbia: 'Serbia', Japan: 'Japan', Denmark: 'Denmark', Australia: 'Australia', Mexico: 'Mexico', Austria: 'Austria', Canada: 'Canada', India: 'India', Italy: 'Italy' }, project: 'Project', regions: { europe: 'Europe', america: 'Americas', asia: 'Asia Pacific' } },
     services: {
       title: 'More services',
       sub: 'Closely integrated with your FMEA, from a single source',
@@ -234,7 +234,7 @@ export default {
     },
     clients: {
       title: 'Experience across industries and supply chains',
-      text: 'From vehicle manufacturers to chip developers. We do not disclose names, because our projects are confidential.',
+      text: 'Our projects range from vehicle manufacturers to chip developers. For reasons of confidentiality, we do not publish customer names.',
       groups: [
         ['safety', 'OEMs', 'FMEAs for vehicle systems and expert reviews of supplier analyses.'],
         ['design', 'Tier 1', 'Control units, sensors and steering as well as display and battery systems.'],

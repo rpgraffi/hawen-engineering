@@ -1,6 +1,6 @@
 ---
 title: Was zeichnet einen guten FMEA-Moderator aus?
-description: Methodensicherheit ist nur der Anfang. Woran Sie eine gute FMEA-Moderation erkennen und welche Fragen Sie vor der Buchung stellen sollten.
+description: Methodensicherheit ist nur der Anfang. Woran Sie eine gute FMEA-Moderation erkennen und welche Fragen Sie vor der Beauftragung stellen sollten.
 topic: FMEA-Moderation
 order: 1
 ---
