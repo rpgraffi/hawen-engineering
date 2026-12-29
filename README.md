@@ -35,4 +35,3 @@ DNS is at Strato. Change only the `A` record of the bare domain and the `CNAME` 
 
 - Text in `[[double brackets]]` and case studies with `status: 'draft'` are assumptions. On the preview, a button shows them.
 - A production build stops while any `[[ ]]` is left. Draft case studies are left out in production.
-- Hariet's open questions are in `docs/fragen-an-hariet.md`.
