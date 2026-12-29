@@ -301,6 +301,9 @@ altcha-widget { display: block; margin-block: 8px; --altcha-color-base: var(--in
 .steps-line h3 { margin-block: 4px 12px; }
 .steps-line h3 + p { color: var(--muted); max-width: 38em; }
 .photo.wide { aspect-ratio: 2.2; }
+.group { padding-top: clamp(48px, 7vw, 96px); }
+.group .photo { aspect-ratio: 25 / 13; }
+.photo.panel { grid-column: 1 / -1; aspect-ratio: 99 / 43; }
 .people { display: grid; grid-template-columns: repeat(auto-fill, minmax(max(170px, 21%), 1fr)); gap: 40px var(--gap); }
 .people li { min-width: 0; }
 .face { width: 128px; height: 128px; margin-bottom: 20px; border-radius: calc(32px * var(--round)); corner-shape: squircle; overflow: hidden; background: #e6ecf2; filter: grayscale(1); }

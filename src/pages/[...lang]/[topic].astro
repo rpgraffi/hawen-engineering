@@ -6,10 +6,12 @@ import Contact from '../../components/Contact.astro';
 import Crumbs from '../../components/Crumbs.astro';
 import Faq from '../../components/Faq.astro';
 import Field from '../../components/Field.astro';
+import Photo from '../../components/Photo.astro';
 import Quote from '../../components/Quote.astro';
 import Rise from '../../components/Rise.astro';
 import Rows from '../../components/Rows.astro';
 import Sections from '../../components/Sections.astro';
+import training from '../../assets/photos/training.jpg';
 import shared from '../../content/shared';
 import topics, { arts } from '../../content/topics';
 import { casesFor } from '../../content/cases';
@@ -37,6 +39,7 @@ const half = Math.ceil(t.sections.length / 2);
       <Art name={arts[topic]} />
     </div>
   </section>
+  {t.photo && <div class="wrap group"><Photo src={training} alt={t.photo} sizes="(max-width: 1280px) 100vw, 1240px" /></div>}
   <Sections lang={lang} sections={t.sections.slice(0, half)} />
   {t.quote !== undefined && <Quote index={t.quote} lang={lang} />}
   <Sections lang={lang} sections={t.sections.slice(half)} />

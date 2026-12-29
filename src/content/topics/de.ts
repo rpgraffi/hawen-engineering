@@ -282,6 +282,7 @@ export default {
     description: 'FMEA-Schulung für Teams, Moderatoren und Reviewer, Coaching im Projekt und Training für APIS IQ. Angepasst an Ihre Projekte, online oder vor Ort.',
     heading: 'FMEA-Training an Ihren eigenen Projekten',
     lead: 'Eine Methode erschließt sich am besten am realen Beispiel. Deshalb arbeiten wir im Training mit Ihren Produkten und Prozessen.',
+    photo: 'Gruppenfoto nach einer PFMEA-Schulung mit Hariet Wennmacher',
     sections: [
       { title: 'Sechs Formate', cards: [
         ['Methodentraining für Teams', 'Alle Beteiligten verstehen Zweck, Vorgehen und Bewertung. Das macht spätere Workshops deutlich effizienter.'],

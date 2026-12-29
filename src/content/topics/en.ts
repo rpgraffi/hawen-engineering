@@ -282,6 +282,7 @@ export default {
     description: 'FMEA training for teams, facilitators and reviewers, project coaching and APIS IQ training. Tailored to your projects, online or on site.',
     heading: 'FMEA training on your own projects',
     lead: 'A method is best understood through a real example. That is why we work with your products and processes in the training.',
+    photo: 'Group photo after a PFMEA training course with Hariet Wennmacher',
     sections: [
       { title: 'Six formats', cards: [
         ['Method training for teams', 'All participants understand purpose, procedure and rating. This makes subsequent workshops considerably more efficient.'],

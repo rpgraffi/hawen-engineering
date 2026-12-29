@@ -17,6 +17,7 @@ export interface Topic {
   description: string;
   heading: string;
   lead: string;
+  photo?: string;
   sections: Section[];
   quote?: number;
   cases?: string[];

@@ -5,7 +5,9 @@ import Contact from '../../components/Contact.astro';
 import Crumbs from '../../components/Crumbs.astro';
 import Marked from '../../components/Marked.astro';
 import PageHero from '../../components/PageHero.astro';
+import Photo from '../../components/Photo.astro';
 import Rows from '../../components/Rows.astro';
+import panel from '../../assets/photos/panel.jpg';
 import publications, { book, press, videos, watch } from '../../content/publications';
 import shared from '../../content/shared';
 import { langPaths } from '../../i18n';
@@ -35,6 +37,7 @@ const name = shared[lang].nav.publications;
   <section class="section tint"><div class="wrap split">
     <div class="split-side"><h2 data-reveal>{t.videoTitle}</h2><p class="lead" data-reveal>{t.videoText}</p></div>
     <Rows external items={videos.map((video, i) => ({ href: watch(video.id), title: t.videos[i], text: `${video.name}, ${t.channel}`, meta: `YouTube, ${video.length}` }))} />
+    <Photo class="panel" src={panel} alt={t.panel} sizes="(max-width: 1280px) 100vw, 1240px" />
   </div></section>
   <section class="section"><div class="wrap split">
     <div class="split-side"><h2 data-reveal>{t.pressTitle}</h2><p class="lead" data-reveal>{t.pressText}</p></div>
