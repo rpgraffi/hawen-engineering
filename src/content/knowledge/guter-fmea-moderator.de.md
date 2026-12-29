@@ -28,6 +28,14 @@ Wenn Entwicklung und Fertigung unterschiedlich bewerten, darf nicht die lauteste
 
 Nicht jedes Detail rechtfertigt eine Stunde Diskussion. Gute Moderation erkennt, wo Tiefe erforderlich ist und wo das Team fortfahren kann.
 
+## Zwei Türme, zwei Wege
+
+Die beiden Türme der Marienkirche in Krakau sind verschieden hoch und verschieden gestaltet. Der Sage nach wurden sie von zwei Baumeistern errichtet. Trotzdem gehören sie zu einem Bauwerk.
+
+Ähnlich ist es bei der FMEA-Moderation. Die eine Person achtet vor allem auf eine lückenlose Risikobetrachtung, die andere auf pragmatische Lösungen. Beides hat seine Berechtigung, führt aber zu unterschiedlichen Ergebnissen.
+
+Deshalb gehört das Scoping an den Anfang: Vor dem ersten Workshop sollte geklärt sein, wie tief das Team analysiert, wo es Schwerpunkte setzt und nach welchen Maßstäben es bewertet.
+
 ## Fragen vor der Beauftragung
 
 - Welche Arten von FMEA haben Sie moderiert, und in welchen Branchen?

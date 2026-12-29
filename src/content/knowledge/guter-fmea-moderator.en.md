@@ -28,6 +28,14 @@ When development and production rate differently, the loudest voice must not dec
 
 Not every detail justifies an hour of discussion. Good facilitation recognizes where depth is required and where the team can move on.
 
+## Two towers, two approaches
+
+The two towers of St. Mary’s Basilica in Krakow differ in height and design. According to legend, they were built by two different builders. Yet they belong to one building.
+
+FMEA facilitation is similar. One facilitator focuses on comprehensive risk coverage, another on pragmatic solutions. Both are valid, but they lead to different results.
+
+That is why scoping comes first: before the first workshop, it should be clear how deep the team will analyze, where it will set priorities and which rating criteria it will apply.
+
 ## Questions to ask before engaging a facilitator
 
 - Which types of FMEA have you facilitated, and in which industries?
