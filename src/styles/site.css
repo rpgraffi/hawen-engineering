@@ -132,6 +132,7 @@ h3 { font-size: 22px; line-height: 1.25; letter-spacing: -0.015em; }
 
 .tint .offer { background: #fff; --art-bg: #fff; }
 .offers { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+@media (min-width: 861px) { :is(.offers.of-4, .cards.of-2) { grid-template-columns: 1fr 1fr; } }
 .offer { position: relative; display: grid; grid-template-rows: auto auto 1fr auto; grid-row: span 4; grid-template-rows: subgrid; row-gap: 0; padding: 28px 26px 26px; border-radius: var(--radius); corner-shape: squircle; background: var(--tint); --art-bg: var(--tint); color: var(--text); isolation: isolate; overflow: hidden; transition: translate 0.6s var(--snap); }
 .offer::before { content: ''; position: absolute; inset: 0; z-index: -1; background: var(--ink); transform: translateY(101%); transition: transform 0.55s var(--soft); }
 .offer :is(.art, .go) { color: var(--text); }
@@ -218,6 +219,7 @@ h3 { font-size: 22px; line-height: 1.25; letter-spacing: -0.015em; }
 .contact { border-top: 1px solid var(--line); }
 .contact-grid { display: grid; grid-template-columns: var(--split); gap: var(--split-gap); }
 .contact-side { display: flex; flex-direction: column; justify-content: space-between; gap: 56px; }
+.contact-side .hint { margin-top: 20px; max-width: 30em; }
 .ways { display: grid; gap: 24px; }
 .way { display: flex; align-items: center; gap: 18px; width: fit-content; min-width: 0; }
 .way .icon { color: var(--accent); }

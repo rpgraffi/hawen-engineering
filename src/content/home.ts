@@ -107,18 +107,20 @@ export default {
     description: 'Hariet Wennmacher moderiert Design-, Prozess- und Software-FMEAs sowie FMEA-MSR. Dazu funktionale Sicherheit und KI in der FMEA. Online oder vor Ort.',
     hero: 'FMEA-Moderation und funktionale Sicherheit',
     heroText: 'Die richtigen Fragen, bevor aus Risiken Kosten werden: Hariet Wennmacher führt Ihr Team methodensicher durch Design-, Prozess- und Software-FMEA sowie FMEA-MSR. Für Automotive und Industrie, mit Sitz in Wangen im Allgäu, deutschlandweit und international.',
+    role: 'Inhaberin & FMEA-Expertin',
     toContact: 'FMEA-Moderation anfragen',
     howItWorks: 'Ablauf ansehen',
     focus: {
-      title: 'Unsere Schwerpunkte', text: 'Software, Überwachung im Betrieb und KI stellen neue Anforderungen an die Risikoanalyse.', advantage: 'Ihr Nutzen',
+      title: 'Unsere Schwerpunkte', text: 'Software, Überwachung im Betrieb und KI stellen neue Anforderungen an die Risikoanalyse und an ihre Prüfung.', advantage: 'Ihr Nutzen',
       items: [
         ['software', '/software-fmea', 'Software-FMEA', 'Potenzielle Fehler in Softwarearchitektur und Softwaredesign systematisch aufdecken', 'Schwachstellen beheben, bevor sie im Test auffallen'],
         ['monitoring', '/fmea-msr', 'FMEA-MSR', 'Bewerten, ob Ihr System Fehler im Betrieb erkennt und angemessen reagiert', 'Belastbare Aussagen zu Überwachung und Systemreaktion'],
         ['ai', '/ki-fmea', 'KI in der FMEA', 'KI beschleunigt die Vorbereitung, Ihr Team prüft, bewertet und entscheidet', 'Deutlich weniger Teamsitzungen'],
+        ['review', '/fmea-review', 'FMEA-Review', 'Vorhandene FMEAs unabhängig prüfen, auch von Lieferanten oder mit KI vorbereitet', 'Klarheit, ob die Analyse trägt und was zuerst zu tun ist'],
       ],
     },
     moderation: {
-      title: 'FMEA-Moderation, die Ihr Team weiterbringt', text: 'Neutral, fundiert vorbereitet und auf das Wesentliche konzentriert. Online oder vor Ort.', more: 'Mehr zur Moderation',
+      title: 'FMEA-Moderation, die Ihr Team weiterbringt', text: 'Früh analysieren, Maßnahmen konsequent verfolgen, Wirksamkeit prüfen. Neutral moderiert, online oder vor Ort.', more: 'Mehr zur Moderation',
       items: [
         ['/design-fmea', 'Design-FMEA', 'Risiken erkennen, solange Änderungen wenig kosten.'],
         ['/prozess-fmea', 'Prozess-FMEA', 'Fehler in Fertigung und Montage wirksam vermeiden.'],
@@ -156,8 +158,8 @@ export default {
       photos: ['Hariet Wennmacher im Gespräch mit einem Kunden', 'Hariet Wennmacher bei einer Konferenz', 'Hariet Wennmacher vor einem Auto'],
     },
     clients: {
-      title: 'Unternehmen, die HAWEN Engineering vertrauen',
-      text: 'Ihr Vertrauen ist die Grundlage unserer Arbeit. Wir freuen uns auf weitere gemeinsame Projekte.',
+      title: 'Erfahrung in vielen Branchen und entlang der Lieferkette',
+      text: 'Vom Fahrzeughersteller bis zum Chipentwickler. Namen nennen wir nicht, denn unsere Projekte sind vertraulich.',
       groups: [
         ['safety', 'OEMs', 'FMEAs für Fahrzeugsysteme und fachliche Prüfung von Lieferantenanalysen.'],
         ['design', 'Tier 1', 'Steuergeräte, Sensoren und Lenkungen sowie Anzeige- und Batteriesysteme.'],
@@ -180,18 +182,20 @@ export default {
     description: 'FMEA facilitator and consultant Hariet Wennmacher leads DFMEA, PFMEA, software FMEA and FMEA-MSR. Plus functional safety and AI in FMEA. Online or on site.',
     hero: 'FMEA facilitation and functional safety',
     heroText: 'The right questions, before risks turn into costs: Hariet Wennmacher guides your team through design, process and software FMEA as well as FMEA-MSR with methodological precision. For automotive and industry, based in Wangen im Allgäu, working across Germany and internationally.',
+    role: 'Owner & FMEA Specialist',
     toContact: 'Request FMEA facilitation',
     howItWorks: 'See the process',
     focus: {
-      title: 'Our focus topics', text: 'Software, monitoring in operation and AI are placing new demands on risk analysis.', advantage: 'Your benefit',
+      title: 'Our focus topics', text: 'Software, monitoring in operation and AI are placing new demands on risk analysis and on its review.', advantage: 'Your benefit',
       items: [
         ['software', '/software-fmea', 'Software FMEA', 'Systematically uncover potential faults in software architecture and design', 'Resolve weaknesses before they surface in testing'],
         ['monitoring', '/fmea-msr', 'FMEA-MSR', 'Assess whether your system detects faults in operation and responds appropriately', 'Reliable conclusions on monitoring and system response'],
         ['ai', '/ki-fmea', 'AI in FMEA', 'AI accelerates preparation; your team reviews, rates and decides', 'Far fewer team meetings'],
+        ['review', '/fmea-review', 'FMEA review', 'Independent reviews of existing FMEAs, including supplier FMEAs and AI-assisted drafts', 'Clarity on whether the analysis is robust and what to do first'],
       ],
     },
     moderation: {
-      title: 'FMEA facilitation that moves your team forward', text: 'Neutral, thoroughly prepared and focused on what matters. Online or on site.', more: 'More about facilitation',
+      title: 'FMEA facilitation that moves your team forward', text: 'Identify risks early, follow through on actions, verify effectiveness. Neutral facilitation, online or on site.', more: 'More about facilitation',
       items: [
         ['/design-fmea', 'Design FMEA', 'Identify risks while changes are still inexpensive.'],
         ['/prozess-fmea', 'Process FMEA', 'Effectively prevent failures in manufacturing and assembly.'],
@@ -229,8 +233,8 @@ export default {
       photos: ['Hariet Wennmacher talking to a customer', 'Hariet Wennmacher at a conference', 'Hariet Wennmacher in front of a car'],
     },
     clients: {
-      title: 'Companies that trust HAWEN Engineering',
-      text: 'Their trust is the foundation of our work. We look forward to further projects together.',
+      title: 'Experience across industries and supply chains',
+      text: 'From vehicle manufacturers to chip developers. We do not disclose names, because our projects are confidential.',
       groups: [
         ['safety', 'OEMs', 'FMEAs for vehicle systems and expert reviews of supplier analyses.'],
         ['design', 'Tier 1', 'Control units, sensors and steering as well as display and battery systems.'],

@@ -12,6 +12,7 @@ import Rows from '../../components/Rows.astro';
 import Sections from '../../components/Sections.astro';
 import shared from '../../content/shared';
 import topics, { arts } from '../../content/topics';
+import { casesFor } from '../../content/cases';
 import { href, langPaths } from '../../i18n';
 
 export const getStaticPaths = () => langPaths().flatMap(({ params, props }) =>
@@ -20,6 +21,7 @@ const { lang, topic } = Astro.props;
 const t = topics[lang][topic];
 const s = shared[lang];
 const main = topic === 'fmea-moderation';
+const projects = casesFor(lang).filter((c) => t.cases?.includes(c.id));
 const half = Math.ceil(t.sections.length / 2);
 ---
 <Base lang={lang} path={`/${topic}`} name={t.nav} trail={main ? [] : [[s.nav.services, '/services']]} title={t.title} description={t.description}>
@@ -38,6 +40,10 @@ const half = Math.ceil(t.sections.length / 2);
   <Sections lang={lang} sections={t.sections.slice(0, half)} />
   {t.quote !== undefined && <Quote index={t.quote} lang={lang} />}
   <Sections lang={lang} sections={t.sections.slice(half)} />
+  {projects.length > 0 && <section class="section"><div class="wrap split">
+    <h2 data-reveal>{s.projects}</h2>
+    <Rows items={projects.map((c) => ({ href: href(lang, `/referenzen#${c.id}`), title: c.title, text: c.text }))} />
+  </div></section>}
   <Faq title={s.faq} items={t.faq} />
   <section class="section"><div class="wrap split">
     <h2 data-reveal>{s.related}</h2>

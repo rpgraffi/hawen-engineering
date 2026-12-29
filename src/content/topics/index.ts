@@ -4,7 +4,7 @@ import de from './de';
 import en from './en';
 
 export const arts: Record<string, string> = {
-  'fmea-moderation': 'moderation', 'design-fmea': 'design', 'prozess-fmea': 'production', 'reverse-fmea': 'reverse',
+  'fmea-moderation': 'moderation', 'design-fmea': 'design', 'prozess-fmea': 'production', 'reverse-fmea': 'reverse', 'fmea-review': 'review',
   'software-fmea': 'software', 'fmea-msr': 'monitoring', 'ki-fmea': 'ai',
   'fmea-training': 'training', 'funktionale-sicherheit': 'safety', 'requirements-engineering': 'requirements',
 };

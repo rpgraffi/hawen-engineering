@@ -17,7 +17,12 @@ export default {
         ['Festgefahrene FMEA', 'Die FMEA ist zu umfangreich, veraltet oder überzeugt den Kunden nicht. Ein unabhängiger Blick bringt sie wieder voran.'],
       ] },
       { title: 'Diese FMEAs moderieren wir', tint: true, list: ['Design-FMEA für Systeme, Baugruppen, Elektronik und Software', 'Prozess-FMEA für Fertigung und Montage', 'Reverse FMEA direkt an der Linie', 'FMEA-MSR für Monitoring und Systemreaktion', 'Überarbeitung bestehender FMEAs, auch bei der Umstellung auf AIAG und VDA'] },
-      { title: 'Lieferantenqualität durch geprüfte FMEAs verbessern', text: 'Wir prüfen regelmäßig Lieferanten-FMEAs zu System, Design, Software, Monitoring und Prozess. Sie erfahren, ob die Analyse belastbar ist und wo der Lieferant nachbessern muss.', list: ['Sind Betrachtungsumfang und Schnittstellen vollständig?', 'Sind die Ursachen konkret genug, um wirksame Maßnahmen abzuleiten?', 'Sind Maßnahmen und Bewertungen in sich schlüssig?', 'Sind systematische und sporadische Fehler klar getrennt?'] },
+      { title: 'Sie haben bereits eine FMEA?', text: 'Wir prüfen regelmäßig FMEAs zu System, Design, Software, Monitoring und Prozess, auch von Lieferanten. Sie erfahren, ob die Analyse belastbar ist und wo nachgebessert werden muss.', link: ['Zum FMEA-Review', '/fmea-review'] },
+      { title: 'Maßnahmen konsequent verfolgen', tint: true, text: 'Eine FMEA wirkt erst, wenn Maßnahmen umgesetzt sind. Deshalb beginnt die Verfolgung mit dem ersten erkannten Handlungsbedarf, nicht erst am Ende.', cards: [
+        ['Früh aufnehmen', 'Verantwortung, Termin und erwartetes Ergebnis werden festgehalten, während die Analyse noch läuft.'],
+        ['Regelmäßig nachhalten', 'Wir besprechen den Stand passend zu Ihren Meilensteinen. Verzögerungen und offene Entscheidungen bleiben sichtbar.'],
+        ['Wirksamkeit prüfen', 'Bewertet wird, was umgesetzt und nachgewiesen ist. Die Entscheidung über das Risiko bleibt bei Ihrem Team.'],
+      ] },
       { title: 'So läuft eine Moderation ab', steps: [
         ['Erstgespräch', 'Wir klären Ziel, Umfang, Zeitplan und Kundenanforderungen. Das Gespräch dauert etwa 30 Minuten und ist kostenfrei.'],
         ['Vorbereitung', 'Wir sichten Ihre Unterlagen, grenzen den Betrachtungsumfang ab und legen die Struktur in der Software an.'],
@@ -48,7 +53,7 @@ export default {
       ['Wie unterscheiden sich Design- und Prozess-FMEA?', 'Die Design-FMEA untersucht, ob das Produkt richtig ausgelegt ist. Die Prozess-FMEA untersucht, ob es zuverlässig wie vorgesehen hergestellt wird.'],
       ['Wie bekomme ich ein Angebot?', 'Schildern Sie uns kurz Ihr Vorhaben, den gewünschten Starttermin und etwaige Vorgaben Ihres Kunden. Sie erhalten innerhalb von zwei Arbeitstagen eine Antwort.'],
     ],
-    related: ['design-fmea', 'prozess-fmea', 'software-fmea', 'fmea-msr', 'ki-fmea', 'reverse-fmea', 'fmea-training'],
+    related: ['design-fmea', 'prozess-fmea', 'software-fmea', 'fmea-msr', 'ki-fmea', 'fmea-review', 'reverse-fmea', 'fmea-training'],
   },
   'design-fmea': {
     nav: 'Design-FMEA',
@@ -100,6 +105,7 @@ export default {
       { title: 'Moderation, Training und Coaching', tint: true, text: 'Wir moderieren Software-FMEAs, schulen Entwicklungsteams in der Methode und begleiten Moderatoren bei der eigenständigen Anwendung.', list: ['Moderation neuer Software-FMEAs', 'Fachliche Prüfung vorhandener Analysen, auch von Lieferanten', 'Methodentraining für Softwareteams', 'Coaching für FMEA-Moderatoren'], link: ['Zum FMEA-Training', '/fmea-training'] },
     ],
     quote: 3,
+    cases: ['software-aktuator'],
     faq: [
       ['Was ist eine Software-FMEA?', 'Eine Software-FMEA ist eine präventive Risikoanalyse für Software. Ein Team untersucht, wie Funktionen und Schnittstellen versagen können, welche Folgen sich für das Produkt ergeben und welche Maßnahmen Fehler vermeiden oder entdecken.'],
       ['Wann sollte eine Software-FMEA beginnen?', 'Sobald die Systemanforderungen weitgehend bekannt sind und ein erster Entwurf der Softwarearchitektur vorliegt. Konzeptfehler lassen sich dann noch mit geringem Aufwand beheben.'],
@@ -113,11 +119,11 @@ export default {
     short: 'Überwachung und Systemreaktion im Betrieb bewerten.',
     title: 'FMEA-MSR: Monitoring und Systemreaktion | HAWEN Engineering',
     description: 'FMEA-MSR nach AIAG und VDA: Moderation, Training und Coaching. Erkennt Ihr System Fehler im Kundenbetrieb rechtzeitig und reagiert es angemessen?',
-    heading: 'FMEA-MSR für Fehler, die erst im Betrieb auftreten',
+    heading: 'FMEA-MSR: Überwachung und Systemreaktion im Betrieb bewerten',
     lead: 'Die FMEA-MSR ergänzt die Design-FMEA um eine entscheidende Frage: Erkennt das System einen Fehler während der Nutzung durch den Kunden, und reagiert es angemessen? MSR steht für Monitoring und Systemreaktion.',
     sections: [
-      { title: 'Design-FMEA und FMEA-MSR im Vergleich', table: { head: ['', 'Design-FMEA', 'FMEA-MSR'], rows: [
-        ['Zeitraum', 'Entwicklung bis zur Freigabe', 'Nutzung durch den Kunden'],
+      { title: 'Design-FMEA und FMEA-MSR im Vergleich', text: 'Beide berücksichtigen die Folgen im Kundenbetrieb. Sie setzen jedoch unterschiedliche Schwerpunkte.', table: { head: ['', 'Design-FMEA', 'FMEA-MSR'], rows: [
+        ['Schwerpunkt', 'Risiken des Produktdesigns vermeiden und vor der Freigabe entdecken', 'Wirksamkeit von Überwachung und Systemreaktion im Kundenbetrieb'],
         ['Kernfrage', 'Ist das Produkt richtig ausgelegt und abgesichert?', 'Erkennt das System den Fehler und reagiert es angemessen?'],
         ['Typische Maßnahmen', 'Auslegung, Berechnung, Versuch', 'Diagnose, Ersatzbetrieb, Warnung, sicherer Zustand'],
       ] } },
@@ -128,10 +134,11 @@ export default {
       ] },
       { title: 'Erfahrung aus Projekten', text: 'Wir haben Monitoring und Systemreaktion in FMEAs für unterschiedliche Produkte moderiert und Teams in der Methode geschult.', list: ['Steuergeräte und Sensoren für Fahrerassistenz', 'Radar und LiDAR', 'Chipdesign: Hochfrequenz (RF) und System-on-Chip (SoC)', 'Batteriesysteme für Elektrofahrzeuge', 'Schließsysteme', 'Fachliche Prüfung von FMEA-MSR der Lieferanten'], link: ['Zu den Referenzen', '/referenzen'] },
     ],
+    cases: ['batterie-elektrofahrzeug', 'sensoren-fahrerassistenz'],
     faq: [
       ['Was bedeutet FMEA-MSR?', 'MSR steht für Monitoring und Systemreaktion. Die FMEA-MSR ist eine ergänzende Analyse im FMEA-Handbuch von AIAG und VDA. Sie untersucht, ob ein System Fehler im Kundenbetrieb erkennt und angemessen darauf reagiert.'],
       ['Ist die FMEA-MSR Pflicht?', 'Nicht für jedes Produkt. Maßgeblich sind das System und die Anforderungen Ihres Kunden. Besonders sinnvoll ist sie bei Systemen mit Diagnose- und Sicherheitsfunktionen.'],
-      ['Was unterscheidet FMEA-MSR und FMEDA?', 'Die FMEA-MSR setzt früher an und wirkt präventiv: Das Team bewertet, ob Erkennung und Reaktion ausreichen. Die FMEDA folgt später und dient dem quantitativen Nachweis anhand von Ausfallraten und Hardwaremetriken.'],
+      ['Was unterscheidet FMEA-MSR und FMEDA?', 'In der FMEA-MSR bewertet das Team, ob Überwachung und Systemreaktion im Kundenbetrieb ausreichen. Die FMEDA betrachtet Fehlerarten der Hardware, Ausfallraten und Diagnoseabdeckung und liefert Kennzahlen für die quantitative Sicherheitsbewertung.'],
     ],
     related: ['software-fmea', 'funktionale-sicherheit', 'design-fmea', 'fmea-moderation'],
   },
@@ -156,14 +163,15 @@ export default {
         ['Mehr Zeit für die Technik', 'Statt Listen zu füllen, diskutiert das Team Zusammenhänge, Risiken und Maßnahmen.'],
         ['Früher arbeitsfähig', 'Struktur, Funktionen und mögliche Fehler liegen bereits als geprüfter Entwurf vor.'],
       ] },
-      { title: 'Warum die fachliche Prüfung unverzichtbar bleibt', text: 'KI formuliert auch falsche Aussagen überzeugend und kennt weder Ihr Produkt noch die Erfahrung Ihres Teams vollständig. Ein KI-Entwurf ist deshalb ein Ausgangspunkt, keine fertige FMEA.', link: ['Zur FMEA-Moderation', '/fmea-moderation'] },
+      { title: 'Warum die fachliche Prüfung unverzichtbar bleibt', text: 'KI formuliert auch falsche Aussagen überzeugend und kennt weder Ihr Produkt noch die Erfahrung Ihres Teams vollständig. Ein KI-Entwurf ist deshalb ein Ausgangspunkt, keine fertige FMEA. Je schneller Entwürfe entstehen, desto wichtiger wird ein unabhängiges Review.', link: ['Zum FMEA-Review', '/fmea-review'] },
     ],
     faq: [
       ['Kann KI eine FMEA erstellen?', 'KI kann Entwürfe für Struktur, Funktionen, Merkmale und mögliche Fehler liefern. Verknüpfungen, Maßnahmen und Bewertungen verantwortet das Team. Alle KI-generierten Inhalte müssen fachlich geprüft werden.'],
       ['Welche KI-Werkzeuge nutzen Sie?', 'Zurzeit ChatGPT und Claude.'],
+      ['Wie wird der Einsatz von KI in meinem Projekt abgestimmt?', 'Bevor wir KI in Ihrem Projekt einsetzen, vereinbaren wir mit Ihnen, welche Werkzeuge, Daten und Aufgaben dafür freigegeben sind.'],
       ['Ersetzt KI die Moderation?', 'Nein. KI verkürzt die Vorbereitung. Fragen zu stellen, Widersprüche aufzulösen und das Team zu Entscheidungen zu führen, bleibt Aufgabe der Moderation.'],
     ],
-    related: ['fmea-moderation', 'software-fmea', 'fmea-msr', 'design-fmea'],
+    related: ['fmea-review', 'fmea-moderation', 'software-fmea', 'fmea-msr'],
   },
   'prozess-fmea': {
     nav: 'Prozess-FMEA',
@@ -173,12 +181,16 @@ export default {
     heading: 'Prozess-FMEA, die in der Fertigung wirkt',
     lead: 'Eine Prozess-FMEA (PFMEA) untersucht jeden Herstellungsschritt: Welche Fehler sind möglich, und wie werden sie vermieden oder entdeckt, bevor das Teil den Kunden erreicht?',
     sections: [
-      { title: 'Drei Dokumente, ein roter Faden', cards: [
+      { title: 'Früh einsteigen, solange der Prozess noch gestaltbar ist', text: 'Wir begleiten Ihr Team bereits in der Prozessentwicklung. Anforderungen, funktionale Sicherheit und Qualitätsmanagement fließen dabei von Anfang an ein. Zwei Fragen leiten die Analyse:', cards: [
+        ['Ist der Prozess richtig ausgelegt?', 'Sind Anforderungen, Funktionen und Schnittstellen verstanden, und sind passende Maßnahmen schon im Prozesskonzept vorgesehen?'],
+        ['Bleibt der Prozess in der Serie beherrscht?', 'Welche Abweichungen können auftreten, wie werden sie vermieden oder entdeckt, und wie wird darauf reagiert?'],
+      ] },
+      { title: 'Drei Dokumente, ein roter Faden', tint: true, cards: [
         ['Prozessablauf', 'Er bildet jeden Schritt vom Wareneingang bis zum Versand ab und gibt der FMEA ihre Struktur.'],
         ['Prozess-FMEA', 'Sie beschreibt mögliche Fehler je Prozessschritt und die zugehörigen Maßnahmen.'],
         ['Produktionslenkungsplan', 'Er legt fest, was in der Serie wie häufig geprüft wird und wie bei Abweichungen zu verfahren ist.'],
       ] },
-      { title: 'Typische Anlässe', tint: true, list: ['Neue Linie, neues Produkt oder Produktionsverlagerung', 'Änderung an Anlage, Material oder Ablauf', 'Wiederkehrende Reklamationen', 'Bevorstehendes Kundenaudit oder bevorstehende Freigabe', 'FMEA und Produktionslenkungsplan stimmen nicht mehr überein'] },
+      { title: 'Typische Anlässe', list: ['Neue Linie, neues Produkt oder Produktionsverlagerung', 'Änderung an Anlage, Material oder Ablauf', 'Wiederkehrende Reklamationen', 'Bevorstehendes Kundenaudit oder bevorstehende Freigabe', 'FMEA und Produktionslenkungsplan stimmen nicht mehr überein'] },
       { title: 'Unser Vorgehen', steps: [
         ['Prozess aufnehmen', 'Wir gehen den Ablauf gemeinsam durch, idealerweise direkt an der Linie.'],
         ['Fehler und Ursachen ermitteln', 'Mensch, Maschine, Material und Umfeld: Das Team beschreibt Ursachen so konkret, dass sich daraus Maßnahmen ableiten lassen.'],
@@ -189,12 +201,48 @@ export default {
       { title: 'Besondere Merkmale', text: 'Besondere Merkmale gehören zu unseren Kernkompetenzen. Wir unterstützen Sie dabei, sie schlüssig aus der Design-FMEA abzuleiten, in der Fertigung abzusichern und auf das notwendige Maß zu begrenzen.', link: ['Alle Leistungen zur Produktionsplanung', '/services#production'] },
     ],
     quote: 6,
+    cases: ['batterie-elektrofahrzeug'],
     faq: [
       ['Brauche ich zuerst eine Design-FMEA?', 'Sie ist sehr hilfreich, weil Folgen und Besondere Merkmale dann bereits bekannt sind. Liegt keine vor, klären wir die Produktfunktionen zu Beginn der Prozess-FMEA.'],
       ['Wer sollte dabei sein?', 'Prozessplanung, Fertigung, Qualität und Instandhaltung. Besonders wertvoll ist die Erfahrung der Mitarbeitenden an der Linie.'],
       ['Wie bleibt die Prozess-FMEA aktuell?', 'Reklamationen, Änderungen und Erkenntnisse aus der Fertigung sollten stets eine Überprüfung auslösen. Eine Reverse FMEA zeigt, ob Dokumentation und Praxis noch übereinstimmen.'],
     ],
     related: ['reverse-fmea', 'design-fmea', 'fmea-moderation'],
+  },
+  'fmea-review': {
+    nav: 'FMEA-Review',
+    short: 'Vorhandene FMEAs unabhängig prüfen, auch von Lieferanten.',
+    title: 'FMEA-Review und Lieferanten-FMEA prüfen | HAWEN Engineering',
+    description: 'Unabhängiges FMEA-Review: Wir prüfen vorhandene FMEAs, auch von Lieferanten oder mit KI vorbereitet, und begleiten die Überarbeitung bis zum Nachweis.',
+    heading: 'FMEA-Review: Ist Ihre Analyse belastbar?',
+    lead: 'Mit KI entstehen FMEAs immer schneller. Umso wichtiger wird die Frage, ob sie fachlich tragen. Wir prüfen vorhandene Analysen unabhängig, setzen klare Prioritäten und begleiten die Überarbeitung, bei Ihnen und bei Ihren Lieferanten.',
+    sections: [
+      { title: 'Wann sich ein Review lohnt', cards: [
+        ['Ihr Lieferant legt eine FMEA vor', 'Sie erfahren, ob die Analyse belastbar ist und an welchen Stellen Sie Nachbesserung verlangen sollten.'],
+        ['Die FMEA wurde mit KI vorbereitet', 'KI formuliert auch Lücken überzeugend. Wir prüfen, ob Fehlerketten, Ursachen und Maßnahmen zu Ihrem Produkt passen.'],
+        ['Ein Audit oder eine Freigabe steht an', 'Offene Punkte werden sichtbar, solange noch Zeit ist, sie zu schließen.'],
+        ['Die FMEA ist über Jahre gewachsen', 'Wir zeigen, was noch gilt, was fehlt und was entfallen kann.'],
+      ] },
+      { title: 'Was wir prüfen', tint: true, text: 'System-, Design-, Software- und Prozess-FMEA sowie FMEA-MSR.', list: ['Sind Betrachtungsumfang und Schnittstellen vollständig?', 'Sind Anforderungen, Besondere Merkmale und funktionale Sicherheit berücksichtigt?', 'Sind die Ursachen konkret genug, um wirksame Maßnahmen abzuleiten?', 'Sind systematische und sporadische Fehler klar getrennt?', 'Sind Maßnahmen und Bewertungen in sich schlüssig?', 'Belegen Nachweise, dass die Maßnahmen wirken?'] },
+      { title: 'So läuft ein Review ab', steps: [
+        ['Umfang klären', 'Wir stimmen Ziel, Unterlagen und Schwerpunkte mit Ihnen ab.'],
+        ['Analyse prüfen', 'Wir lesen die FMEA im Zusammenhang mit Anforderungen, Zeichnungen und Prozessablauf.'],
+        ['Ergebnisse besprechen', 'Jede Feststellung nennt die Lücke, ihre Bedeutung und eine Priorität.'],
+        ['Überarbeitung begleiten', 'Ihr Team oder Ihr Lieferant bearbeitet die Punkte, wir stehen für Rückfragen bereit.'],
+        ['Erneut bewerten', 'Wir prüfen die überarbeitete Fassung und die Nachweise.'],
+      ] },
+      { title: 'Rückmeldungen, die Lieferanten weiterbringen', text: 'Eine Liste mit Mängeln verbessert noch keine FMEA. Wir erklären, warum ein Punkt wichtig ist und woran eine gute Lösung zu erkennen ist. So wächst mit jedem Review auch die Methodenkompetenz im Team.' },
+      { title: 'Ihre Ergebnisse', tint: true, list: ['Eine klare Aussage zur Qualität der Analyse', 'Feststellungen mit Begründung und Priorität', 'Eine Übersicht offener Maßnahmen und fehlender Nachweise', 'Eine Grundlage für Entscheidungen und Lieferantengespräche'] },
+    ],
+    quote: 16,
+    cases: ['lieferantenqualitaet', 'anzeigesysteme-lieferkette'],
+    faq: [
+      ['Was ist ein FMEA-Review?', 'Ein FMEA-Review ist die fachliche und methodische Prüfung einer vorhandenen FMEA durch eine unabhängige Person. Es zeigt Lücken, unschlüssige Bewertungen und fehlende Nachweise.'],
+      ['Prüfen Sie auch FMEAs, die mit KI erstellt wurden?', 'Ja. Es gelten dieselben Maßstäbe wie für jede andere FMEA. Besonders achten wir auf überzeugend formulierte Aussagen, die nicht zu Produkt oder Prozess passen.'],
+      ['Was unterscheidet FMEA-Review und Reverse FMEA?', 'Das Review prüft die Analyse und ihre Nachweise anhand der Unterlagen. Die Reverse FMEA überprüft direkt an der Linie, ob die Maßnahmen in der Praxis greifen.'],
+      ['Welche Unterlagen brauchen Sie?', 'Die FMEA als Datei oder Bericht, dazu möglichst Anforderungen, Zeichnungen oder Blockdiagramm und bei Prozessen den Prozessablauf und den Produktionslenkungsplan.'],
+    ],
+    related: ['fmea-moderation', 'ki-fmea', 'reverse-fmea', 'fmea-training'],
   },
   'reverse-fmea': {
     nav: 'Reverse FMEA',
@@ -247,9 +295,10 @@ export default {
       { title: 'Was Teilnehmende mitnehmen', list: ['Ein gemeinsames Methodenverständnis im Team', 'Ein bearbeitetes Beispiel aus dem eigenen Projekt', 'Sicherheit in Strukturierung und Bewertung', 'Ein Zertifikat nach dem Abschlusstest'] },
     ],
     quote: 4,
+    cases: ['training-drei-standorte'],
     faq: [
       ['Wie groß darf die Gruppe sein?', 'Eine feste Vorgabe gibt es nicht. Wir stimmen den Ablauf auf Ihre Gruppengröße ab.'],
-      ['Gibt es einen Abschlusstest und ein Zertifikat?', 'Ja, das Training kann mit einem Test und einem Zertifikat abschließen.'],
+      ['Gibt es einen Abschlusstest und ein Zertifikat?', 'Ja, das Training schließt mit einem Test und einem Zertifikat ab.'],
       ['Gibt es das Training auf Englisch?', 'Ja, Trainings sind auf Deutsch und Englisch möglich.'],
       ['Brauchen wir Vorkenntnisse?', 'Für das Methodentraining nicht. Für das Moderatorentraining ist praktische FMEA-Erfahrung von Vorteil.'],
     ],
@@ -281,7 +330,7 @@ export default {
     quote: 0,
     faq: [
       ['Reicht eine FMEA für ISO 26262 aus?', 'Für sich genommen meist nicht. Je nach Sicherheitsziel kommen deduktive Analysen wie der Fehlerbaum sowie Hardwaremetriken hinzu.'],
-      ['Was unterscheidet FMEA und FMEDA?', 'Die FMEA setzt früh an und wirkt präventiv. Die FMEDA folgt später und dient dem Nachweis: Sie berücksichtigt Ausfallraten sowie die Wirksamkeit der Diagnose und liefert Hardwaremetriken.'],
+      ['Was unterscheidet FMEA und FMEDA?', 'Die FMEA ermittelt Risiken und leitet vorbeugende Maßnahmen ab. Die FMEDA berücksichtigt Ausfallraten sowie die Wirksamkeit der Diagnose und liefert Hardwaremetriken. Sie kann früh die Sicherheitsarchitektur bewerten und wird später mit genaueren Daten verfeinert.'],
       ['Was unterscheidet FMEA und DFA?', 'Die Analyse abhängiger Fehler (DFA) ist eine eigenständige Analyse. Sie zeigt, wo Elemente eines Systems voneinander abhängen. Die FMEA liefert dafür Fehlerbilder und Maßnahmen, bildet Fehler mit gemeinsamer Ursache (Common Cause) jedoch nur indirekt ab.'],
       ['Übernehmen Sie auch das Safety Management?', 'Nein, unser Schwerpunkt liegt auf Analysen und Konzepten.'],
     ],

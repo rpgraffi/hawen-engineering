@@ -31,6 +31,12 @@ test('sends a valid message with the visitor as reply address', async () => {
   assert.equal(sent[0].reply_to, valid.email);
 });
 
+test('accepts a message without a company', async () => {
+  const { status, sent } = await post({ ...valid, company: '', altcha: await captcha() });
+  assert.equal(status, 200);
+  assert.equal(sent[0].subject, 'Website: Ada');
+});
+
 test('rejects missing, too long and malformed fields', async () => {
   for (const bad of [{ name: ' ' }, { message: 'x'.repeat(5001) }, { email: 'a@b' }, { email: 'a@b.de, c@d.de' }]) {
     const { status, sent } = await post({ ...valid, ...bad });

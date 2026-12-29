@@ -23,14 +23,13 @@ export default {
     ],
     items: [
       { id: 'risk', title: 'Technische Risikoanalyse', blocks: [
-        ['Effiziente Moderation von Design- und Prozess-FMEAs', 'Individuelles Coaching von FMEA-Moderatoren', 'FMEA-Methodentraining anhand Ihrer eigenen Projekte', 'FMEA-Moderatorentraining nach Ihrem Bedarf', 'Tooltraining für APIS IQ-RM 6.0 – 8.0, abgestimmt auf Ihre Anwendung', 'Reverse FMEA', 'Erstellung von FMEDA, FTA und DRBFM'],
+        ['Effiziente Moderation von Design- und Prozess-FMEAs', 'Unabhängige Reviews vorhandener FMEAs, auch von Lieferanten', 'Individuelles Coaching von FMEA-Moderatoren', 'FMEA-Methodentraining anhand Ihrer eigenen Projekte', 'FMEA-Moderatorentraining nach Ihrem Bedarf', 'Tooltraining für APIS IQ-RM 6.0 – 8.0, abgestimmt auf Ihre Anwendung', 'Reverse FMEA', 'Erstellung von FMEDA, FTA und DRBFM'],
         'Unsere Methodenkenntnisse halten wir kontinuierlich auf aktuellem Stand: AIAG und VDA FMEA-Handbuch 2019, IATF 16949, ISO 21448 (SOTIF), IEC 61508 und ISO 26262:2018.',
       ] },
       { id: 'production', title: 'Produktionsplanung', blocks: [
         'Wir unterstützen Sie dabei, Ihren Herstellungsprozess nach den Anforderungen der IATF 16949 zu planen.',
         'Besondere Merkmale gehören dabei zu unseren Kernkompetenzen.',
         'Produktionslenkungsplan, Arbeitsanweisungen, Prüfanweisungen und Instandhaltungspläne erarbeiten wir mit Ihnen effizient und nachvollziehbar.',
-        'Industrie 4.0: Wir begleiten Sie auch bei der praktischen Umsetzung.',
       ] },
       { id: 'safety', title: 'Funktionale Sicherheit', blocks: [
         'Auf Grundlage der technischen Risikoanalyse erstellen wir fundierte und nachvollziehbare Konzepte für Ihre Produkte:',
@@ -57,14 +56,13 @@ export default {
     ],
     items: [
       { id: 'risk', title: 'Technical risk analysis', blocks: [
-        ['Efficient facilitation of design and process FMEAs', 'Individual coaching for FMEA facilitators', 'FMEA method training based on your own projects', 'FMEA facilitator training tailored to your needs', 'Tool training for APIS IQ-RM 6.0 – 8.0, matched to your application', 'Reverse FMEA', 'FMEDA creation', 'FTA creation', 'DRBFM creation'],
+        ['Efficient facilitation of design and process FMEAs', 'Independent reviews of existing FMEAs, including those from suppliers', 'Individual coaching for FMEA facilitators', 'FMEA method training based on your own projects', 'FMEA facilitator training tailored to your needs', 'Tool training for APIS IQ-RM 6.0 – 8.0, matched to your application', 'Reverse FMEA', 'FMEDA creation', 'FTA creation', 'DRBFM creation'],
         'We keep our methodological knowledge continuously up to date: AIAG and VDA FMEA Handbook 2019, IATF 16949, ISO 21448 (SOTIF), IEC 61508 and ISO 26262:2018.',
       ] },
       { id: 'production', title: 'Production planning', blocks: [
         'We help you plan your manufacturing process in line with the requirements of IATF 16949.',
         'Special characteristics are among our core competencies.',
         'We develop control plans, work instructions, test instructions and maintenance plans with you, efficiently and traceably.',
-        'Industry 4.0: we also support you in putting it into practice.',
       ] },
       { id: 'safety', title: 'Functional safety', blocks: [
         'On the basis of the technical risk analysis, we create well-founded and traceable concepts for your products:',

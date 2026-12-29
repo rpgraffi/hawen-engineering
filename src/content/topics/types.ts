@@ -19,6 +19,7 @@ export interface Topic {
   lead: string;
   sections: Section[];
   quote?: number;
+  cases?: string[];
   faq: [string, string][];
   related: string[];
 }

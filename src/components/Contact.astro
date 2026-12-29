@@ -10,7 +10,7 @@ const { form: t, card } = { ...texts, ja }[Astro.props.lang];
 <section class="section ink contact" id="contact">
   <div class="wrap contact-grid">
     <div class="contact-side">
-      <h2 data-reveal>{t.title}</h2>
+      <div><h2 data-reveal>{t.title}</h2>{'hint' in t && <p class="hint" data-reveal>{t.hint}</p>}</div>
       <div class="ways" data-reveal>
         <a class="way" href={`mailto:${contact.email}`}><Icon name="mail" size={22} /><span><small>{card.email}</small>{contact.email}</span></a>
         <a class="way" href={contact.phoneHref}><Icon name="phone" size={22} /><span><small>{card.phone}</small>{contact.phone}</span></a>
@@ -21,7 +21,7 @@ const { form: t, card } = { ...texts, ja }[Astro.props.lang];
       <form id="contact-form" action="/api/contact" method="post">
         <label class="input"><input type="text" name="name" placeholder=" " autocomplete="name" maxlength="256" required /><span>{t.name}</span></label>
         <label class="input"><input type="email" name="email" placeholder=" " autocomplete="email" maxlength="256" required /><span>{t.email}</span></label>
-        <label class="input full"><input type="text" name="company" placeholder=" " autocomplete="organization" maxlength="256" required /><span>{t.company}</span></label>
+        <label class="input full"><input type="text" name="company" placeholder=" " autocomplete="organization" maxlength="256" /><span>{t.company}</span></label>
         <label class="input full"><textarea name="message" rows="5" placeholder=" " maxlength="5000" required></textarea><span>{t.message}</span></label>
         <input class="trap" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" />
         <altcha-widget challenge="/api/contact" language={Astro.props.lang}></altcha-widget>

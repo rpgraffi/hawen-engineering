@@ -17,7 +17,12 @@ export default {
         ['An FMEA that got stuck', 'The FMEA is too extensive, out of date or fails to convince your customer. An independent view gets it moving again.'],
       ] },
       { title: 'The FMEAs we facilitate', tint: true, list: ['Design FMEA for systems, assemblies, electronics and software', 'Process FMEA for manufacturing and assembly', 'Reverse FMEA directly on the line', 'FMEA-MSR for monitoring and system response', 'Revision of existing FMEAs, including the transition to AIAG and VDA'] },
-      { title: 'Improving supplier quality with FMEA reviews', text: 'We regularly review supplier FMEAs covering systems, design, software, monitoring and processes. You learn whether the analysis is robust and where the supplier needs to improve it.', list: ['Are scope and interfaces complete?', 'Are the causes specific enough to derive effective actions?', 'Are actions and ratings consistent?', 'Are systematic and sporadic failures clearly separated?'] },
+      { title: 'Do you already have an FMEA?', text: 'We regularly review FMEAs covering systems, design, software, monitoring and processes, including those from suppliers. You learn whether the analysis is robust and where it needs to be improved.', link: ['Go to FMEA review', '/fmea-review'] },
+      { title: 'Following through on actions', tint: true, text: 'An FMEA only takes effect once actions have been implemented. That is why tracking starts with the first identified need for action, not at the end.', cards: [
+        ['Record early', 'Owner, due date and expected result are defined while the analysis is still under way.'],
+        ['Follow up regularly', 'We review progress in line with your milestones. Delays and open decisions remain visible.'],
+        ['Verify effectiveness', 'The assessment is based on what has been implemented and verified. Decisions about risk remain with your team.'],
+      ] },
       { title: 'How facilitation works', steps: [
         ['First call', 'We clarify objectives, scope, schedule and customer requirements. The call takes about 30 minutes and is free of charge.'],
         ['Preparation', 'We review your documents, define the scope and set up the structure in the software.'],
@@ -48,7 +53,7 @@ export default {
       ['How do design and process FMEA differ?', 'The design FMEA examines whether the product is designed correctly. The process FMEA examines whether it is reliably manufactured as intended.'],
       ['How do I get a quote?', 'Briefly outline your project, your preferred start date and any requirements from your customer. You will receive an answer within two working days.'],
     ],
-    related: ['design-fmea', 'prozess-fmea', 'software-fmea', 'fmea-msr', 'ki-fmea', 'reverse-fmea', 'fmea-training'],
+    related: ['design-fmea', 'prozess-fmea', 'software-fmea', 'fmea-msr', 'ki-fmea', 'fmea-review', 'reverse-fmea', 'fmea-training'],
   },
   'design-fmea': {
     nav: 'Design FMEA',
@@ -100,6 +105,7 @@ export default {
       { title: 'Facilitation, training and coaching', tint: true, text: 'We facilitate software FMEAs, train development teams in the method and support facilitators in applying it independently.', list: ['Facilitation of new software FMEAs', 'Expert review of existing analyses, including those from suppliers', 'Method training for software teams', 'Coaching for FMEA facilitators'], link: ['Go to FMEA training', '/fmea-training'] },
     ],
     quote: 3,
+    cases: ['software-aktuator'],
     faq: [
       ['What is a software FMEA?', 'A software FMEA is a preventive risk analysis for software. A team examines how functions and interfaces can fail, what consequences this has for the product and which actions prevent or detect faults.'],
       ['When should a software FMEA start?', 'As soon as the system requirements are largely known and an initial draft of the software architecture exists. Conceptual faults can then still be corrected with little effort.'],
@@ -113,11 +119,11 @@ export default {
     short: 'Assess monitoring and system response in operation.',
     title: 'FMEA-MSR: Monitoring, System Response | HAWEN Engineering',
     description: 'FMEA-MSR according to AIAG and VDA: facilitation, training and coaching. Does your system detect faults in customer operation in time and respond appropriately?',
-    heading: 'FMEA-MSR for faults that only appear in operation',
+    heading: 'FMEA-MSR: assessing monitoring and system response in operation',
     lead: 'FMEA-MSR adds one decisive question to the design FMEA: does the system detect a fault while the customer is using it, and does it respond appropriately? MSR stands for monitoring and system response.',
     sections: [
-      { title: 'Design FMEA and FMEA-MSR compared', table: { head: ['', 'Design FMEA', 'FMEA-MSR'], rows: [
-        ['Period', 'Development up to release', 'Use by the customer'],
+      { title: 'Design FMEA and FMEA-MSR compared', text: 'Both consider the effects in customer operation, but each has a different focus.', table: { head: ['', 'Design FMEA', 'FMEA-MSR'], rows: [
+        ['Focus', 'Preventing risks in the product design and detecting them before release', 'Effectiveness of monitoring and system response in customer operation'],
         ['Key question', 'Is the product designed and validated correctly?', 'Does the system detect the fault and respond appropriately?'],
         ['Typical actions', 'Dimensioning, calculation, testing', 'Diagnosis, fallback mode, warning, safe state'],
       ] } },
@@ -128,10 +134,11 @@ export default {
       ] },
       { title: 'Project experience', text: 'We have facilitated monitoring and system response in FMEAs for a wide range of products and trained teams in the method.', list: ['Control units and sensors for driver assistance', 'Radar and LiDAR', 'Chip design: radio frequency (RF) and system on chip (SoC)', 'Battery systems for electric vehicles', 'Locking systems', 'Expert review of supplier FMEA-MSR'], link: ['See our references', '/referenzen'] },
     ],
+    cases: ['batterie-elektrofahrzeug', 'sensoren-fahrerassistenz'],
     faq: [
       ['What does FMEA-MSR mean?', 'MSR stands for monitoring and system response. FMEA-MSR is a supplemental analysis in the AIAG and VDA FMEA Handbook. It examines whether a system detects faults in customer operation and responds appropriately.'],
       ['Is FMEA-MSR mandatory?', 'Not for every product. The system and the requirements of your customer are decisive. It is particularly useful for systems with diagnostic and safety functions.'],
-      ['How do FMEA-MSR and FMEDA differ?', 'FMEA-MSR starts earlier and is preventive: the team assesses whether detection and response are sufficient. FMEDA follows later and provides quantitative evidence based on failure rates and hardware metrics.'],
+      ['How do FMEA-MSR and FMEDA differ?', 'In FMEA-MSR, the team assesses whether monitoring and system response are sufficient during customer operation. FMEDA evaluates hardware failure modes, failure rates and diagnostic coverage and provides metrics for the quantitative safety assessment.'],
     ],
     related: ['software-fmea', 'funktionale-sicherheit', 'design-fmea', 'fmea-moderation'],
   },
@@ -156,14 +163,15 @@ export default {
         ['More time for engineering', 'Instead of filling in lists, the team discusses relationships, risks and actions.'],
         ['Productive sooner', 'Structure, functions and possible failures are already available as a reviewed draft.'],
       ] },
-      { title: 'Why expert review remains essential', text: 'AI can make incorrect statements sound convincing, and it does not fully know your product or the experience of your team. An AI draft is therefore a starting point, not a finished FMEA.', link: ['Go to FMEA facilitation', '/fmea-moderation'] },
+      { title: 'Why expert review remains essential', text: 'AI can make incorrect statements sound convincing, and it does not fully know your product or the experience of your team. An AI draft is therefore a starting point, not a finished FMEA. The faster drafts are created, the more important an independent review becomes.', link: ['Go to FMEA review', '/fmea-review'] },
     ],
     faq: [
       ['Can AI create an FMEA?', 'AI can draft the structure, functions, characteristics and possible failures. Links, actions and ratings are the responsibility of the team. All AI-generated content requires expert review.'],
       ['Which AI tools do you use?', 'Currently ChatGPT and Claude.'],
+      ['How is the use of AI agreed for my project?', 'Before we use AI in your project, we agree with you which tools, data and tasks are approved for it.'],
       ['Does AI replace the facilitator?', 'No. AI shortens preparation. Asking questions, resolving contradictions and guiding the team to decisions remain the task of the facilitator.'],
     ],
-    related: ['fmea-moderation', 'software-fmea', 'fmea-msr', 'design-fmea'],
+    related: ['fmea-review', 'fmea-moderation', 'software-fmea', 'fmea-msr'],
   },
   'prozess-fmea': {
     nav: 'Process FMEA',
@@ -173,12 +181,16 @@ export default {
     heading: 'Process FMEA that makes a difference on the shop floor',
     lead: 'A process FMEA (PFMEA) examines every manufacturing step: which failures are possible, and how are they prevented or detected before the part reaches the customer?',
     sections: [
-      { title: 'Three documents, one common thread', cards: [
+      { title: 'Start early, while the process can still be shaped', text: 'We support your team from process development onwards. Requirements, functional safety and quality management are included from the very beginning. Two questions guide the analysis:', cards: [
+        ['Is the process designed correctly?', 'Are requirements, functions and interfaces understood, and are suitable actions already part of the process concept?'],
+        ['Does the process stay under control in production?', 'Which deviations can occur, how are they prevented or detected, and what is the response?'],
+      ] },
+      { title: 'Three documents, one common thread', tint: true, cards: [
         ['Process flow', 'It maps every step from goods receipt to dispatch and gives the FMEA its structure.'],
         ['Process FMEA', 'It describes possible failures for each process step and the corresponding actions.'],
         ['Control plan', 'It defines what is checked in series production, how often, and how to proceed in the event of deviations.'],
       ] },
-      { title: 'Typical reasons to start', tint: true, list: ['New line, new product or production relocation', 'Change of machine, material or sequence', 'Recurring complaints', 'An upcoming customer audit or approval', 'FMEA and control plan no longer match'] },
+      { title: 'Typical reasons to start', list: ['New line, new product or production relocation', 'Change of machine, material or sequence', 'Recurring complaints', 'An upcoming customer audit or approval', 'FMEA and control plan no longer match'] },
       { title: 'How we proceed', steps: [
         ['Map the process', 'We walk through the sequence together, ideally directly on the line.'],
         ['Identify failures and causes', 'People, machine, material and environment: the team describes causes specifically enough to derive actions from them.'],
@@ -189,12 +201,48 @@ export default {
       { title: 'Special characteristics', text: 'Special characteristics are among our core competencies. We help you derive them coherently from the design FMEA, control them in production and limit them to what is necessary.', link: ['All production planning services', '/services#production'] },
     ],
     quote: 6,
+    cases: ['batterie-elektrofahrzeug'],
     faq: [
       ['Do I need a design FMEA first?', 'It is very helpful, because effects and special characteristics are then already known. If none exists, we clarify the product functions at the beginning of the process FMEA.'],
       ['Who should take part?', 'Process planning, production, quality and maintenance. The experience of the people on the line is particularly valuable.'],
       ['How does a process FMEA stay up to date?', 'Complaints, changes and findings from production should always trigger a review. A reverse FMEA shows whether documentation and practice still match.'],
     ],
     related: ['reverse-fmea', 'design-fmea', 'fmea-moderation'],
+  },
+  'fmea-review': {
+    nav: 'FMEA review',
+    short: 'Independent reviews of existing FMEAs, including those from suppliers.',
+    title: 'FMEA Review and Supplier FMEA Review | HAWEN Engineering',
+    description: 'Independent FMEA review: we check existing FMEAs, including supplier FMEAs and AI-assisted drafts, and support the revision through to verified actions.',
+    heading: 'FMEA review: is your analysis robust?',
+    lead: 'With AI, FMEAs are created faster and faster. This makes it all the more important to ask whether they are technically sound. We review existing analyses independently, set clear priorities and support the revision, for you and your suppliers.',
+    sections: [
+      { title: 'When a review pays off', cards: [
+        ['Your supplier submits an FMEA', 'You learn whether the analysis is robust and where you should ask for improvement.'],
+        ['The FMEA was prepared with AI', 'AI can make gaps sound convincing. We check whether failure chains, causes and actions fit your product.'],
+        ['An audit or approval is coming up', 'Open points become visible while there is still time to close them.'],
+        ['The FMEA has grown over the years', 'We show what still applies, what is missing and what can be removed.'],
+      ] },
+      { title: 'What we check', tint: true, text: 'System, design, software and process FMEA as well as FMEA-MSR.', list: ['Are scope and interfaces complete?', 'Are requirements, special characteristics and functional safety taken into account?', 'Are the causes specific enough to derive effective actions?', 'Are systematic and sporadic failures clearly separated?', 'Are actions and ratings consistent?', 'Is there evidence that the actions are effective?'] },
+      { title: 'How a review works', steps: [
+        ['Define the scope', 'We agree the objective, documents and focus areas with you.'],
+        ['Review the analysis', 'We read the FMEA together with requirements, drawings and process flow.'],
+        ['Discuss the findings', 'Each finding states the gap, why it matters and its priority.'],
+        ['Support the revision', 'Your team or your supplier works on the findings, and we are available for questions.'],
+        ['Reassess', 'We check the revised version and the evidence.'],
+      ] },
+      { title: 'Feedback that helps suppliers improve', text: 'A list of deficiencies does not improve an FMEA. We explain why a point matters and what a good solution looks like. With every review, the team also becomes more confident in the method.' },
+      { title: 'Your deliverables', tint: true, list: ['A clear statement on the quality of the analysis', 'Findings with reasons and priorities', 'An overview of open actions and missing evidence', 'A basis for decisions and supplier discussions'] },
+    ],
+    quote: 16,
+    cases: ['lieferantenqualitaet', 'anzeigesysteme-lieferkette'],
+    faq: [
+      ['What is an FMEA review?', 'An FMEA review is a technical and methodological check of an existing FMEA by an independent person. It reveals gaps, inconsistent ratings and missing evidence.'],
+      ['Do you also review FMEAs created with AI?', 'Yes. The same standards apply as for any other FMEA. We pay particular attention to convincing statements that do not fit the product or process.'],
+      ['How do an FMEA review and a reverse FMEA differ?', 'The review checks the analysis and its evidence on the basis of documents. The reverse FMEA verifies directly on the line whether the actions work in practice.'],
+      ['Which documents do you need?', 'The FMEA as a file or report and, where possible, requirements, drawings or a block diagram. For processes, we also need the process flow and the control plan.'],
+    ],
+    related: ['fmea-moderation', 'ki-fmea', 'reverse-fmea', 'fmea-training'],
   },
   'reverse-fmea': {
     nav: 'Reverse FMEA',
@@ -247,9 +295,10 @@ export default {
       { title: 'What participants take away', list: ['A shared understanding of the method within the team', 'A worked example from their own project', 'Confidence in structure and rating', 'A certificate after the final test'] },
     ],
     quote: 4,
+    cases: ['training-drei-standorte'],
     faq: [
       ['How large can the group be?', 'There is no fixed limit. We adapt the format to the size of your group.'],
-      ['Is there a final test and a certificate?', 'Yes, the training can end with a test and a certificate.'],
+      ['Is there a final test and a certificate?', 'Yes, the training concludes with a test and a certificate.'],
       ['Is the training available in English?', 'Yes, training is available in German and English.'],
       ['Do we need prior knowledge?', 'Not for the method training. For the facilitator training, practical FMEA experience is an advantage.'],
     ],
@@ -281,7 +330,7 @@ export default {
     quote: 0,
     faq: [
       ['Is an FMEA enough for ISO 26262?', 'Usually not on its own. Depending on the safety goal, deductive analyses such as fault tree analysis and hardware metrics are added.'],
-      ['How do FMEA and FMEDA differ?', 'FMEA starts early and is preventive. FMEDA follows later and provides evidence: it takes failure rates and the effectiveness of diagnostics into account and delivers hardware metrics.'],
+      ['How do FMEA and FMEDA differ?', 'FMEA identifies risks and leads to preventive actions. FMEDA takes failure rates and the effectiveness of diagnostics into account and delivers hardware metrics. It can assess the safety architecture early on and is refined later with more precise data.'],
       ['How do FMEA and DFA differ?', 'Dependent failure analysis (DFA) is an analysis in its own right. It shows where elements of a system depend on each other. The FMEA contributes failure modes and actions but covers common cause failures only indirectly.'],
       ['Do you also take on safety management?', 'No, our focus is on analyses and concepts.'],
     ],

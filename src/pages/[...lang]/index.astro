@@ -43,7 +43,7 @@ const p = publications[lang];
       <Image class="hero-photo" src={hero} alt="Hariet Wennmacher" widths={[480, 720, 960, 1152]} sizes="(max-width: 860px) 88vw, 560px" loading="eager" fetchpriority="high" />
       <div class="signed late">
         <Image src={signature} alt="" width={150} densities={[1, 2]} loading="eager" />
-        <p>Hariet Wennmacher<span>CEO HAWEN Engineering</span></p>
+        <p>Hariet Wennmacher<span>{t.role}</span></p>
       </div>
     </div>
     <div class="wrap facts" role="group" aria-label={t.facts}>
@@ -59,7 +59,7 @@ const p = publications[lang];
         <h2 data-reveal>{t.focus.title}</h2>
         <p class="lead" data-reveal>{t.focus.text}</p>
       </div>
-      <div class="offers" data-stagger>
+      <div class="offers of-4" data-stagger>
         {t.focus.items.map(([art, to, title, text, advantage]) => (
           <a class="offer" href={href(lang, to)} data-art-host>
             <Art name={art} />
