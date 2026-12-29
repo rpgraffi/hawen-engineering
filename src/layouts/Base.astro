@@ -60,7 +60,7 @@ const graph = schema({ lang, path, name, trail, title, description, article, url
     <a class="skip" href="#main">{texts.skip}</a>
     <Header lang={lang} path={path} lost={noindex} />
     <main id="main"><slot /></main>
-    <Footer lang={lang} />
+    <Footer lang={lang} path={noindex || path === '/contact' ? '/' : path} />
     {!live && <button class="check-toggle" type="button" data-hide={texts.check[1]} data-show={texts.check[0]}>{texts.check[0]}</button>}
     <script>import '../scripts/motion';</script>
     {!live && <script is:inline>
