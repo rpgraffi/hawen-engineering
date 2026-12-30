@@ -26,7 +26,7 @@ export default {
     },
     card: { email: 'E-Mail', phone: 'Mobil', social: 'Social Media' },
     footer: {
-      text: 'Ihre Expertin für FMEA und funktionale Sicherheit: Moderation, Reviews und Training, von der Software-FMEA über die FMEA-MSR bis zur DFA.',
+      text: 'Ihre Expertin für FMEA und funktionale Sicherheit: Moderation, Reviews und Training, von der Software-FMEA über die FMEA-MSR bis zur DFA. Dazu die methodische Begleitung und Prüfung eigener FMEA-Tools mit KI.',
       pages: 'Seiten',
       legal: 'Rechtliches',
       privacy: 'Datenschutz',
@@ -63,7 +63,7 @@ export default {
     },
     card: { email: 'Email', phone: 'Mobile', social: 'Social media' },
     footer: {
-      text: 'Your expert in FMEA and functional safety: facilitation, reviews and training, from software FMEA and FMEA-MSR to DFA.',
+      text: 'Your expert in FMEA and functional safety: facilitation, reviews and training, from software FMEA and FMEA-MSR to DFA. Plus methodological support and review of your own AI-based FMEA tools.',
       pages: 'Pages',
       legal: 'Legal',
       privacy: 'Data protection',

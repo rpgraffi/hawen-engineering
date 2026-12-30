@@ -10,7 +10,7 @@ In der Praxis wird die Bedeutung trotzdem oft herabgestuft, sobald ein System Fe
 
 ## Was das Handbuch zulässt
 
-Das FMEA-Handbuch von AIAG und VDA (2019) kennt genau eine Ausnahme. Nur bei der Bewertung M = 1 zählt für die Aufgabenpriorität die abgeschwächte statt der ursprünglichen Fehlerfolge. Dafür müssen alle Bedingungen erfüllt sein:
+Das AIAG & VDA FMEA-Handbuch (2019) kennt genau eine Ausnahme. Nur bei der Bewertung M = 1 zählt für die Aufgabenpriorität die abgeschwächte statt der ursprünglichen Fehlerfolge. Dafür müssen alle Bedingungen erfüllt sein:
 
 - Das System erkennt den Fehler immer und automatisch.
 - Die Diagnoseabdeckung liegt deutlich über 99,9 %.

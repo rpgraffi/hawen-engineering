@@ -111,7 +111,7 @@ export default {
     toContact: 'FMEA-Moderation anfragen',
     howItWorks: 'Ablauf ansehen',
     focus: {
-      feature: ['/fmea-tools', 'Sie entwickeln ein eigenes FMEA-Tool mit KI?', 'Wir sichern die Methodik ab: nach AIAG und VDA, ISO 26262 und den Anforderungen Ihrer OEM-Kunden. Mit der Erfahrung aus mehr als 200 Projekten.', 'Mehr zu FMEA-Tools'],
+      feature: ['/fmea-tools', 'Sie entwickeln ein eigenes FMEA-Tool mit KI?', 'Wir sichern die Methodik ab: nach dem AIAG & VDA FMEA-Handbuch, der ISO 26262 für funktionale Sicherheit und den Anforderungen Ihrer OEM-Kunden. Mit der Erfahrung aus mehr als 200 Projekten.', 'Mehr zu FMEA-Tools'],
       title: 'Unsere Schwerpunkte', text: 'Software, Überwachung im Betrieb und KI stellen neue Anforderungen an die Risikoanalyse und an ihre Prüfung.', advantage: 'Ihr Nutzen',
       items: [
         ['software', '/software-fmea', 'Software-FMEA', 'Potenzielle Fehler in Softwarearchitektur und Softwaredesign systematisch aufdecken', 'Schwachstellen beheben, bevor sie im Test auffallen'],
@@ -187,7 +187,7 @@ export default {
     toContact: 'Request FMEA facilitation',
     howItWorks: 'See the process',
     focus: {
-      feature: ['/fmea-tools', 'Building your own FMEA tool with AI?', 'We make sure the method is right: in line with AIAG and VDA, ISO 26262 and the requirements of your OEM customers. With the experience of more than 200 projects.', 'More about FMEA tools'],
+      feature: ['/fmea-tools', 'Building your own FMEA tool with AI?', 'We make sure the method is right: in line with the AIAG & VDA FMEA Handbook, ISO 26262 for functional safety and the requirements of your OEM customers. With the experience of more than 200 projects.', 'More about FMEA tools'],
       title: 'Our focus topics', text: 'Software, monitoring in operation and AI are placing new demands on risk analysis and on its review.', advantage: 'Your benefit',
       items: [
         ['software', '/software-fmea', 'Software FMEA', 'Systematically uncover potential faults in software architecture and design', 'Resolve weaknesses before they surface in testing'],

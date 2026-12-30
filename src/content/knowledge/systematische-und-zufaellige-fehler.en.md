@@ -58,7 +58,7 @@ Random failures during operation are covered by [FMEA-MSR](/en/fmea-msr). The ha
 
 ## The rating
 
-The detection table in the AIAG and VDA handbook (2019) covers both the maturity of the detection method and the opportunity for detection. This allows the risks of process development and running production to be rated separately.
+The detection table in the AIAG & VDA FMEA Handbook (2019) covers both the maturity of the detection method and the opportunity for detection. This allows the risks of process development and running production to be rated separately.
 
 ## Conclusion
 

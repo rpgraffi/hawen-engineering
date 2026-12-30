@@ -16,7 +16,7 @@ export default {
         ['Capacity when you need it', 'Your customer requires an FMEA, but capacity or experience is currently short in-house.'],
         ['A stalled FMEA', 'The FMEA is too extensive, out of date or fails to convince your customer. An independent view gets it moving again.'],
       ] },
-      { title: 'The FMEAs we facilitate', tint: true, list: ['Design FMEA for systems, assemblies, electronics and software', 'Process FMEA for manufacturing and assembly', 'Reverse FMEA directly on the line', 'FMEA-MSR for monitoring and system response', 'Revision of existing FMEAs, including the transition to AIAG and VDA'] },
+      { title: 'The FMEAs we facilitate', tint: true, list: ['Design FMEA for systems, assemblies, electronics and software', 'Process FMEA for manufacturing and assembly', 'Reverse FMEA directly on the line', 'FMEA-MSR for monitoring and system response', 'Revision of existing FMEAs, including the transition to the AIAG & VDA FMEA Handbook'] },
       { title: 'Independent review of existing FMEAs', text: 'We regularly review FMEAs covering systems, design, software, monitoring and processes, including those from suppliers. You learn whether the analysis is robust and where it needs to be improved.', link: ['Go to FMEA review', '/fmea-review'] },
       { title: 'Following through on actions', tint: true, text: 'An FMEA only takes effect once actions have been implemented. That is why tracking starts with the first identified need for action, not at the end.', cards: [
         ['Record early', 'Owner, due date and expected result are defined while the analysis is still under way.'],
@@ -33,7 +33,7 @@ export default {
       { title: 'Your deliverables', list: ['The FMEA as a file in the format of your software', 'A form sheet or report for your customer', 'An action list with owners and dates', 'An overview of the highest risks as a basis for management decisions', 'Notes on special characteristics for drawing and control plan'] },
       { title: 'What we need from you', tint: true, text: 'Not everything has to be complete at the outset. We resolve open points during preparation.', list: ['Drawings, block diagram or process flow', 'Specification and customer requirements', 'Previous FMEAs, complaints and lessons learned from similar projects', 'A core team from development, production and quality', 'A contact person with decision-making authority'] },
       { title: 'Methods, standards and software', table: { plain: true, head: ['Area', 'Foundations and tools'], rows: [
-        ['FMEA', 'AIAG and VDA FMEA Handbook, customer-specific requirements'],
+        ['FMEA', 'AIAG & VDA FMEA Handbook, customer-specific requirements'],
         ['Quality', 'IATF 16949'],
         ['Functional safety', 'ISO 26262, IEC 61508, ISO 21448 (SOTIF)'],
         ['Software', 'APIS IQ, PLATO SCIO, IQS, medini analyze'],
@@ -59,7 +59,7 @@ export default {
     nav: 'Design FMEA',
     short: 'Identify risks before changes become expensive.',
     title: 'Design FMEA (DFMEA) Facilitator | HAWEN Engineering',
-    description: 'DFMEA facilitation for systems, assemblies, electronics and software. Identify risks early in development, in line with the AIAG and VDA handbook.',
+    description: 'DFMEA facilitation for systems, assemblies, electronics and software. Identify risks early in development, in line with the AIAG & VDA FMEA Handbook.',
     heading: 'Design FMEA: identify risks before changes become expensive',
     lead: 'A design FMEA (DFMEA) examines whether your product reliably fulfils its functions, even under adverse conditions. It delivers the greatest benefit before the concept is fixed.',
     sections: [
@@ -69,7 +69,7 @@ export default {
         ['Is the validation sufficient?', 'Calculation, simulation and testing are assigned to the causes. This reveals where evidence is missing.'],
       ] },
       { title: 'From system to software', tint: true, text: 'The scope follows your design responsibility. Clearly defined interfaces are crucial, because many failures originate there.', list: ['System FMEA with interfaces to neighbouring systems', 'Mechanical assemblies and components', 'Electronics and control units', 'Chip design: radio frequency (RF) and system on chip (SoC)', 'Software FMEA for architecture and design'] },
-      { title: 'Seven steps according to AIAG and VDA', steps: [
+      { title: 'Seven steps of the AIAG & VDA FMEA Handbook', steps: [
         ['Planning and preparation', 'Define scope, team, dates and tools.'],
         ['Structure analysis', 'Break the system into elements and show the interfaces.'],
         ['Function analysis', 'Assign functions and requirements to every element.'],
@@ -118,7 +118,7 @@ export default {
     nav: 'FMEA-MSR',
     short: 'Assess monitoring and system response in operation.',
     title: 'FMEA-MSR: Monitoring, System Response | HAWEN Engineering',
-    description: 'FMEA-MSR according to AIAG and VDA: facilitation, training and coaching. Does your system detect faults in customer operation in time and respond appropriately?',
+    description: 'FMEA-MSR according to the AIAG & VDA FMEA Handbook: facilitation, training and coaching. Does your system detect faults in customer operation in time and respond appropriately?',
     heading: 'FMEA-MSR: assessing monitoring and system response in operation',
     lead: 'FMEA-MSR adds one decisive question to the design FMEA: does the system detect a fault while the customer is using it, and does it respond appropriately? MSR stands for monitoring and system response.',
     sections: [
@@ -137,7 +137,7 @@ export default {
     ],
     cases: ['batterie-elektrofahrzeug', 'sensoren-fahrerassistenz'],
     faq: [
-      ['What does FMEA-MSR mean?', 'MSR stands for monitoring and system response. FMEA-MSR is a supplemental analysis in the AIAG and VDA FMEA Handbook. It examines whether a system detects faults in customer operation and responds appropriately.'],
+      ['What does FMEA-MSR mean?', 'MSR stands for monitoring and system response. FMEA-MSR is a supplemental analysis in the AIAG & VDA FMEA Handbook. It examines whether a system detects faults in customer operation and responds appropriately.'],
       ['Is FMEA-MSR mandatory?', 'Not for every product. What matters is the benefit: it shows which random faults are monitored during operation and where a residual risk remains. It is particularly useful for systems with diagnostic and safety functions.'],
       ['How do FMEA-MSR and FMEDA differ?', 'In FMEA-MSR, the team assesses whether monitoring and system response are sufficient during customer operation. FMEDA evaluates hardware failure modes, failure rates and diagnostic coverage and provides metrics for the quantitative safety assessment.'],
     ],
@@ -147,9 +147,9 @@ export default {
     nav: 'FMEA tools with AI',
     short: 'A sound method for your own FMEA tool.',
     title: 'Build and Review AI-Based FMEA Tools | HAWEN Engineering',
-    description: 'Building your own FMEA tool with AI? We make sure the method is right: in line with AIAG and VDA, ISO 26262 and the requirements of your OEM customers.',
+    description: 'Building your own FMEA tool with AI? We make sure the method is right: AIAG & VDA FMEA Handbook, ISO 26262 and OEM requirements.',
     heading: 'Your own FMEA tool, built on a sound method',
-    lead: 'AI enables more and more companies to build their own FMEA tools. Whether the results are robust depends not on the technology but on the method behind it. We support development and review existing tools against AIAG and VDA, ISO 26262 and the requirements of your OEM customers.',
+    lead: 'AI enables more and more companies to build their own FMEA tools. Whether the results are robust depends not on the technology but on the method behind it. We support development and review existing tools. Our benchmarks are the AIAG & VDA FMEA Handbook, the ISO 26262 standard for functional safety of road vehicles and the requirements of your OEM customers.',
     sections: [
       { title: 'How we support you', cards: [
         ['Methodological support during development', 'We translate the FMEA method into clear requirements for your tool: workflows, rules, rating logic and review steps.'],
@@ -159,7 +159,7 @@ export default {
       ] },
       { title: 'Method expertise cannot be generated', tint: true, text: 'AI can create software and write FMEA content that sounds convincing. Recognising methodological weaknesses takes someone who knows why analyses fail in practice. Hariet Wennmacher brings the experience of more than 200 projects with different types of FMEA, industries, tools and approaches. This knowledge flows directly into your tool.', link: ['More about Hariet Wennmacher', '/about'] },
       { title: 'What we review', table: { head: ['Area', 'Key question'], rows: [
-        ['Method', 'Does the tool fully cover the seven steps according to AIAG and VDA?'],
+        ['Method', 'Does the tool fully cover the seven steps of the AIAG & VDA FMEA Handbook?'],
         ['Failure chains', 'Are causes, failures and effects linked consistently across all levels?'],
         ['Rating', 'Are the rating catalogues and Action Priority implemented correctly?'],
         ['FMEA-MSR', 'Are monitoring and system response rated correctly, and does severity remain unchanged?'],
@@ -208,7 +208,7 @@ export default {
         ['Productive sooner', 'Structure, functions and possible failures are already available as a reviewed draft.'],
       ] },
       { title: 'Why expert review remains essential', text: 'AI can make incorrect statements sound convincing, and it does not fully know your product or the experience of your team. An AI draft is therefore a starting point, not a finished FMEA. The faster drafts are created, the more important an independent review becomes.', link: ['Go to FMEA review', '/fmea-review'] },
-      { title: 'Building your own FMEA tool?', tint: true, text: 'We help you align the method in your tool with AIAG and VDA, ISO 26262 and the requirements of your OEM customers.', link: ['Go to FMEA tools', '/fmea-tools'] },
+      { title: 'Building your own FMEA tool?', tint: true, text: 'We help you align the method in your tool with the AIAG & VDA FMEA Handbook, ISO 26262 and the requirements of your OEM customers.', link: ['Go to FMEA tools', '/fmea-tools'] },
     ],
     faq: [
       ['Can AI create an FMEA?', 'AI can draft the structure, functions, characteristics and possible failures. Links, actions and ratings are the responsibility of the team. All AI-generated content requires expert review.'],

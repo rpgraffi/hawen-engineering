@@ -10,7 +10,7 @@ In practice, severity is nevertheless often downgraded as soon as a system detec
 
 ## What the handbook allows
 
-The AIAG and VDA FMEA Handbook (2019) contains exactly one exception. Only with a rating of M = 1 does the mitigated failure effect count for the action priority instead of the original one. All of these conditions must be met:
+The AIAG & VDA FMEA Handbook (2019) contains exactly one exception. Only with a rating of M = 1 does the mitigated failure effect count for the action priority instead of the original one. All of these conditions must be met:
 
 - The system always detects the fault automatically.
 - Diagnostic coverage is significantly greater than 99.9%.

@@ -16,7 +16,7 @@ export default {
         ['Kapazität auf Zeit', 'Ihr Kunde fordert eine FMEA, doch intern fehlen derzeit Kapazität oder Erfahrung.'],
         ['Festgefahrene FMEA', 'Die FMEA ist zu umfangreich, veraltet oder überzeugt den Kunden nicht. Ein unabhängiger Blick bringt sie wieder voran.'],
       ] },
-      { title: 'Diese FMEAs moderieren wir', tint: true, list: ['Design-FMEA für Systeme, Baugruppen, Elektronik und Software', 'Prozess-FMEA für Fertigung und Montage', 'Reverse FMEA direkt an der Linie', 'FMEA-MSR für Monitoring und Systemreaktion', 'Überarbeitung bestehender FMEAs, auch bei der Umstellung auf AIAG und VDA'] },
+      { title: 'Diese FMEAs moderieren wir', tint: true, list: ['Design-FMEA für Systeme, Baugruppen, Elektronik und Software', 'Prozess-FMEA für Fertigung und Montage', 'Reverse FMEA direkt an der Linie', 'FMEA-MSR für Monitoring und Systemreaktion', 'Überarbeitung bestehender FMEAs, auch bei der Umstellung auf das AIAG & VDA FMEA-Handbuch'] },
       { title: 'Unabhängiges Review vorhandener FMEAs', text: 'Wir prüfen regelmäßig FMEAs zu System, Design, Software, Monitoring und Prozess, auch von Lieferanten. Sie erfahren, ob die Analyse belastbar ist und wo nachgebessert werden muss.', link: ['Zum FMEA-Review', '/fmea-review'] },
       { title: 'Maßnahmen konsequent verfolgen', tint: true, text: 'Eine FMEA wirkt erst, wenn Maßnahmen umgesetzt sind. Deshalb beginnt die Verfolgung mit dem ersten erkannten Handlungsbedarf, nicht erst am Ende.', cards: [
         ['Früh aufnehmen', 'Verantwortung, Termin und erwartetes Ergebnis werden festgehalten, während die Analyse noch läuft.'],
@@ -33,7 +33,7 @@ export default {
       { title: 'Ihre Ergebnisse', list: ['FMEA als Datei im Format Ihrer Software', 'Formblatt oder Bericht für Ihren Kunden', 'Maßnahmenliste mit Verantwortlichen und Terminen', 'Übersicht der höchsten Risiken als Entscheidungsgrundlage für das Management', 'Hinweise zu Besonderen Merkmalen für Zeichnung und Produktionslenkungsplan'] },
       { title: 'Was wir von Ihnen benötigen', tint: true, text: 'Zu Beginn muss nicht alles vollständig vorliegen. Offene Punkte klären wir in der Vorbereitung.', list: ['Zeichnungen, Blockdiagramm oder Prozessablauf', 'Lastenheft und Kundenanforderungen', 'Frühere FMEAs, Reklamationen und Lessons Learned aus ähnlichen Projekten', 'Ein Kernteam aus Entwicklung, Fertigung und Qualität', 'Eine Ansprechperson mit Entscheidungsbefugnis'] },
       { title: 'Methoden, Normen und Software', table: { plain: true, head: ['Bereich', 'Grundlagen und Werkzeuge'], rows: [
-        ['FMEA', 'AIAG und VDA FMEA-Handbuch, kundenspezifische Vorgaben'],
+        ['FMEA', 'AIAG & VDA FMEA-Handbuch, kundenspezifische Vorgaben'],
         ['Qualität', 'IATF 16949'],
         ['Funktionale Sicherheit', 'ISO 26262, IEC 61508, ISO 21448 (SOTIF)'],
         ['Software', 'APIS IQ, PLATO SCIO, IQS, medini analyze'],
@@ -59,7 +59,7 @@ export default {
     nav: 'Design-FMEA',
     short: 'Risiken erkennen, bevor Änderungen teuer werden.',
     title: 'Design-FMEA moderieren lassen | HAWEN Engineering',
-    description: 'Moderation von Design-FMEAs für System, Baugruppe, Elektronik und Software. Risiken früh in der Entwicklung erkennen, nach AIAG und VDA.',
+    description: 'Moderation von Design-FMEAs für System, Baugruppe, Elektronik und Software. Risiken früh in der Entwicklung erkennen, nach AIAG & VDA FMEA-Handbuch.',
     heading: 'Design-FMEA: Risiken erkennen, bevor Änderungen teuer werden',
     lead: 'Eine Design-FMEA (DFMEA) untersucht, ob Ihr Produkt seine Funktionen auch unter ungünstigen Bedingungen zuverlässig erfüllt. Den größten Nutzen entfaltet sie, bevor das Konzept festgeschrieben ist.',
     sections: [
@@ -69,7 +69,7 @@ export default {
         ['Reicht die Absicherung aus?', 'Berechnung, Simulation und Versuch werden den Ursachen zugeordnet. So wird erkennbar, wo ein Nachweis fehlt.'],
       ] },
       { title: 'Vom System bis zur Software', tint: true, text: 'Der Umfang richtet sich nach Ihrer Entwicklungsverantwortung. Entscheidend sind klar definierte Schnittstellen, denn dort entstehen viele Fehler.', list: ['System-FMEA mit Schnittstellen zu Nachbarsystemen', 'Mechanische Baugruppen und Bauteile', 'Elektronik und Steuergeräte', 'Chipdesign: Hochfrequenz (RF) und System-on-Chip (SoC)', 'Software-FMEA für Architektur und Design'] },
-      { title: 'Sieben Schritte nach AIAG und VDA', steps: [
+      { title: 'Sieben Schritte nach AIAG & VDA FMEA-Handbuch', steps: [
         ['Projektplanung und Vorbereitung', 'Umfang, Team, Termine und Werkzeuge festlegen.'],
         ['Strukturanalyse', 'Das System in Elemente gliedern und Schnittstellen darstellen.'],
         ['Funktionsanalyse', 'Jedem Element Funktionen und Anforderungen zuordnen.'],
@@ -118,7 +118,7 @@ export default {
     nav: 'FMEA-MSR',
     short: 'Überwachung und Systemreaktion im Betrieb bewerten.',
     title: 'FMEA-MSR: Monitoring und Systemreaktion | HAWEN Engineering',
-    description: 'FMEA-MSR nach AIAG und VDA: Moderation, Training und Coaching. Erkennt Ihr System Fehler im Kundenbetrieb rechtzeitig und reagiert es angemessen?',
+    description: 'FMEA-MSR nach AIAG & VDA FMEA-Handbuch: Moderation, Training und Coaching. Erkennt Ihr System Fehler im Kundenbetrieb rechtzeitig und reagiert es angemessen?',
     heading: 'FMEA-MSR: Überwachung und Systemreaktion im Betrieb bewerten',
     lead: 'Die FMEA-MSR ergänzt die Design-FMEA um eine entscheidende Frage: Erkennt das System einen Fehler während der Nutzung durch den Kunden, und reagiert es angemessen? MSR steht für Monitoring und Systemreaktion.',
     sections: [
@@ -137,7 +137,7 @@ export default {
     ],
     cases: ['batterie-elektrofahrzeug', 'sensoren-fahrerassistenz'],
     faq: [
-      ['Was bedeutet FMEA-MSR?', 'MSR steht für Monitoring und Systemreaktion. Die FMEA-MSR ist eine ergänzende Analyse im FMEA-Handbuch von AIAG und VDA. Sie untersucht, ob ein System Fehler im Kundenbetrieb erkennt und angemessen darauf reagiert.'],
+      ['Was bedeutet FMEA-MSR?', 'MSR steht für Monitoring und Systemreaktion. Die FMEA-MSR ist eine ergänzende Analyse im AIAG & VDA FMEA-Handbuch. Sie untersucht, ob ein System Fehler im Kundenbetrieb erkennt und angemessen darauf reagiert.'],
       ['Ist die FMEA-MSR Pflicht?', 'Nicht für jedes Produkt. Entscheidend ist der Nutzen: Sie zeigt, welche zufälligen Fehler im Betrieb überwacht werden und wo ein Restrisiko bleibt. Besonders sinnvoll ist sie bei Systemen mit Diagnose- und Sicherheitsfunktionen.'],
       ['Was unterscheidet FMEA-MSR und FMEDA?', 'In der FMEA-MSR bewertet das Team, ob Überwachung und Systemreaktion im Kundenbetrieb ausreichen. Die FMEDA betrachtet Fehlerarten der Hardware, Ausfallraten und Diagnoseabdeckung und liefert Kennzahlen für die quantitative Sicherheitsbewertung.'],
     ],
@@ -147,9 +147,9 @@ export default {
     nav: 'FMEA-Tools mit KI',
     short: 'Eigene FMEA-Tools methodisch absichern.',
     title: 'FMEA-Tools mit KI entwickeln und prüfen | HAWEN Engineering',
-    description: 'Sie entwickeln ein eigenes FMEA-Tool mit KI? Wir sichern die Methodik ab: nach AIAG und VDA, ISO 26262 und den Anforderungen Ihrer OEM-Kunden.',
+    description: 'Sie entwickeln ein eigenes FMEA-Tool mit KI? Wir sichern die Methodik ab: nach AIAG & VDA FMEA-Handbuch, ISO 26262 und OEM-Anforderungen.',
     heading: 'Ihr eigenes FMEA-Tool: methodisch auf sicherem Fundament',
-    lead: 'Mit KI entwickeln immer mehr Unternehmen eigene FMEA-Tools. Ob deren Ergebnisse belastbar sind, entscheidet nicht die Technik, sondern die Methodik dahinter. Wir begleiten die Entwicklung und prüfen bestehende Tools nach AIAG und VDA, ISO 26262 und den Anforderungen Ihrer OEM-Kunden.',
+    lead: 'Mit KI entwickeln immer mehr Unternehmen eigene FMEA-Tools. Ob deren Ergebnisse belastbar sind, entscheidet nicht die Technik, sondern die Methodik dahinter. Wir begleiten die Entwicklung und prüfen bestehende Tools. Maßstab sind das AIAG & VDA FMEA-Handbuch, die Norm ISO 26262 für die funktionale Sicherheit von Straßenfahrzeugen und die Anforderungen Ihrer OEM-Kunden.',
     sections: [
       { title: 'Unsere Unterstützung', cards: [
         ['Methodische Begleitung der Entwicklung', 'Wir übersetzen die FMEA-Methodik in klare Anforderungen an Ihr Tool: Abläufe, Regeln, Bewertungslogik und Prüfschritte.'],
@@ -159,7 +159,7 @@ export default {
       ] },
       { title: 'Methodenkompetenz lässt sich nicht generieren', tint: true, text: 'KI kann Software erstellen und überzeugend klingende FMEA-Inhalte formulieren. Methodische Schwächen erkennt nur, wer weiß, woran Analysen in der Praxis scheitern. Hariet Wennmacher bringt dafür die Erfahrung aus mehr als 200 Projekten mit: mit unterschiedlichen FMEA-Arten, Branchen, Werkzeugen und Vorgehensweisen. Dieses Wissen fließt unmittelbar in Ihr Tool ein.', link: ['Mehr über Hariet Wennmacher', '/about'] },
       { title: 'Was wir prüfen', table: { head: ['Bereich', 'Zentrale Frage'], rows: [
-        ['Methodik', 'Bildet das Tool die sieben Schritte nach AIAG und VDA vollständig ab?'],
+        ['Methodik', 'Bildet das Tool die sieben Schritte des AIAG & VDA FMEA-Handbuchs vollständig ab?'],
         ['Fehlerketten', 'Sind Ursachen, Fehler und Folgen über alle Ebenen schlüssig verknüpft?'],
         ['Bewertung', 'Sind Bewertungskataloge und Aufgabenpriorität korrekt umgesetzt?'],
         ['FMEA-MSR', 'Werden Überwachung und Systemreaktion richtig bewertet, und bleibt die Bedeutung unverändert?'],
@@ -208,7 +208,7 @@ export default {
         ['Früher arbeitsfähig', 'Struktur, Funktionen und mögliche Fehler liegen bereits als geprüfter Entwurf vor.'],
       ] },
       { title: 'Warum die fachliche Prüfung unverzichtbar bleibt', text: 'KI formuliert auch falsche Aussagen überzeugend und kennt weder Ihr Produkt noch die Erfahrung Ihres Teams vollständig. Ein KI-Entwurf ist deshalb ein Ausgangspunkt, keine fertige FMEA. Je schneller Entwürfe entstehen, desto wichtiger wird ein unabhängiges Review.', link: ['Zum FMEA-Review', '/fmea-review'] },
-      { title: 'Sie entwickeln ein eigenes FMEA-Tool?', tint: true, text: 'Wir unterstützen Sie dabei, Ihr Tool methodisch an AIAG und VDA, ISO 26262 und den Anforderungen Ihrer OEM-Kunden auszurichten.', link: ['Zu den FMEA-Tools', '/fmea-tools'] },
+      { title: 'Sie entwickeln ein eigenes FMEA-Tool?', tint: true, text: 'Wir unterstützen Sie dabei, Ihr Tool methodisch am AIAG & VDA FMEA-Handbuch, an der ISO 26262 und an den Anforderungen Ihrer OEM-Kunden auszurichten.', link: ['Zu den FMEA-Tools', '/fmea-tools'] },
     ],
     faq: [
       ['Kann KI eine FMEA erstellen?', 'KI kann Entwürfe für Struktur, Funktionen, Merkmale und mögliche Fehler liefern. Verknüpfungen, Maßnahmen und Bewertungen verantwortet das Team. Alle KI-generierten Inhalte müssen fachlich geprüft werden.'],

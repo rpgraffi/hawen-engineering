@@ -58,7 +58,7 @@ Die zufälligen Fehler im Betrieb betrachtet die [FMEA-MSR](/fmea-msr). Für die
 
 ## Die Bewertung
 
-Die Entdeckungstabelle im Handbuch von AIAG und VDA (2019) nennt sowohl die Reife der Prüfmethode als auch die Gelegenheit zur Entdeckung. Damit lassen sich die Risiken der Prozessentwicklung und der laufenden Fertigung getrennt bewerten.
+Die Entdeckungstabelle im AIAG & VDA FMEA-Handbuch (2019) nennt sowohl die Reife der Prüfmethode als auch die Gelegenheit zur Entdeckung. Damit lassen sich die Risiken der Prozessentwicklung und der laufenden Fertigung getrennt bewerten.
 
 ## Fazit
 
