@@ -350,7 +350,7 @@ export default {
     title: 'Dependent Failure Analysis (DFA) | HAWEN Engineering',
     description: 'Dependent failure analysis (DFA) in line with ISO 26262: identify common causes and cascading failures, justify independence. For system, hardware and software.',
     heading: 'DFA: are your elements truly independent?',
-    lead: 'Redundancy only protects if both paths do not fail for the same reason. Dependent failure analysis (DFA) reveals such connections and shows which measures can prevent or control them.',
+    lead: 'Many safety concepts assume that elements are independent of each other. Common causes and cascading failures can undermine this independence. Dependent failure analysis (DFA) reveals both and shows which measures can prevent or control such failures.',
     sections: [
       { title: 'Two types of dependent failure', tint: true, cards: [
         ['Common cause failure', 'A single event disrupts several elements at the same time, for example the loss of a shared power supply.'],
