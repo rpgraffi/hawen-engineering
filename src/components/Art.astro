@@ -93,6 +93,13 @@ const { name, class: cls = '' } = Astro.props;
     <g class="loop"><path d="M79 34A34 34 0 1 0 82 48" /><path d="M82 16v19H63" /></g>
     <path class="accent tick" pathLength="1" d="m34 49 10 10 19-21" />
   </>}
+  {name === 'tool' && <>
+    <rect x="8" y="14" width="80" height="68" rx="8" />
+    <path d="M8 30h80M18 22h.01M26 22h.01" />
+    <rect x="18" y="50" width="14" height="12" rx="3" /><rect x="44" y="38" width="14" height="12" rx="3" /><rect x="44" y="62" width="14" height="12" rx="3" />
+    <path class="draw" pathLength="1" d="M32 56h6M44 44h-4a2 2 0 0 0-2 2v20a2 2 0 0 0 2 2h4" />
+    <path class="accent draw" pathLength="1" d="m66 56 5 5 9-11" />
+  </>}
   {name === 'review' && <>
     <path class="draw" pathLength="1" d="M42 84H22a8 8 0 0 1-8-8V18a8 8 0 0 1 8-8h40a8 8 0 0 1 8 8v16" />
     <path d="M28 28h28M28 42h14M28 56h8" />

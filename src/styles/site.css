@@ -148,6 +148,8 @@ h3 { font-size: 22px; line-height: 1.25; letter-spacing: -0.015em; }
 .gain span { display: block; color: var(--accent-text); font-weight: 500; }
 .go { position: absolute; top: 26px; right: 26px; }
 .mesh { display: grid; grid-template-columns: 92px 1.1fr 1.3fr auto; align-items: center; gap: 32px; margin-top: 16px; padding: 28px 28px 28px 26px; border-radius: var(--radius); corner-shape: squircle; border: 1px solid var(--line); }
+.mesh.feature { margin: 0 0 16px; border: 0; --art-bg: var(--bg); }
+.mesh.feature h3 { font-size: 26px; }
 .mesh p { color: var(--muted); font-size: 16px; line-height: 1.5; }
 
 .groups { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }

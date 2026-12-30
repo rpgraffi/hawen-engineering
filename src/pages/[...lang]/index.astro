@@ -59,6 +59,12 @@ const p = publications[lang];
         <h2 data-reveal>{t.focus.title}</h2>
         <p class="lead" data-reveal>{t.focus.text}</p>
       </div>
+      <div class="mesh feature ink" data-reveal data-art-host>
+        <Art name="tool" />
+        <h3>{t.focus.feature[1]}</h3>
+        <p>{t.focus.feature[2]}</p>
+        <Button href={href(lang, t.focus.feature[0])}>{t.focus.feature[3]}</Button>
+      </div>
       <div class="offers of-4" data-stagger>
         {t.focus.items.map(([art, to, title, text, advantage]) => (
           <a class="offer" href={href(lang, to)} data-art-host>

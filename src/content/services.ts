@@ -23,7 +23,7 @@ export default {
     ],
     items: [
       { id: 'risk', title: 'Technische Risikoanalyse', blocks: [
-        ['Effiziente Moderation von Design- und Prozess-FMEAs', 'Unabhängige Reviews vorhandener FMEAs, auch von Lieferanten', 'Individuelles Coaching von FMEA-Moderatoren', 'FMEA-Methodentraining anhand Ihrer eigenen Projekte', 'FMEA-Moderatorentraining nach Ihrem Bedarf', 'Tooltraining für APIS IQ-RM 6.0 – 8.0, abgestimmt auf Ihre Anwendung', 'Reverse FMEA', 'Erstellung von FMEDA, FTA und DRBFM'],
+        ['Effiziente Moderation von Design- und Prozess-FMEAs', 'Unabhängige Reviews vorhandener FMEAs, auch von Lieferanten', 'Methodische Begleitung und Prüfung eigener FMEA-Tools, auch mit KI', 'Individuelles Coaching von FMEA-Moderatoren', 'FMEA-Methodentraining anhand Ihrer eigenen Projekte', 'FMEA-Moderatorentraining nach Ihrem Bedarf', 'Tooltraining für APIS IQ-RM 6.0 – 8.0, abgestimmt auf Ihre Anwendung', 'Reverse FMEA', 'Erstellung von FMEDA, FTA und DRBFM'],
         'Unsere Methodenkenntnisse halten wir kontinuierlich auf aktuellem Stand: AIAG und VDA FMEA-Handbuch 2019, IATF 16949, ISO 21448 (SOTIF), IEC 61508 und ISO 26262:2018.',
       ] },
       { id: 'production', title: 'Produktionsplanung', blocks: [
@@ -56,7 +56,7 @@ export default {
     ],
     items: [
       { id: 'risk', title: 'Technical risk analysis', blocks: [
-        ['Efficient facilitation of design and process FMEAs', 'Independent reviews of existing FMEAs, including those from suppliers', 'Individual coaching for FMEA facilitators', 'FMEA method training based on your own projects', 'FMEA facilitator training tailored to your needs', 'Tool training for APIS IQ-RM 6.0 – 8.0, matched to your application', 'Reverse FMEA', 'FMEDA creation', 'FTA creation', 'DRBFM creation'],
+        ['Efficient facilitation of design and process FMEAs', 'Independent reviews of existing FMEAs, including those from suppliers', 'Methodological support and review of your own FMEA tools, including AI-based tools', 'Individual coaching for FMEA facilitators', 'FMEA method training based on your own projects', 'FMEA facilitator training tailored to your needs', 'Tool training for APIS IQ-RM 6.0 – 8.0, matched to your application', 'Reverse FMEA', 'FMEDA creation', 'FTA creation', 'DRBFM creation'],
         'We keep our methodological knowledge continuously up to date: AIAG and VDA FMEA Handbook 2019, IATF 16949, ISO 21448 (SOTIF), IEC 61508 and ISO 26262:2018.',
       ] },
       { id: 'production', title: 'Production planning', blocks: [
