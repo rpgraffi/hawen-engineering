@@ -65,7 +65,7 @@ const faces = import.meta.glob<{ default: ImageMetadata }>('../../assets/partner
       <ul class="people" data-stagger>
         {partners.map(([file, name, company]) => (
           <li>
-            <div class="face">{file ? <Image src={faces[`../../assets/partners/${file}.jpg`].default} alt="" width={128} height={128} densities={[1, 1.5]} fit="cover" position="top" /> : <span aria-hidden="true">{name.split(' ').map((part) => part[0]).join('')}</span>}</div>
+            <div class="face">{file ? <Image src={faces[`../../assets/partners/${file}.jpg`].default} alt="" loading="eager" width={128} height={128} densities={[1, 1.5]} fit="cover" position="top" /> : <span aria-hidden="true">{name.split(' ').map((part) => part[0]).join('')}</span>}</div>
             <h3>{name}</h3>
             {company && <p>{company === 'FMEA Plus Akademie' && lang === 'en' ? 'FMEA Plus Academy' : company}</p>}
           </li>

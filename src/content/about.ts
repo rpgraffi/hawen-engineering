@@ -9,7 +9,7 @@ export const partners = [
   ['denis-jaschik', 'Denis Jaschik', 'CLEAR MOTIVE'],
   ['martin-aschenmeier', 'Martin Aschenmeier', '1A CUE'],
   ['adnan-haider', 'Adnan Haider', 'ibeXvision'],
-  ['joerg-hermes', 'Jörg Hermes', 'Hermes Sicherheits- & Qualitätsmanagement'],
+  ['joerg-hermes', 'Jörg Hermes', 'Hermes Sicherheits- & Qualitäts\u00admanagement'],
   ['ruediger-nortmann', 'Dr. Rüdiger Nortmann', 'MCG Management Consult'],
   ['veronique-delabarre', 'Veronique Delabarre', 'SafeRiver'],
   ['elbon', 'Dr. Frank Edler', 'Elbon'],

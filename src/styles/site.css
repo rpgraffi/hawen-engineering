@@ -310,10 +310,10 @@ altcha-widget { display: block; margin-block: 8px; --altcha-color-base: var(--in
 .photo.panel { grid-column: 1 / -1; aspect-ratio: 99 / 43; }
 .people { display: grid; grid-template-columns: repeat(auto-fill, minmax(max(170px, 21%), 1fr)); gap: 40px var(--gap); }
 .people li { min-width: 0; }
-.face { width: 128px; height: 128px; margin-bottom: 20px; border-radius: calc(32px * var(--round)); corner-shape: squircle; overflow: hidden; background: #e6ecf2; filter: grayscale(1); }
-.face img { width: 100%; height: 100%; object-fit: cover; mix-blend-mode: multiply; transition: transform 0.64s var(--soft); }
+.face { width: 128px; height: 128px; margin-bottom: 20px; border-radius: calc(32px * var(--round)); corner-shape: squircle; overflow: hidden; background: #e6ecf2; }
+.face img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.64s var(--soft); }
 .face span { display: grid; place-items: center; height: 100%; color: var(--muted); font-size: 36px; }
-.people li:hover .face img { transform: scale(1.07); }
+@media (hover: hover) { .people li:hover .face img { transform: scale(1.07); } }
 .people h3 { font-size: 18px; }
 .people p { color: var(--muted); font-size: 16px; hyphens: auto; overflow-wrap: break-word; }
 .place { display: grid; grid-template-columns: var(--split); gap: var(--split-gap); align-items: center; }
